@@ -5,7 +5,7 @@ import '../editorial/fonts';
 import {Atmos, hexA, Motes} from '../editorial/Atmos';
 import {SANS, SERIF} from '../editorial/fonts';
 import {LightLine, type LineKey} from '../editorial/Line';
-import {BrandLogo} from '../editorial/Logo';
+import {OfferingLogo} from '../editorial/Logo';
 import {EXPO_OUT, IN_OUT, QUART_OUT, p} from '../editorial/motion';
 import {PageTurn} from '../editorial/PageTurn';
 import {BRAND, type Season, SEASONS, type SeasonKey} from '../editorial/theme';
@@ -91,7 +91,7 @@ export const Book: React.FC = () => {
 		<AbsoluteFill style={{opacity: 1 - out}}>
 			{/* (the sketched book was removed: the real book is the frame now) */}
 			<Center top={800}>
-				<BrandLogo variant={pal.logo} width={250} reveal={p(t, 30, 58, IN_OUT)} />
+				<OfferingLogo variant={pal.logo} width={250} at={22} />
 				<div style={{height: 34}} />
 				<Tracked text={BRAND.wordmark} at={48} color={pal.ink} size={44} weight={400} spacing={0.32} />
 				<div style={{height: 14}} />
@@ -267,13 +267,12 @@ export const Chapters: React.FC = () => {
 
 /** End card: the official Introduction cover, re-composed for 9:16, building in sequence. */
 export const EndCard: React.FC = () => {
-	const t = useCurrentFrame();
 	const pal = useContext(InkCtx);
 	const c = OPENING_COPY.end;
 	return (
 		<AbsoluteFill>
 			<Center top={440}>
-				<BrandLogo variant={pal.logo} width={140} reveal={p(t, 6, 30, IN_OUT)} />
+				<OfferingLogo variant={pal.logo} width={140} at={0} />
 				<div style={{height: 34}} />
 				<Tracked text={BRAND.wordmark} at={16} color={pal.ink} size={30} weight={400} spacing={0.34} />
 			</Center>
