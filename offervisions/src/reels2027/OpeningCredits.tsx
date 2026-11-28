@@ -50,7 +50,7 @@ export const OPENING_COPY = {
 	yearSub: 'Four parts · one epilogue · 24 chapters',
 	chapters: '24 chapters.',
 	chaptersSub: 'A new one every other Monday',
-	invite: 'Invitations, not homework.',
+	invite: 'Each chapter leads into the next.',
 	end: {title: 'Introduction', subtitle: 'Welcome to Offervisions', quote: ['“What do I want this year', 'to offer me?”']},
 };
 
@@ -240,9 +240,6 @@ export const Chapters: React.FC = () => {
 			<Atmos bg={pal.bg} ink={pal.ink} />
 			<Center top={740}>
 				<SerifWords text={OPENING_COPY.chapters} at={8} out={106} color={pal.ink} size={128} />
-			</Center>
-			<Center top={920}>
-				<Tracked text={OPENING_COPY.chaptersSub} at={20} out={106} color={pal.ink} size={30} spacing={0.26} style={{opacity: 0.8}} />
 			</Center>
 			<svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
 				{Array.from({length: 24}).map((_, i) => {
