@@ -1,12 +1,12 @@
 # Offervisions 2027 · Posting kit (Videos 1–4)
 
-All four Reels are 1080×1920, H.264, under 60 s, and loop. Covers are in `out/2027/covers/`. Their text sits in the middle of the frame, so it survives Instagram's 3:4 grid crop.
+All four Reels are 1080×1920, H.264, under 60 s, and loop. Covers are in `out/2027/covers/`: each Reel has a 9:16 cover and a 4:5 version for a carousel or feed post. Both show the video's final title page with "Listen to the podcast · LINK IN BIO".
 Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggestions, kept separate from the broadcast dates.
 
 ---
 
 ## Video 1 · Opening Credits & Introduction
-**File:** `out/2027/ov27-v1-intro-book.mp4` (57.4 s) · **Cover:** `covers/ov27-v1-cover.png` ("This year is built like a book.")
+**File:** `out/2027/ov27-v1-intro-book.mp4` (57.4 s) · **Covers:** `covers/ov27-v1-cover-reel-9x16.png` (Reel) · `covers/ov27-v1-cover-carousel-4x5.png` (carousel / feed post)
 **Suggested post:** before the first episode, by Sunday, January 10, or on the morning of Monday, January 11.
 
 **Caption**
@@ -26,7 +26,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 ---
 
 ## Video 2 · Part One · Winter, "The Darkroom"
-**File:** `out/2027/ov27-v2-winter-darkroom.mp4` (59.5 s) · **Cover:** `covers/ov27-v2-cover.png` ("The first page isn't about fixing anything.")
+**File:** `out/2027/ov27-v2-winter-darkroom.mp4` (59.5 s) · **Covers:** `covers/ov27-v2-cover-reel-9x16.png` (Reel) · `covers/ov27-v2-cover-carousel-4x5.png` (carousel / feed post)
 **Suggested post:** Thursday, January 14 (as planned in the brief).
 
 **Caption**
@@ -47,8 +47,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 ---
 
 ## Video 3 · Chapter 1 · Letting Go of Resolutions
-**File:** `out/2027/ov27-v3-chapter1.mp4` (59.7 s) · **Cover:** `covers/ov27-v3-cover.png` ("Letting go isn't failing. It's learning.")
-Alternative cover: `covers/ov27-v3-cover-alt-chapter1.png` (the Chapter 1 title page).
+**File:** `out/2027/ov27-v3-chapter1.mp4` (59.7 s) · **Covers:** `covers/ov27-v3-cover-reel-9x16.png` (Reel) · `covers/ov27-v3-cover-carousel-4x5.png` (carousel / feed post)
 **Suggested post:** Sunday, January 17, or the morning of Monday, January 18.
 
 **Caption**
@@ -69,7 +68,7 @@ Alternative cover: `covers/ov27-v3-cover-alt-chapter1.png` (the Chapter 1 title 
 ---
 
 ## Video 4 · Chapter 2 · Your Vision for 2027
-**File:** `out/2027/ov27-v4-chapter2.mp4` (57.1 s) · **Cover:** `covers/ov27-v4-cover.png` (the vision board page)
+**File:** `out/2027/ov27-v4-chapter2.mp4` (57.1 s) · **Covers:** `covers/ov27-v4-cover-reel-9x16.png` (Reel) · `covers/ov27-v4-cover-carousel-4x5.png` (carousel / feed post)
 **Suggested post:** Sunday, January 24, or the morning of Monday, January 25.
 
 **Caption**
