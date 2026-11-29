@@ -31,7 +31,7 @@ export const CH1_COPY = {
 	breaks: 'A resolution can break.',
 	bends: 'An intention bends.',
 	tryLabel: 'TRY THIS',
-	chain: ['I want to go to the gym.', 'Why? To lose weight.', 'Why does that matter?', 'To feel at home in my body.'],
+	chain: ['I want to go to the gym.', 'Why? To gain strength.', 'Why does that matter?', 'To feel at home in my body.'],
 	challenge: ['This week:', 'Let go of one', '“should.”', 'Keep one', 'intention.'],
 };
 

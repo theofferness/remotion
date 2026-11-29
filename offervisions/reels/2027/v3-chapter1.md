@@ -15,7 +15,7 @@ Opens with the same intro as Video 2 (the hand offers the O, "Be visionary.", th
 | 5 | Why resolutions fade | Three written notes. | All or nothing. / Pressure, not desire. / Results, not who we're becoming. |
 | 6 | Reframe | "failure?" is crossed out and corrected by hand. | What if letting go isn't ~~failure?~~ information. |
 | 7 | Break and bend | The resolution line **cracks**; the intention line **bends and comes back**. | A resolution can break. / An intention bends. |
-| 8 | Try this | The why-chain is written, then everything but the real wish fades. | I want to go to the gym. → Why? To lose weight. → Why does that matter? → To feel at home in my body. |
+| 8 | Try this | The why-chain is written, then everything but the real wish fades. | I want to go to the gym. → Why? To gain strength. → Why does that matter? → To feel at home in my body. |
 | 9 | The challenge | Written on the facing page; "should" fades, and "intention" is underlined. | This week: Let go of one “should.” Keep one intention. |
 | 10 | Ending and loop | The pages riffle back to the Chapter 1 page, "Listen to the podcast" is written with LINK IN BIO, then the camera pushes in and dissolves into the opening cover. | Listen to the podcast · LINK IN BIO |
 
