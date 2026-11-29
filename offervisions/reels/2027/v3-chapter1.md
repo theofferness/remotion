@@ -13,7 +13,7 @@ Opens with the same intro as Video 2 (the hand offers the O, "Be visionary.", th
 | 3 | The story | The resolution is written and crossed out, then the story we pick up is written. | “I'll go to the gym every day.” / “I'm not disciplined. I always give up.” |
 | 4 | Letting go | That page is **torn out** and falls away. | — |
 | 5 | Why resolutions fade | Three written notes. | All or nothing. / Pressure, not desire. / Results, not who we're becoming. |
-| 6 | Reframe | "failure?" is crossed out and corrected by hand. | What if letting go isn't ~~failure?~~ information. |
+| 6 | Reframe | Written by hand, line by line. | Letting go isn't failing. It's learning. |
 | 7 | Break and bend | The resolution line **cracks**; the intention line **bends and comes back**. | A resolution can break. / An intention bends. |
 | 8 | Try this | The why-chain is written, then everything but the real wish fades. | I want to go to the gym. → Why? To gain strength. → Why does that matter? → To feel at home in my body. |
 | 9 | The challenge | Written on the facing page; "should" fades, and "intention" is underlined. | This week: Let go of one “should.” Keep one intention. |

@@ -26,8 +26,8 @@ export const CH1_COPY = {
 	story: ['“I’m not disciplined.', 'I always give up.”'],
 	whyLabel: 'WHY RESOLUTIONS FADE',
 	reasons: ['All or nothing.', 'Pressure, not desire.', 'Results, not who', 'we’re becoming.'],
-	reframe: ['What if letting go', 'isn’t failure?'],
-	correction: 'information.',
+	reframe: ['Letting go', 'isn’t failing.'],
+	correction: 'It’s learning.',
 	breaks: 'A resolution can break.',
 	bends: 'An intention bends.',
 	tryLabel: 'TRY THIS',
@@ -47,8 +47,7 @@ export const T3 = {
 	reasons: 605,
 	turn2: [770, 814],
 	reframe: 820,
-	strikeFail: [890, 902],
-	correction: 906,
+	correction: 884,
 	breaks: 972,
 	crack: [1016, 1032],
 	bends: 1038,
@@ -213,17 +212,14 @@ const Page4: React.FC<{readonly done?: boolean}> = ({done = false}) => (
 
 /* ───────────────────────── page 4 – failure → information; break vs bend ───────────────────────── */
 
-const P5_REFRAME = [lineOf(CH1_COPY.reframe[0], 72, 262, 66), lineOf(CH1_COPY.reframe[1], 72, 352, 66, true)];
+const P5_REFRAME = [lineOf(CH1_COPY.reframe[0], 72, 270, 80), lineOf(CH1_COPY.reframe[1], 72, 366, 80)];
+const P5_CORRECTION = [lineOf(CH1_COPY.correction, 72, 470, 80, true)];
 const P5_BREAK = [lineOf(CH1_COPY.breaks, 72, 660, 50)];
 const P5_BEND = [lineOf(CH1_COPY.bends, 72, 800, 56, true)];
 
 const Page5: React.FC<{readonly done?: boolean}> = ({done = false}) => {
 	const f = useCurrentFrame();
-	const xr = useGlyphX(P5_REFRAME);
 	const xb = useGlyphX(P5_BREAK);
-	const failX = xr ? 72 + xr[1][6] : 0; // "isn’t |failure?"
-	const failEnd = xr ? 72 + xr[1][xr[1].length - 1] : 0;
-	const correction = React.useMemo(() => [lineOf(CH1_COPY.correction, failX, 432, 48, true)], [failX]);
 	const crack = p(f, T3.crack[0], T3.crack[1], IN_OUT);
 	const bendK = done ? 0 : Math.sin(Math.PI * p(f, T3.bend[0], T3.bend[1], IN_OUT)) * (1 - 0.35 * p(f, T3.bend[0], T3.bend[1]));
 	const cracked = done || f >= T3.crack[0];
@@ -236,8 +232,7 @@ const Page5: React.FC<{readonly done?: boolean}> = ({done = false}) => {
 		<Paper>
 			<Head folio="4" />
 			<Written id="rf" lines={P5_REFRAME} start={T3.reframe} color={INK_ON_PAPER} speed={0.42} done={done} />
-			{xr ? <Strike x1={failX} x2={failEnd} y={336} at={T3.strikeFail} width={3.5} /> : null}
-			{xr ? <Written id="co" lines={correction} start={T3.correction} color={INK_ON_PAPER} speed={0.4} done={done} /> : null}
+			<Written id="co" lines={P5_CORRECTION} start={T3.correction} color={INK_ON_PAPER} speed={0.42} done={done} />
 			<line x1={72} y1={540} x2={PW - 72} y2={540} stroke={INK_ON_PAPER} strokeWidth={1} opacity={0.12} />
 			{/* a resolution can break */}
 			{cracked && xb ? (
@@ -422,7 +417,6 @@ const Sound: React.FC = () => {
 				<Cue key={i} name="pen on paper" at={a} src={SFX.pencil} volume={0.14} />
 			))}
 			<Cue name="strike" at={T3.strike[0]} src={SFX.pencil} volume={0.3} />
-			<Cue name="strike · failure" at={T3.strikeFail[0]} src={SFX.pencil} volume={0.3} />
 			{[T3.turn1[0], T3.turn2[0], T3.turn3[0]].map((a) => (
 				<Cue key={a} name="page turns" at={a + 2} src={SFX.pageTurn} volume={0.45} />
 			))}
