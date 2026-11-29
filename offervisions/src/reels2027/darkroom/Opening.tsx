@@ -223,8 +223,8 @@ const FirstPageBack: React.FC = () => (
 );
 
 /** Chapter 1 – a navy part-opener, set like the covers. */
-export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'}> = ({footer = 'season'}) => {
-	const c = OPENING_COPY.chapter;
+export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'; readonly chapter?: string; readonly title?: string; readonly date?: string}> = ({footer = 'season', chapter, title, date = 'Monday, January 18'}) => {
+	const c = {...OPENING_COPY.chapter, chapter: chapter ?? OPENING_COPY.chapter.chapter, title: title ?? OPENING_COPY.chapter.title};
 	return (
 		<div style={{position: 'absolute', inset: 0, background: NAVY, overflow: 'hidden'}}>
 			<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 80% 60% at 50% 38%, rgba(255,255,255,0.06), transparent 70%)'}} />
@@ -262,7 +262,7 @@ export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'}> =
 					) : (
 						<>
 							<text x={PW / 2} y={748} fontFamily={SERIF} fontStyle="italic" fontSize={44} fontWeight={300}>
-								Monday, January 18
+								{date}
 							</text>
 							<text x={PW / 2} y={808} fontFamily={SANS} fontSize={21} fontWeight={500} letterSpacing={5}>
 								11 AM  ·  BIG BANG RADIO

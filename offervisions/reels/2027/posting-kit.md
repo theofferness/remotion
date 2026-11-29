@@ -1,6 +1,6 @@
-# Offervisions 2027 · Posting kit (Videos 1–3)
+# Offervisions 2027 · Posting kit (Videos 1–4)
 
-All three Reels are 1080×1920, H.264, under 60 s, and loop. Covers are in `out/2027/covers/`. Their text sits in the middle of the frame, so it survives Instagram's 3:4 grid crop.
+All four Reels are 1080×1920, H.264, under 60 s, and loop. Covers are in `out/2027/covers/`. Their text sits in the middle of the frame, so it survives Instagram's 3:4 grid crop.
 Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggestions, kept separate from the broadcast dates.
 
 ---
@@ -68,7 +68,30 @@ Alternative cover: `covers/ov27-v3-cover-alt-chapter1.png` (the Chapter 1 title 
 
 ---
 
+## Video 4 · Chapter 2 · Your Vision for 2027
+**File:** `out/2027/ov27-v4-chapter2.mp4` (57.1 s) · **Cover:** `covers/ov27-v4-cover.png` (the vision board page)
+**Suggested post:** Sunday, January 24, or the morning of Monday, January 25.
+
+**Caption**
+> A vision board isn't magic, and it isn't a shopping list. For me, it's a mirror of who I want to become.
+>
+> This year, let's build one around feelings and growth first, and things second:
+> how I want to feel, who I'm becoming, and what I want to give.
+>
+> Then one word to hold it all together. Imagine it's December 2027: what's the one word that describes how the year felt? The first word that comes is usually the honest one.
+>
+> This month: make your 2027 vision board and put your word in the center. A reminder, not a rulebook.
+>
+> Chapter 2 · Your Vision for 2027. Monday, January 25, 11 AM on Big Bang Radio.
+> 🎧 Listen: link in bio
+>
+> #Offervisions #VisionBoard #WordOfTheYear #Intentions #SelfGrowth
+
+**Alt text:** Handwritten pages in a book. A page becomes a vision board, with paper cards pinned under "How I want to feel", "Who I'm becoming" and "What I want to give". A pencil circles an empty space for "Your word for 2027".
+
+---
+
 **Before posting:**
-- Put the podcast link in your Instagram bio, since all three videos and captions point to it.
+- Put the podcast link in your Instagram bio, since all four videos and captions point to it.
 - When uploading, choose the cover from your camera roll (the files above) instead of a frame from the video.
 - Every claim in the captions comes from your scripts. There are no statistics or promises.

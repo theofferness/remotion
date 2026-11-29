@@ -111,14 +111,14 @@ const camera = (f: number) => {
 
 /* ───────────────────────── page furniture ───────────────────────── */
 
-const Head: React.FC<{readonly folio: string}> = ({folio}) => (
+export const Head: React.FC<{readonly folio: string; readonly chapter?: string}> = ({folio, chapter = 'CHAPTER 1'}) => (
 	<>
 		<g fontFamily={SANS} fontWeight={600} fontSize={16} letterSpacing={3} fill={INK_ON_PAPER} opacity={0.62}>
 			<text x={72} y={84}>
 				OFFERVISIONS 2027
 			</text>
 			<text x={PW - 72} y={84} textAnchor="end">
-				CHAPTER 1
+				{chapter}
 			</text>
 		</g>
 		<line x1={72} y1={106} x2={PW - 72} y2={106} stroke={INK_ON_PAPER} strokeWidth={1} opacity={0.18} />
@@ -128,13 +128,13 @@ const Head: React.FC<{readonly folio: string}> = ({folio}) => (
 	</>
 );
 
-const Label: React.FC<{readonly x?: number; readonly y: number; readonly children: string}> = ({x = 72, y, children}) => (
+export const Label: React.FC<{readonly x?: number; readonly y: number; readonly children: string}> = ({x = 72, y, children}) => (
 	<text x={x} y={y} fill={INK_ON_PAPER} opacity={0.7} fontFamily={SANS} fontWeight={600} fontSize={23} letterSpacing={3.4}>
 		{children}
 	</text>
 );
 
-const Paper: React.FC<{readonly side?: 'left' | 'right'; readonly children?: React.ReactNode}> = ({side = 'right', children}) => (
+export const Paper: React.FC<{readonly side?: 'left' | 'right'; readonly children?: React.ReactNode}> = ({side = 'right', children}) => (
 	<div style={{position: 'absolute', inset: 0, background: side === 'right' ? PAPER : '#efede6'}}>
 		<svg width={PW} height={PH} viewBox={`0 0 ${PW} ${PH}`} style={{position: 'absolute', inset: 0}}>
 			{children}
@@ -162,7 +162,7 @@ const Strike: React.FC<{readonly x1: number; readonly x2: number; readonly y: nu
 	);
 };
 
-const lineOf = (text: string, x: number, y: number, size: number, italic = false): Line => ({text, x, y, size, italic, weight: italic ? 300 : 400, ls: size > 70 ? -1.5 : -0.5});
+export const lineOf = (text: string, x: number, y: number, size: number, italic = false): Line => ({text, x, y, size, italic, weight: italic ? 300 : 400, ls: size > 70 ? -1.5 : -0.5});
 
 /* ───────────────────────── page 2 – the hook, the resolution, the story (torn out) ───────────────────────── */
 
@@ -398,7 +398,7 @@ const Book: React.FC = () => {
 
 /* ───────────────────────── sound ───────────────────────── */
 
-const Cue: React.FC<{readonly at: number; readonly src: string; readonly volume: number; readonly name: string}> = ({at, src, volume, name}) => (
+export const Cue: React.FC<{readonly at: number; readonly src: string; readonly volume: number; readonly name: string}> = ({at, src, volume, name}) => (
 	<Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} layout="none" name={name}>
 		<Audio src={staticFile(src)} volume={volume} />
 	</Sequence>
