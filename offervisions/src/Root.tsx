@@ -19,6 +19,7 @@ import {StyleFrameA, StyleFrameB, StyleFrameC} from './reels2027/darkroom/StyleF
 import {DARKROOM_FRAMES, WinterDarkroom} from './reels2027/WinterDarkroom';
 import {Chapter1, CH1_FRAMES} from './reels2027/Chapter1';
 import {Chapter2, CH2_FRAMES} from './reels2027/Chapter2';
+import {CoverChapter1, CoverChapter2, CoverDarkroom, CoverIntro} from './reels2027/CoverArt';
 import {defaultProps, offervisionsSchema} from './schema';
 import {getTotalFrames} from './timing';
 
@@ -48,6 +49,14 @@ export const RemotionRoot: React.FC = () => {
 			<Folder name="OV2027-Campaign">
 				<Composition id="OV27-V1-IntroBook" component={IntroBook} fps={30} width={1080} height={1920} durationInFrames={INTRO_BOOK_FRAMES} />
 				<Composition id="OV27-V1-OpeningCredits" component={OpeningCredits} fps={30} width={1080} height={1920} durationInFrames={OPENING_FRAMES} />
+				<Still id="Cover-Intro-9x16" component={CoverIntro} width={1080} height={1920} defaultProps={{h: 1920}} />
+				<Still id="Cover-Intro-4x5" component={CoverIntro} width={1080} height={1350} defaultProps={{h: 1350}} />
+				<Still id="Cover-Darkroom-9x16" component={CoverDarkroom} width={1080} height={1920} defaultProps={{h: 1920}} />
+				<Still id="Cover-Darkroom-4x5" component={CoverDarkroom} width={1080} height={1350} defaultProps={{h: 1350}} />
+				<Still id="Cover-Chapter1-9x16" component={CoverChapter1} width={1080} height={1920} defaultProps={{h: 1920}} />
+				<Still id="Cover-Chapter1-4x5" component={CoverChapter1} width={1080} height={1350} defaultProps={{h: 1350}} />
+				<Still id="Cover-Chapter2-9x16" component={CoverChapter2} width={1080} height={1920} defaultProps={{h: 1920}} />
+				<Still id="Cover-Chapter2-4x5" component={CoverChapter2} width={1080} height={1350} defaultProps={{h: 1350}} />
 				<Composition id="OV27-V4-Chapter2" component={Chapter2} fps={30} width={1080} height={1920} durationInFrames={CH2_FRAMES} />
 				<Composition id="OV27-V3-Chapter1" component={Chapter1} fps={30} width={1080} height={1920} durationInFrames={CH1_FRAMES} />
 				<Composition id="OV27-V2-WinterDarkroom" component={WinterDarkroom} fps={30} width={1080} height={1920} durationInFrames={DARKROOM_FRAMES} />
