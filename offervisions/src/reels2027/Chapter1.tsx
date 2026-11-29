@@ -6,7 +6,9 @@ import {SANS, SERIF} from '../editorial/fonts';
 import {IN_OUT, mix, p} from '../editorial/motion';
 import {SFX} from '../reels/kit/Sfx';
 import {Grain, INK_ON_PAPER, PAPER, Room} from './darkroom/Darkroom';
-import {ChapterPage, Gutter, Leaf, type Line, PH, PW, PX, PY, Stage, useGlyphX, Written} from './darkroom/Opening';
+import {ChapterPage, CH, CoverFront, CoverInside, CW, CX, CY, Gutter, Leaf, type Line, LoopFrame, OB, PH, PW, PX, PY, Stage, useGlyphX, Written} from './darkroom/Opening';
+
+const CTA_LINE: readonly Line[] = [{text: 'Listen to the podcast', center: true, x: PW / 2, y: 892, size: 40, italic: true, weight: 300}];
 
 /*
  * VIDEO 3 – CHAPTER 1 · LETTING GO OF RESOLUTIONS (episode announcement, airs Monday, January 18, 11 AM).
@@ -36,63 +38,67 @@ export const CH1_COPY = {
 /* ───────────────────────── timeline (frames @30 fps) ───────────────────────── */
 
 export const T3 = {
-	turn1: [74, 118], // Chapter 1 page turns
-	hook: 124,
-	resolution: 252,
-	strike: [318, 334],
-	story: 346,
-	tear: [456, 504],
-	reasons: 512,
-	turn2: [692, 736],
-	reframe: 742,
-	strikeFail: [812, 824],
-	correction: 828,
-	breaks: 914,
-	crack: [958, 974],
-	bends: 980,
-	bend: [1012, 1070],
-	turn3: [1086, 1130],
-	chain: 1136,
-	letGoChain: [1320, 1350],
-	challenge: 1428,
-	shouldFade: [1540, 1570],
-	riffle: [1606, 1666],
-	end: 1748,
+	turn1: [192, 236], // Chapter 1 page turns
+	hook: 242,
+	resolution: 360,
+	strike: [426, 442],
+	story: 454,
+	tear: [549, 597],
+	reasons: 605,
+	turn2: [770, 814],
+	reframe: 820,
+	strikeFail: [890, 902],
+	correction: 906,
+	breaks: 972,
+	crack: [1016, 1032],
+	bends: 1038,
+	bend: [1070, 1128],
+	turn3: [1134, 1178],
+	chain: 1184,
+	letGoChain: [1368, 1398],
+	challenge: 1450,
+	shouldFade: [1562, 1592],
+	riffle: [1610, 1670],
+	cta: 1700, // the invitation is written on the Chapter 1 page, then the loop
+	end: 1792,
 } as const;
 export const CH1_FRAMES = T3.end;
 
 /* ───────────────────────── camera ───────────────────────── */
 
 type Key = {readonly f: number; readonly x: number; readonly y: number; readonly s: number};
-const HOME = {x: 540, y: 930, s: 1.07};
+const HOME = {x: 540, y: 930, s: 1.25};
 const KEYS: Key[] = [
-	{f: 0, ...HOME},
-	{f: 62, ...HOME},
-	{f: 84, x: 540, y: 930, s: 1.0},
-	{f: 118, x: 540, y: 930, s: 1.0},
-	{f: 140, x: 540, y: 760, s: 1.16},
-	{f: 232, x: 540, y: 780, s: 1.16},
-	{f: 262, x: 540, y: 1090, s: 1.16},
-	{f: 440, x: 540, y: 1090, s: 1.16},
-	{f: 470, x: 540, y: 930, s: 1.0},
-	{f: 504, x: 540, y: 930, s: 1.0},
-	{f: 530, x: 540, y: 900, s: 1.1},
-	{f: 676, x: 540, y: 900, s: 1.1},
-	{f: 700, x: 540, y: 930, s: 1.0},
-	{f: 736, x: 540, y: 930, s: 1.0},
-	{f: 756, x: 540, y: 790, s: 1.16},
-	{f: 890, x: 540, y: 790, s: 1.16},
-	{f: 912, x: 540, y: 1110, s: 1.16},
-	{f: 1074, x: 540, y: 1110, s: 1.16},
-	{f: 1096, x: 540, y: 930, s: 1.0},
-	{f: 1130, x: 540, y: 930, s: 1.0},
-	{f: 1150, x: 540, y: 910, s: 1.1},
-	{f: 1396, x: 540, y: 910, s: 1.1},
-	{f: 1426, x: -180, y: 910, s: 1.1},
-	{f: 1580, x: -180, y: 910, s: 1.1},
-	{f: 1606, x: 180, y: 930, s: 0.64},
-	{f: 1666, x: 180, y: 930, s: 0.64},
-	{f: 1704, ...HOME},
+	{f: 0, x: 540, y: 930, s: 2},
+	{f: OB.pullBack[0], x: 540, y: 930, s: 2},
+	{f: OB.pullBack[1], x: 540, y: 930, s: 1},
+	{f: OB.cover[1] - 6, ...HOME},
+	{f: 180, ...HOME},
+	{f: 202, x: 540, y: 930, s: 1.17},
+	{f: 236, x: 540, y: 930, s: 1.17},
+	{f: 258, x: 540, y: 760, s: 1.357},
+	{f: 350, x: 540, y: 780, s: 1.357},
+	{f: 370, x: 540, y: 1090, s: 1.357},
+	{f: 533, x: 540, y: 1090, s: 1.357},
+	{f: 563, x: 540, y: 930, s: 1.17},
+	{f: 597, x: 540, y: 930, s: 1.17},
+	{f: 623, x: 540, y: 900, s: 1.287},
+	{f: 754, x: 540, y: 900, s: 1.287},
+	{f: 778, x: 540, y: 930, s: 1.17},
+	{f: 814, x: 540, y: 930, s: 1.17},
+	{f: 834, x: 540, y: 790, s: 1.357},
+	{f: 948, x: 540, y: 790, s: 1.357},
+	{f: 970, x: 540, y: 1110, s: 1.357},
+	{f: 1132, x: 540, y: 1110, s: 1.357},
+	{f: 1144, x: 540, y: 930, s: 1.17},
+	{f: 1178, x: 540, y: 930, s: 1.17},
+	{f: 1198, x: 540, y: 910, s: 1.287},
+	{f: 1418, x: 540, y: 910, s: 1.287},
+	{f: 1448, x: -180, y: 910, s: 1.287},
+	{f: 1592, x: -180, y: 910, s: 1.287},
+	{f: 1610, x: 180, y: 930, s: 0.749},
+	{f: 1670, x: 180, y: 930, s: 0.749},
+	{f: 1694, ...HOME},
 	{f: T3.end, ...HOME},
 ];
 const camera = (f: number) => {
@@ -108,7 +114,7 @@ const camera = (f: number) => {
 
 const Head: React.FC<{readonly folio: string}> = ({folio}) => (
 	<>
-		<g fontFamily={SANS} fontWeight={600} fontSize={14} letterSpacing={3.2} fill={INK_ON_PAPER} opacity={0.62}>
+		<g fontFamily={SANS} fontWeight={600} fontSize={16} letterSpacing={3} fill={INK_ON_PAPER} opacity={0.62}>
 			<text x={72} y={84}>
 				OFFERVISIONS 2027
 			</text>
@@ -124,7 +130,7 @@ const Head: React.FC<{readonly folio: string}> = ({folio}) => (
 );
 
 const Label: React.FC<{readonly x?: number; readonly y: number; readonly children: string}> = ({x = 72, y, children}) => (
-	<text x={x} y={y} fill={INK_ON_PAPER} opacity={0.7} fontFamily={SANS} fontWeight={600} fontSize={17} letterSpacing={3.6}>
+	<text x={x} y={y} fill={INK_ON_PAPER} opacity={0.7} fontFamily={SANS} fontWeight={600} fontSize={23} letterSpacing={3.4}>
 		{children}
 	</text>
 );
@@ -380,7 +386,6 @@ const Book: React.FC = () => {
 			{[6, 4, 2].map((o) => (
 				<div key={o} style={{position: 'absolute', left: PX + o, top: PY + o, width: PW, height: PH, background: o === 6 ? '#cfccc3' : '#e4e1d9'}} />
 			))}
-			<div style={{position: 'absolute', left: PX - PW, top: PY, width: PW, height: PH}}>{blank}</div>
 			<div style={{position: 'absolute', left: PX, top: PY, width: PW, height: PH}}>
 				<Page7 />
 			</div>
@@ -410,6 +415,9 @@ const Sound: React.FC = () => {
 	return (
 		<>
 			<Audio name="Ambient bed" src={staticFile('audio/2027/ambient.mp3')} volume={(fr) => 0.5 * interpolate(fr, [0, 6, durationInFrames - 6, durationInFrames], [0.6, 1, 1, 0.6], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+			<Cue name="air" at={0} src={SFX.air} volume={0.26} />
+			<Cue name="the O arrives" at={OB.o[1] - 10} src={SFX.chime} volume={0.3} />
+			<Cue name="cover opens" at={OB.cover[0] + 4} src={SFX.pageTurn} volume={0.42} />
 			{pens.map((a, i) => (
 				<Cue key={i} name="pen on paper" at={a} src={SFX.pencil} volume={0.14} />
 			))}
@@ -424,7 +432,7 @@ const Sound: React.FC = () => {
 			{[0, 12, 24].map((d) => (
 				<Cue key={d} name="riffle" at={T3.riffle[0] + d} src={SFX.pageTurn} volume={0.35} />
 			))}
-			<Cue name="back to Chapter 1 (impact 2)" at={T3.riffle[0] + 56} src={SFX.chime} volume={0.3} />
+			<Cue name="back to Chapter 1" at={T3.riffle[0] + 56} src={SFX.pageTurn} volume={0.2} />
 		</>
 	);
 };
@@ -434,14 +442,38 @@ const Sound: React.FC = () => {
 /** VIDEO 3 – Chapter 1 · Letting Go of Resolutions. Loops: first and last frames are the same page. */
 export const Chapter1: React.FC = () => {
 	const f = useCurrentFrame();
-	const c = camera(f);
+	const c0 = camera(f);
+	const loop = p(f, T3.end - 26, T3.end - 1, IN_OUT); // dissolve back into the first frame (the cover)
+	const c = {...c0, s: c0.s * (1 + 0.3 * loop)};
+	const coverTheta = 180 * p(f, OB.cover[0], OB.cover[1], IN_OUT);
+	const coverDone = f >= OB.cover[1];
+	const pull = p(f, OB.pullBack[0], OB.pullBack[1], IN_OUT);
+	const cover = (
+		<Stage x={CX} y={CY} w={CW} h={CH}>
+			<Leaf theta={coverTheta} bend={0} strips={1} w={CW} h={CH} front={<CoverFront />} back={<CoverInside />} />
+		</Stage>
+	);
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			<Room light={{x: 50, y: 50}} />
 			<div style={{position: 'absolute', inset: 0, transformOrigin: '540px 930px', transform: `translate(${(540 - c.x) * c.s}px, ${(930 - c.y) * c.s}px) scale(${c.s})`}}>
-				<div style={{position: 'absolute', left: PX - PW, top: PY + 30, width: PW * 2, height: PH, background: 'rgba(0,0,0,0.55)', filter: 'blur(44px)'}} />
+				<div style={{position: 'absolute', left: PX - PW, top: PY + 30, width: PW * 2, height: PH, background: 'rgba(0,0,0,0.55)', filter: 'blur(44px)', opacity: pull}} />
+				{coverDone ? cover : null}
 				<Book />
+				{coverDone ? null : cover}
+				{/* the invitation, written on the Chapter 1 page before the loop */}
+				{f >= T3.cta - 2 ? (
+					<svg width={PW} height={PH} style={{position: 'absolute', left: PX, top: PY}}>
+						<Written id="cta" lines={CTA_LINE} start={T3.cta} color="#ffffff" speed={0.34} outline={false} feather={0.3} />
+						<text x={PW / 2} y={938} textAnchor="middle" fill="#fff" opacity={0.85 * p(f, T3.cta + 40, T3.cta + 58)} fontFamily={SANS} fontWeight={600} fontSize={17} letterSpacing={5}>
+							LINK IN BIO
+						</text>
+					</svg>
+				) : null}
 			</div>
+			<AbsoluteFill style={{opacity: loop}}>
+				<LoopFrame />
+			</AbsoluteFill>
 			<Grain seed={Math.floor(f / 2) + 300} opacity={0.05} />
 			<Sound />
 		</AbsoluteFill>

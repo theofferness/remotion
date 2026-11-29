@@ -261,10 +261,10 @@ export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'}> =
 						</>
 					) : (
 						<>
-							<text x={PW / 2} y={770} fontFamily={SERIF} fontStyle="italic" fontSize={44} fontWeight={300}>
+							<text x={PW / 2} y={748} fontFamily={SERIF} fontStyle="italic" fontSize={44} fontWeight={300}>
 								Monday, January 18
 							</text>
-							<text x={PW / 2} y={850} fontFamily={SANS} fontSize={21} fontWeight={500} letterSpacing={5}>
+							<text x={PW / 2} y={808} fontFamily={SANS} fontSize={21} fontWeight={500} letterSpacing={5}>
 								11 AM  ·  BIG BANG RADIO
 							</text>
 						</>
