@@ -8,7 +8,7 @@ import {Backdrop, Card, Deck, Defs, Hand, Scrap, SignOff, Sticky, Strike, Tape, 
  * Free handwriting never sits straight on a photo: it goes on a small paper strip so it stays readable.
  */
 
-type Season = 'winter' | 'spring' | 'summer' | 'fall' | 'epilogue';
+export type Season = 'winter' | 'spring' | 'summer' | 'fall' | 'epilogue';
 type S =
 	| {k: 'cover'; q: string}
 	| {k: 'scrap'; t: string; note?: string}
@@ -20,7 +20,7 @@ type S =
 
 type ChapterDeck = {n: number; season: Season; title: string; slides: S[]};
 
-const PHOTOS: Record<Season, string[]> = {
+export const PHOTOS: Record<Season, string[]> = {
 	winter: ['winter-02-snow-branches', 'winter-03-ice', 'winter-01-frost-glass', 'winter-04-snow-field'],
 	spring: ['spring-04-fern', 'spring-06-blossom', 'spring-01-moss', 'spring-03-rain-glass', 'spring-02-new-leaves', 'spring-05-forest-floor'],
 	summer: ['summer-02-golden-grass', 'summer-03-sea', 'summer-01-sand', 'summer-06-dusk-sky', 'summer-04-wheat', 'summer-05-warm-stone'],
@@ -28,7 +28,7 @@ const PHOTOS: Record<Season, string[]> = {
 	epilogue: ['epilogue-02-pine', 'epilogue-04-linen-light', 'epilogue-01-pale-snow', 'epilogue-03-white-sky'],
 };
 
-const DECK: Record<Season, Deck> = {
+export const DECK: Record<Season, Deck> = {
 	winter: {ink: '#1d2550', pencil: '#b23a2c', paper: '#f2f0ea', sticky: '#dfe6f0'},
 	spring: {ink: '#1c3426', pencil: '#a8432f', paper: '#f1efe6', sticky: '#e2ead2'},
 	summer: {ink: '#2a1810', pencil: '#a8432f', paper: '#f4eee2', sticky: '#f3dfa6'},
