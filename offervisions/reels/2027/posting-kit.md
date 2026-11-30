@@ -1,12 +1,12 @@
 # Offervisions 2027 · Posting kit (Videos 1–5)
 
-All five Reels are 1080×1920, H.264, under 60 s, and loop. Covers are in `out/2027/covers/`: each Reel has a 9:16 cover and a 4:5 version for a carousel or feed post. Both show the video's final title page with "Listen to the podcast · LINK IN BIO".
+All five Reels are 1080×1920, H.264, under 60 s, and loop. Cover art is in `out/2027/cover-art/`: each Reel has a 9:16 cover and a 4:5 version for a carousel or feed post.
 Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggestions, kept separate from the broadcast dates.
 
 ---
 
 ## Video 1 · Opening Credits & Introduction
-**File:** `out/2027/ov27-v1-intro-book.mp4` (57.4 s) · **Covers:** `covers/ov27-v1-cover-reel-9x16.png` (Reel) · `covers/ov27-v1-cover-carousel-4x5.png` (carousel / feed post)
+**File:** `out/2027/ov27-v1-intro-book.mp4` (57.4 s) · **Cover art:** `cover-art/ov27-cover-art-Intro-9x16.png` (Reel) · `cover-art/ov27-cover-art-Intro-4x5.png` (carousel / feed post)
 **Suggested post:** before the first episode, by Sunday, January 10, or on the morning of Monday, January 11.
 
 **Caption**
@@ -26,7 +26,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 ---
 
 ## Video 2 · Part One · Winter, "The Darkroom"
-**File:** `out/2027/ov27-v2-winter-darkroom.mp4` (59.5 s) · **Covers:** `covers/ov27-v2-cover-reel-9x16.png` (Reel) · `covers/ov27-v2-cover-carousel-4x5.png` (carousel / feed post)
+**File:** `out/2027/ov27-v2-winter-darkroom.mp4` (59.5 s) · **Cover art:** `cover-art/ov27-cover-art-Darkroom-9x16.png` (Reel) · `cover-art/ov27-cover-art-Darkroom-4x5.png` (carousel / feed post)
 **Suggested post:** Thursday, January 14 (as planned in the brief).
 
 **Caption**
@@ -47,7 +47,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 ---
 
 ## Video 3 · Chapter 1 · Letting Go of Resolutions
-**File:** `out/2027/ov27-v3-chapter1.mp4` (59.7 s) · **Covers:** `covers/ov27-v3-cover-reel-9x16.png` (Reel) · `covers/ov27-v3-cover-carousel-4x5.png` (carousel / feed post)
+**File:** `out/2027/ov27-v3-chapter1.mp4` (59.7 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter1-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter1-4x5.png` (carousel / feed post)
 **Suggested post:** Sunday, January 17, or the morning of Monday, January 18.
 
 **Caption**
@@ -68,7 +68,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 ---
 
 ## Video 4 · Chapter 2 · Your Vision for 2027
-**File:** `out/2027/ov27-v4-chapter2.mp4` (57.1 s) · **Covers:** `covers/ov27-v4-cover-reel-9x16.png` (Reel) · `covers/ov27-v4-cover-carousel-4x5.png` (carousel / feed post)
+**File:** `out/2027/ov27-v4-chapter2.mp4` (57.1 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter2-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter2-4x5.png` (carousel / feed post)
 **Suggested post:** Sunday, January 24, or the morning of Monday, January 25.
 
 **Caption**
