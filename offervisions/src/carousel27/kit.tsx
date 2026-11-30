@@ -181,11 +181,11 @@ export const Type: React.FC<{readonly size?: number; readonly color: string; rea
 	lh = 1.38,
 	style,
 	children,
-}) => <div style={{fontFamily: SERIF, fontSize: size, fontWeight: 400, fontStyle: italic ? 'italic' : 'normal', lineHeight: lh, color, letterSpacing: '0.005em', ...style}}>{children}</div>;
+}) => <div style={{fontFamily: SERIF, fontSize: size, fontWeight: 400, fontStyle: italic ? 'italic' : 'normal', lineHeight: lh, color, letterSpacing: '0.005em', textWrap: 'balance', ...style}}>{children}</div>;
 
 /** Handwriting in pencil or pen. */
 export const Hand: React.FC<{readonly size?: number; readonly color: string; readonly rot?: number; readonly style?: React.CSSProperties; readonly children: React.ReactNode}> = ({size = 52, color, rot = 0, style, children}) => (
-	<div style={{fontFamily: HAND, fontSize: size, fontWeight: 600, lineHeight: 1.12, color, textShadow: '0 1px 12px rgba(0,0,0,0.18)', transform: `rotate(${rot}deg)`, ...style}}>{children}</div>
+	<div style={{fontFamily: HAND, fontSize: size, fontWeight: 600, lineHeight: 1.12, color, textWrap: 'balance', textShadow: '0 1px 12px rgba(0,0,0,0.18)', transform: `rotate(${rot}deg)`, ...style}}>{children}</div>
 );
 
 /** A hand-drawn strike-through over a line of text (place inside a relatively positioned span). */

@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
+import {CHAPTER_CAROUSELS} from './chapterDecks';
 import {Backdrop, Card, Deck, Defs, Hand, Scrap, SignOff, Sticky, Strike, Tape, Type, Underline} from './kit';
 
 /**
@@ -265,4 +266,4 @@ const ch1: Slide[] = [
 	{id: '08', C: () => <SignOff deck={CH1} line="Chapter 1 · Letting Go of Resolutions" photo="carousel/winter-04-snow-field.jpg" />},
 ];
 
-export const CAROUSELS: Record<string, Slide[]> = {Intro: intro, Chapter1: ch1};
+export const CAROUSELS: Record<string, Slide[]> = {Intro: intro, Chapter1: ch1, ...CHAPTER_CAROUSELS};
