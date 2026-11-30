@@ -19,7 +19,8 @@ import {StyleFrameA, StyleFrameB, StyleFrameC} from './reels2027/darkroom/StyleF
 import {DARKROOM_FRAMES, WinterDarkroom} from './reels2027/WinterDarkroom';
 import {Chapter1, CH1_FRAMES} from './reels2027/Chapter1';
 import {Chapter2, CH2_FRAMES} from './reels2027/Chapter2';
-import {CoverChapter1, CoverChapter2, CoverDarkroom, CoverIntro} from './reels2027/CoverArt';
+import {Chapter3, CH3_FRAMES} from './reels2027/Chapter3';
+import {CoverChapter1, CoverChapter2, CoverChapter3, CoverDarkroom, CoverIntro} from './reels2027/CoverArt';
 import {defaultProps, offervisionsSchema} from './schema';
 import {getTotalFrames} from './timing';
 
@@ -27,7 +28,7 @@ import {getTotalFrames} from './timing';
  * The video currently in production. `npx remotion render src/index.ts Master out/video.mp4`
  * renders whatever this points to – update it when a new Reel goes into production.
  */
-const MASTER = {component: Chapter2, fps: 30, durationInFrames: CH2_FRAMES};
+const MASTER = {component: Chapter3, fps: 30, durationInFrames: CH3_FRAMES};
 
 export const RemotionRoot: React.FC = () => {
 	return (
@@ -57,6 +58,9 @@ export const RemotionRoot: React.FC = () => {
 				<Still id="Cover-Chapter1-4x5" component={CoverChapter1} width={1080} height={1350} defaultProps={{h: 1350}} />
 				<Still id="Cover-Chapter2-9x16" component={CoverChapter2} width={1080} height={1920} defaultProps={{h: 1920}} />
 				<Still id="Cover-Chapter2-4x5" component={CoverChapter2} width={1080} height={1350} defaultProps={{h: 1350}} />
+				<Still id="Cover-Chapter3-9x16" component={CoverChapter3} width={1080} height={1920} defaultProps={{h: 1920}} />
+				<Still id="Cover-Chapter3-4x5" component={CoverChapter3} width={1080} height={1350} defaultProps={{h: 1350}} />
+				<Composition id="OV27-V5-Chapter3" component={Chapter3} fps={30} width={1080} height={1920} durationInFrames={CH3_FRAMES} />
 				<Composition id="OV27-V4-Chapter2" component={Chapter2} fps={30} width={1080} height={1920} durationInFrames={CH2_FRAMES} />
 				<Composition id="OV27-V3-Chapter1" component={Chapter1} fps={30} width={1080} height={1920} durationInFrames={CH1_FRAMES} />
 				<Composition id="OV27-V2-WinterDarkroom" component={WinterDarkroom} fps={30} width={1080} height={1920} durationInFrames={DARKROOM_FRAMES} />

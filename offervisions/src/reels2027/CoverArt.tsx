@@ -248,3 +248,50 @@ export const CoverChapter2: React.FC<CoverProps> = ({h}) => {
 		</AbsoluteFill>
 	);
 };
+
+/* ───────────────────────── 5 · Chapter 3 – a voice, not a fact ───────────────────────── */
+
+export const CoverChapter3: React.FC<CoverProps> = ({h}) => {
+	const cy = h / 2 + (h > 1500 ? -10 : 20);
+	const s = h > 1500 ? 1 : 0.8;
+	const cw = 820;
+	const chh = 420;
+	return (
+		<AbsoluteFill>
+			<Backdrop color={NAVY} seed={17} />
+			<svg width={W} height={h} style={{position: 'absolute', inset: 0}}>
+				<g transform={`translate(${W / 2} ${cy}) scale(${s})`}>
+					{/* the critic's sentence on a slip of paper, now in quotation marks and signed */}
+					<g transform="translate(0 -170) rotate(-2.5)">
+						<rect x={-cw / 2 + 12} y={-chh / 2 + 20} width={cw} height={chh} fill="#000" opacity={0.4} />
+						<rect x={-cw / 2} y={-chh / 2} width={cw} height={chh} fill={PAPER} />
+						<text x={-cw / 2 + 60} y={-chh / 2 + 56} fill={INK} opacity={0.55} fontFamily={SANS} fontWeight={600} fontSize={16} letterSpacing={3}>
+							CHAPTER 3
+						</text>
+						<text x={-290} y={80} textAnchor="end" fill={INK} fontFamily={SERIF} fontSize={150}>
+							“
+						</text>
+						<text x={0} y={12} textAnchor="middle" fill="#7a7f93" fontFamily={SERIF} fontStyle="italic" fontWeight={300} fontSize={62}>
+							I’m not good enough.
+						</text>
+						<text x={290} y={80} fill={INK} fontFamily={SERIF} fontSize={150}>
+							”
+						</text>
+						<text x={cw / 2 - 70} y={120} textAnchor="end" fill={INK} fontFamily={SERIF} fontStyle="italic" fontWeight={300} fontSize={44}>
+							— Professor Doubt
+						</text>
+					</g>
+					<g fill="#fff" fontFamily={SERIF} textAnchor="middle">
+						<text x={0} y={250} fontSize={118} letterSpacing={-2}>
+							It’s a voice,
+						</text>
+						<text x={0} y={378} fontSize={118} fontStyle="italic" fontWeight={300}>
+							not a fact.
+						</text>
+					</g>
+				</g>
+			</svg>
+			<Frame h={h} episode="CHAPTER 3 · THE VOICE THAT JUDGES YOU" />
+		</AbsoluteFill>
+	);
+};

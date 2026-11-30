@@ -1,6 +1,6 @@
-# Offervisions 2027 · Posting kit (Videos 1–4)
+# Offervisions 2027 · Posting kit (Videos 1–5)
 
-All four Reels are 1080×1920, H.264, under 60 s, and loop. Covers are in `out/2027/covers/`: each Reel has a 9:16 cover and a 4:5 version for a carousel or feed post. Both show the video's final title page with "Listen to the podcast · LINK IN BIO".
+All five Reels are 1080×1920, H.264, under 60 s, and loop. Covers are in `out/2027/covers/`: each Reel has a 9:16 cover and a 4:5 version for a carousel or feed post. Both show the video's final title page with "Listen to the podcast · LINK IN BIO".
 Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggestions, kept separate from the broadcast dates.
 
 ---
@@ -90,7 +90,30 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 
 ---
 
+## Video 5 · Chapter 3 · The Voice That Judges You
+**File:** `out/2027/ov27-v5-chapter3.mp4` (57.4 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter3-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter3-4x5.png` (carousel / feed post)
+**Suggested post:** Sunday, February 7, or the morning of Monday, February 8.
+
+**Caption**
+> "Who do you think you are?" "You'll never do that."
+> I would never talk to a friend the way that voice talked to me.
+>
+> In Chapter 3 we get to know the inner critic. It's usually trying to protect you, and it often borrows other people's words. The first step isn't to win the argument. It's to notice it: it's a voice, not a fact.
+>
+> These two weeks: name your critic, and catch it three times. Each time, say "There it is."
+>
+> Chapter 3 · The Voice That Judges You. Monday, February 8, 11 AM on Big Bang Radio.
+> 🎧 Listen: link in bio
+>
+> If that voice ever becomes very dark, please don't carry it alone: talk to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
+>
+> #Offervisions #InnerCritic #SelfCompassion #MentalHealth #SelfGrowth
+
+**Alt text:** Handwritten pages in a book. In grey pencil: "Who do you think you are?" Later, "I'm not good enough." gets quotation marks drawn around it and is signed "Professor Doubt", followed by "It's a voice, not a fact."
+
+---
+
 **Before posting:**
-- Put the podcast link in your Instagram bio, since all four videos and captions point to it.
+- Put the podcast link in your Instagram bio, since all five videos and captions point to it.
 - When uploading, choose the cover from your camera roll (the files above) instead of a frame from the video.
 - Every claim in the captions comes from your scripts. There are no statistics or promises.
