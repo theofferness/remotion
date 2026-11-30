@@ -27,7 +27,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 ---
 
 ## Chapter 5 · Why We Stay Quiet
-**File:** `out/2027/ov27-v7-chapter5.mp4` (52.6 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter5-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter5-4x5.png` (carousel / feed)
+**File:** `out/2027/ov27-v7-chapter5.mp4` (51.1 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter5-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter5-4x5.png` (carousel / feed)
 **Airs:** Monday, March 8, 11 AM · **Suggested post:** Sunday, March 7, or the morning of March 8.
 
 **Caption**
