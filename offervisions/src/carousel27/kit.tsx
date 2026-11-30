@@ -185,7 +185,7 @@ export const Type: React.FC<{readonly size?: number; readonly color: string; rea
 
 /** Handwriting in pencil or pen. */
 export const Hand: React.FC<{readonly size?: number; readonly color: string; readonly rot?: number; readonly style?: React.CSSProperties; readonly children: React.ReactNode}> = ({size = 52, color, rot = 0, style, children}) => (
-	<div style={{fontFamily: HAND, fontSize: size, fontWeight: 600, lineHeight: 1.12, color, transform: `rotate(${rot}deg)`, ...style}}>{children}</div>
+	<div style={{fontFamily: HAND, fontSize: size, fontWeight: 600, lineHeight: 1.12, color, textShadow: '0 1px 12px rgba(0,0,0,0.18)', transform: `rotate(${rot}deg)`, ...style}}>{children}</div>
 );
 
 /** A hand-drawn strike-through over a line of text (place inside a relatively positioned span). */
@@ -221,7 +221,7 @@ export const SignOff: React.FC<{readonly deck: Deck; readonly line: string; read
 			</Hand>
 			<div style={{fontFamily: SANS, fontSize: 19, fontWeight: 600, letterSpacing: '0.3em', marginTop: 14, color: deck.ink}}>LINK IN BIO</div>
 		</Scrap>
-		<Tape x={360} y={1010} w={360} rot={2}>
+		<Tape x={295} y={1010} w={490} rot={2}>
 			Mondays 11 AM · Big Bang Radio
 		</Tape>
 	</AbsoluteFill>

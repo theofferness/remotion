@@ -19,19 +19,18 @@ const Slide: React.FC<{readonly photo?: string; readonly tint?: string; readonly
 
 // ── Introduction ────────────────────────────────────────────────────────────
 const INTRO: Deck = {ink: '#26211d', pencil: '#a8432f', paper: '#f2eee4', sticky: '#f1e7b8'};
-const IT = {a: '#cfc6b4', b: '#bfb6a2', c: '#d8d1c3'};
 
 const intro: Slide[] = [
 	{
 		id: '01',
 		C: () => (
-			<Slide tint={IT.a}>
+			<Slide photo="carousel/intro-02-dark-stone.jpg">
 				<Scrap x={120} y={360} w={840} h={560} rot={-2} seed={2} color={INTRO.paper}>
 					<Type size={60} color={INTRO.ink} italic>
 						What do I want this year to offer me?
 					</Type>
 				</Scrap>
-				<Tape x={330} y={330} w={420} rot={-4}>
+				<Tape x={280} y={330} w={520} rot={-4}>
 					Offervisions · The introduction
 				</Tape>
 				<Hand size={46} color={INTRO.paper} rot={-3} style={{position: 'absolute', right: 110, bottom: 210}}>
@@ -43,7 +42,7 @@ const intro: Slide[] = [
 	{
 		id: '02',
 		C: () => (
-			<Slide tint={IT.b}>
+			<Slide photo="carousel/intro-01-fog.jpg">
 				<Sticky x={230} y={330} size={620} rot={2.5} color={INTRO.sticky}>
 					<Type size={54} color={INTRO.ink}>
 						This year is built like a book.
@@ -58,8 +57,8 @@ const intro: Slide[] = [
 	{
 		id: '03',
 		C: () => (
-			<Slide tint={IT.c}>
-				<Card x={130} y={300} w={820} h={700} rot={-1.5}>
+			<Slide photo="carousel/intro-03-dawn-sky.jpg">
+				<Card x={130} y={360} w={820} h={560} rot={-1.5}>
 					<Hand size={74} color={INTRO.pencil} style={{height: 70}}>
 						hi, I&apos;m Lucia.
 					</Hand>
@@ -81,7 +80,7 @@ const intro: Slide[] = [
 				['Epilogue', 'Clear the Way', '#f3ede2', '#1f1f1f'],
 			];
 			return (
-				<Slide tint={IT.a}>
+				<Slide photo="carousel/intro-01-fog.jpg">
 					<Hand size={64} color={INTRO.ink} rot={-2} style={{position: 'absolute', left: 120, top: 190}}>
 						four parts, one for each season.
 					</Hand>
@@ -102,7 +101,7 @@ const intro: Slide[] = [
 	{
 		id: '05',
 		C: () => (
-			<Slide tint={IT.b}>
+			<Slide photo="carousel/intro-02-dark-stone.jpg">
 				<Scrap x={150} y={420} w={780} h={440} rot={1.5} seed={5} color={INTRO.paper}>
 					<Type size={58} color={INTRO.ink} italic>
 						You take what fits and leave the rest.
@@ -114,8 +113,8 @@ const intro: Slide[] = [
 	{
 		id: '06',
 		C: () => (
-			<Slide tint={IT.c}>
-				<Card x={120} y={250} w={840} h={840} rot={1}>
+			<Slide photo="carousel/intro-03-dawn-sky.jpg">
+				<Card x={120} y={290} w={840} h={720} rot={1}>
 					<Type size={40} color={INTRO.ink} style={{height: 64}}>
 						Take a slow breath in, and let it out.
 					</Type>
@@ -132,24 +131,23 @@ const intro: Slide[] = [
 			</Slide>
 		),
 	},
-	{id: '07', C: () => <SignOff deck={INTRO} line="The introduction" tint={IT.a} />},
+	{id: '07', C: () => <SignOff deck={INTRO} line="The introduction" photo="carousel/intro-01-fog.jpg" />},
 ];
 
 // ── Chapter 1 · Letting Go of Resolutions (Winter) ─────────────────────────
 const CH1: Deck = {ink: '#1d2550', pencil: '#b23a2c', paper: '#f2f0ea', sticky: '#dfe6f0'};
-const C1 = {a: '#b9c1cc', b: '#a9b2bf', c: '#c7cdd6'};
 
 const ch1: Slide[] = [
 	{
 		id: '01',
 		C: () => (
-			<Slide tint={C1.a}>
+			<Slide photo="carousel/winter-02-snow-branches.jpg">
 				<Scrap x={120} y={380} w={840} h={520} rot={-1.5} seed={3} color={CH1.paper}>
 					<Type size={64} color={CH1.ink} italic>
 						Why do resolutions fade so fast?
 					</Type>
 				</Scrap>
-				<Tape x={290} y={350} w={500} rot={3}>
+				<Tape x={250} y={350} w={580} rot={3}>
 					Chapter 1 · Letting go of resolutions
 				</Tape>
 			</Slide>
@@ -158,7 +156,7 @@ const ch1: Slide[] = [
 	{
 		id: '02',
 		C: () => (
-			<Slide tint={C1.b}>
+			<Slide photo="carousel/winter-03-ice.jpg">
 				<Sticky x={240} y={300} size={600} rot={-3} color={CH1.sticky}>
 					<Type size={52} color={CH1.ink}>
 						<Strike color={CH1.pencil}>I&apos;ll go to the gym</Strike>
@@ -175,7 +173,7 @@ const ch1: Slide[] = [
 	{
 		id: '03',
 		C: () => (
-			<Slide tint={C1.c}>
+			<Slide photo="carousel/winter-01-frost-glass.jpg">
 				<Scrap x={140} y={450} w={800} h={420} rot={2} seed={8} color={CH1.paper}>
 					<Type size={58} color={CH1.ink} italic>
 						A goal built on “should” has no roots.
@@ -187,7 +185,7 @@ const ch1: Slide[] = [
 	{
 		id: '04',
 		C: () => (
-			<Slide tint={C1.a}>
+			<Slide photo="carousel/winter-04-snow-field.jpg">
 				<Card x={110} y={190} w={760} h={380} rot={-3}>
 					<Hand size={44} color={CH1.pencil} style={{height: 70}}>
 						a resolution says
@@ -196,7 +194,7 @@ const ch1: Slide[] = [
 						“I will do this.”
 					</Type>
 				</Card>
-				<Card x={210} y={560} w={760} h={440} rot={2}>
+				<Card x={210} y={560} w={760} h={360} rot={2}>
 					<Hand size={44} color={CH1.pencil} style={{height: 70}}>
 						an intention says
 					</Hand>
@@ -204,7 +202,7 @@ const ch1: Slide[] = [
 						“This is how I want to feel and who I want to be.”
 					</Type>
 				</Card>
-				<Hand size={46} color="#fff" rot={-1.5} style={{position: 'absolute', left: 110, right: 110, top: 1060, textAlign: 'center'}}>
+				<Hand size={46} color={CH1.ink} rot={-1.5} style={{position: 'absolute', left: 110, right: 110, top: 990, textAlign: 'center'}}>
 					a resolution can break. an intention bends and comes back with you.
 				</Hand>
 			</Slide>
@@ -213,8 +211,8 @@ const ch1: Slide[] = [
 	{
 		id: '05',
 		C: () => (
-			<Slide tint={C1.b}>
-				<Card x={120} y={290} w={840} h={760} rot={-1}>
+			<Slide photo="carousel/winter-02-snow-branches.jpg">
+				<Card x={120} y={330} w={840} h={640} rot={-1}>
 					<Type size={42} color={CH1.ink} style={{height: 64}}>
 						Why did I want this?
 					</Type>
@@ -238,7 +236,7 @@ const ch1: Slide[] = [
 	{
 		id: '06',
 		C: () => (
-			<Slide tint={C1.c}>
+			<Slide photo="carousel/winter-03-ice.jpg">
 				<Scrap x={150} y={430} w={780} h={460} rot={-2} seed={12} color={CH1.paper}>
 					<Type size={60} color={CH1.ink} italic>
 						Letting go isn&apos;t failing.
@@ -252,7 +250,7 @@ const ch1: Slide[] = [
 	{
 		id: '07',
 		C: () => (
-			<Slide tint={C1.a}>
+			<Slide photo="carousel/winter-01-frost-glass.jpg">
 				<Sticky x={210} y={330} size={660} rot={2} color="#f1e7b8">
 					<Hand size={46} color={CH1.pencil} style={{marginBottom: 30}}>
 						this week&apos;s challenge
@@ -264,7 +262,7 @@ const ch1: Slide[] = [
 			</Slide>
 		),
 	},
-	{id: '08', C: () => <SignOff deck={CH1} line="Chapter 1 · Letting Go of Resolutions" tint={C1.b} />},
+	{id: '08', C: () => <SignOff deck={CH1} line="Chapter 1 · Letting Go of Resolutions" photo="carousel/winter-04-snow-field.jpg" />},
 ];
 
 export const CAROUSELS: Record<string, Slide[]> = {Intro: intro, Chapter1: ch1};
