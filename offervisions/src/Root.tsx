@@ -23,6 +23,7 @@ import {Chapter3, CH3_FRAMES} from './reels2027/Chapter3';
 import {ChapterBook, chapterFrames} from './reels2027/book/ChapterBook';
 import {ChapterCover} from './reels2027/book/CoverBook';
 import {CHAPTERS} from './reels2027/book/chapters';
+import {CAROUSELS} from './carousel27/decks';
 import {CoverChapter1, CoverChapter2, CoverChapter3, CoverDarkroom, CoverIntro} from './reels2027/CoverArt';
 import {defaultProps, offervisionsSchema} from './schema';
 import {getTotalFrames} from './timing';
@@ -53,6 +54,7 @@ export const RemotionRoot: React.FC = () => {
 			<Folder name="OV2027-Campaign">
 				<Composition id="OV27-V1-IntroBook" component={IntroBook} fps={30} width={1080} height={1920} durationInFrames={INTRO_BOOK_FRAMES} />
 				<Composition id="OV27-V1-OpeningCredits" component={OpeningCredits} fps={30} width={1080} height={1920} durationInFrames={OPENING_FRAMES} />
+				{Object.entries(CAROUSELS).flatMap(([deck, slides]) => slides.map((sl) => <Still key={`${deck}-${sl.id}`} id={`Carousel-${deck}-${sl.id}`} component={sl.C} width={1080} height={1350} />))}
 				<Still id="Cover-Intro-9x16" component={CoverIntro} width={1080} height={1920} defaultProps={{h: 1920}} />
 				<Still id="Cover-Intro-4x5" component={CoverIntro} width={1080} height={1350} defaultProps={{h: 1350}} />
 				<Still id="Cover-Darkroom-9x16" component={CoverDarkroom} width={1080} height={1920} defaultProps={{h: 1920}} />
