@@ -248,7 +248,7 @@ export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'; re
 					<text x={PW / 2} y={548} fontFamily={SERIF} fontSize={124} letterSpacing={-2}>
 						{c.chapter}
 					</text>
-					<text x={PW / 2} y={628} fontFamily={SANS} fontSize={42} fontWeight={600}>
+					<text x={PW / 2} y={628} fontFamily={SANS} fontSize={Math.min(42, Math.round(620 / (c.title.length * 0.57)))} fontWeight={600}>
 						{c.title}
 					</text>
 					<line x1={PW / 2 - 34} y1={684} x2={PW / 2 + 34} y2={684} stroke={look.ink} strokeWidth={1.4} opacity={0.5} />
