@@ -91,7 +91,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 ---
 
 ## Video 5 · Chapter 3 · The Voice That Judges You
-**File:** `out/2027/ov27-v5-chapter3.mp4` (57.4 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter3-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter3-4x5.png` (carousel / feed post)
+**File:** `out/2027/ov27-v5-chapter3.mp4` (57.9 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter3-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter3-4x5.png` (carousel / feed post)
 **Suggested post:** Sunday, February 7, or the morning of Monday, February 8.
 
 **Caption**
@@ -100,7 +100,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 >
 > In Chapter 3 we get to know the inner critic. It's usually trying to protect you, and it often borrows other people's words. The first step isn't to win the argument. It's to notice it: it's a voice, not a fact.
 >
-> These two weeks: name your critic, and catch it three times. Each time, say "There it is."
+> These two weeks: name your critic, and catch it three times. Each time, acknowledge it, then let it go.
 >
 > Chapter 3 · The Voice That Judges You. Monday, February 8, 11 AM on Big Bang Radio.
 > 🎧 Listen: link in bio

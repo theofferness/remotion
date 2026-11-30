@@ -31,7 +31,7 @@ export const CH3_COPY = {
 	signed: '— Professor Doubt',
 	voice: ['It’s a voice,', 'not a fact.'],
 	challenge: ['These two weeks:', 'Name your critic.', 'Catch it', 'three times.'],
-	thereItIs: 'Each time, say: “There it is.”',
+	thereItIs: ['Each time, acknowledge it.', 'Then let it go.'],
 	cta: 'Listen to the podcast',
 };
 
@@ -54,11 +54,11 @@ export const T5 = {
 	signed: 1060,
 	voice: 1120,
 	challenge: 1286,
-	tally: [1398, 1412, 1426],
-	thereItIs: 1446,
-	riffle: [1540, 1600],
-	cta: 1630,
-	end: 1722,
+	tally: [1380, 1392, 1404],
+	thereItIs: 1420,
+	riffle: [1555, 1615],
+	cta: 1645,
+	end: 1737,
 } as const;
 export const CH3_FRAMES = T5.end;
 
@@ -89,10 +89,10 @@ const KEYS: Key[] = [
 	{f: 994, x: 540, y: 860, s: 1.32},
 	{f: 1236, x: 540, y: 900, s: 1.32},
 	{f: 1270, x: -180, y: 910, s: 1.29},
-	{f: 1520, x: -180, y: 910, s: 1.29},
-	{f: 1540, x: 180, y: 930, s: 0.75},
-	{f: 1600, x: 180, y: 930, s: 0.75},
-	{f: 1624, ...HOME},
+	{f: 1535, x: -180, y: 910, s: 1.29},
+	{f: 1555, x: 180, y: 930, s: 0.75},
+	{f: 1615, x: 180, y: 930, s: 0.75},
+	{f: 1639, ...HOME},
 	{f: T5.end, ...HOME},
 ];
 const camera = (f: number) => {
@@ -183,7 +183,7 @@ const PageVoice: React.FC = () => {
 };
 
 const C_LINES = [lineOf(CH3_COPY.challenge[0], 72, 250, 46, true), lineOf(CH3_COPY.challenge[1], 72, 390, 70), lineOf(CH3_COPY.challenge[2], 72, 510, 70), lineOf(CH3_COPY.challenge[3], 72, 594, 70, true)];
-const C_THERE = [lineOf(CH3_COPY.thereItIs, 72, 850, 40, true)];
+const C_THERE = [lineOf(CH3_COPY.thereItIs[0], 72, 830, 44, true), lineOf(CH3_COPY.thereItIs[1], 72, 892, 44, true)];
 
 /** The back of page 3 – this fortnight's challenge, with three tally marks. */
 const ProtectBack: React.FC<{readonly done?: boolean}> = ({done = false}) => {
