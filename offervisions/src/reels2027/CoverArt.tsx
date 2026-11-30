@@ -29,14 +29,14 @@ const Backdrop: React.FC<{readonly color: string; readonly seed: number}> = ({co
 
 /** The series frame: logo + wordmark on top, episode + slot at the bottom. */
 const Frame: React.FC<{readonly h: number; readonly episode: string; readonly color?: string}> = ({h, episode, color = '#fff'}) => {
-	const top = h > 1500 ? 160 : 52;
+	const top = h > 1500 ? 170 : 70;
 	const bottom = h > 1500 ? h - 220 : h - 124;
-	const lw = 128;
+	const lw = 92;
 	return (
 		<>
 			<div style={{position: 'absolute', top, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 				<Img src={staticFile(`brand/offervisions-logo-${color === '#fff' ? 'white' : 'black'}.png`)} style={{width: lw, height: lw * RATIO}} />
-				<div style={{marginTop: 20, fontFamily: SANS, fontSize: 31, letterSpacing: '0.36em', color, paddingLeft: '0.36em'}}>OFFERVISIONS</div>
+				<div style={{marginTop: 18, fontFamily: SANS, fontSize: 22, letterSpacing: '0.42em', color, paddingLeft: '0.42em'}}>OFFERVISIONS</div>
 			</div>
 			<div style={{position: 'absolute', top: bottom, left: 0, right: 0, textAlign: 'center', color}}>
 				<div style={{fontFamily: SANS, fontWeight: 600, fontSize: 31, letterSpacing: '0.16em', paddingLeft: '0.16em'}}>{episode}</div>
