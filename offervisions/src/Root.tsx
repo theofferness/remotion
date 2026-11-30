@@ -20,6 +20,9 @@ import {DARKROOM_FRAMES, WinterDarkroom} from './reels2027/WinterDarkroom';
 import {Chapter1, CH1_FRAMES} from './reels2027/Chapter1';
 import {Chapter2, CH2_FRAMES} from './reels2027/Chapter2';
 import {Chapter3, CH3_FRAMES} from './reels2027/Chapter3';
+import {ChapterBook, chapterFrames} from './reels2027/book/ChapterBook';
+import {ChapterCover} from './reels2027/book/CoverBook';
+import {CHAPTERS} from './reels2027/book/chapters';
 import {CoverChapter1, CoverChapter2, CoverChapter3, CoverDarkroom, CoverIntro} from './reels2027/CoverArt';
 import {defaultProps, offervisionsSchema} from './schema';
 import {getTotalFrames} from './timing';
@@ -60,6 +63,13 @@ export const RemotionRoot: React.FC = () => {
 				<Still id="Cover-Chapter2-4x5" component={CoverChapter2} width={1080} height={1350} defaultProps={{h: 1350}} />
 				<Still id="Cover-Chapter3-9x16" component={CoverChapter3} width={1080} height={1920} defaultProps={{h: 1920}} />
 				<Still id="Cover-Chapter3-4x5" component={CoverChapter3} width={1080} height={1350} defaultProps={{h: 1350}} />
+				{CHAPTERS.map((c) => (
+					<React.Fragment key={c.id}>
+						<Composition id={`OV27-${c.id}`} component={ChapterBook} fps={30} width={1080} height={1920} durationInFrames={chapterFrames(c)} defaultProps={{spec: c}} />
+						<Still id={`Cover-${c.id}-9x16`} component={ChapterCover} width={1080} height={1920} defaultProps={{spec: c, h: 1920}} />
+						<Still id={`Cover-${c.id}-4x5`} component={ChapterCover} width={1080} height={1350} defaultProps={{spec: c, h: 1350}} />
+					</React.Fragment>
+				))}
 				<Composition id="OV27-V5-Chapter3" component={Chapter3} fps={30} width={1080} height={1920} durationInFrames={CH3_FRAMES} />
 				<Composition id="OV27-V4-Chapter2" component={Chapter2} fps={30} width={1080} height={1920} durationInFrames={CH2_FRAMES} />
 				<Composition id="OV27-V3-Chapter1" component={Chapter1} fps={30} width={1080} height={1920} durationInFrames={CH1_FRAMES} />

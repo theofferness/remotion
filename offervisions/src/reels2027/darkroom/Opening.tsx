@@ -21,6 +21,10 @@ export const OPENING_COPY = {
 };
 
 /** Beats (frames @30 fps). */
+/** The season a book belongs to: its cover/page colour, its ink, which logo file, and its part line. */
+export type SeasonLook = {readonly bg: string; readonly ink: string; readonly logo: 'white' | 'black'; readonly part: string; readonly theme: string; readonly room?: readonly [string, string]};
+export const SeasonCtx = React.createContext<SeasonLook>({bg: NAVY, ink: '#ffffff', logo: 'white', part: 'PART ONE · WINTER', theme: 'Visualisation'});
+
 export const OB = {
 	hand: [4, 48],
 	o: [24, 74],
@@ -224,13 +228,14 @@ const FirstPageBack: React.FC = () => (
 
 /** Chapter 1 – a navy part-opener, set like the covers. */
 export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'; readonly chapter?: string; readonly title?: string; readonly date?: string}> = ({footer = 'season', chapter, title, date = 'Monday, January 18'}) => {
-	const c = {...OPENING_COPY.chapter, chapter: chapter ?? OPENING_COPY.chapter.chapter, title: title ?? OPENING_COPY.chapter.title};
+	const look = React.useContext(SeasonCtx);
+	const c = {...OPENING_COPY.chapter, part: look.part, theme: look.theme, chapter: chapter ?? OPENING_COPY.chapter.chapter, title: title ?? OPENING_COPY.chapter.title};
 	return (
-		<div style={{position: 'absolute', inset: 0, background: NAVY, overflow: 'hidden'}}>
+		<div style={{position: 'absolute', inset: 0, background: look.bg, overflow: 'hidden'}}>
 			<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 80% 60% at 50% 38%, rgba(255,255,255,0.06), transparent 70%)'}} />
 			<svg width={PW} height={PH} viewBox={`0 0 ${PW} ${PH}`} style={{position: 'absolute', inset: 0}}>
-				<image href={staticFile('brand/offervisions-logo-white.png')} x={PW / 2 - 56} y={100} width={112} height={112 * RATIO} />
-				<g fill="#fff" textAnchor="middle">
+				<image href={staticFile(`brand/offervisions-logo-${look.logo}.png`)} x={PW / 2 - 56} y={100} width={112} height={112 * RATIO} />
+				<g fill={look.ink} textAnchor="middle">
 					<text x={PW / 2} y={250} fontFamily={SANS} fontSize={18} letterSpacing={6.5}>
 						OFFERVISIONS
 					</text>
@@ -246,7 +251,7 @@ export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'; re
 					<text x={PW / 2} y={628} fontFamily={SANS} fontSize={42} fontWeight={600}>
 						{c.title}
 					</text>
-					<line x1={PW / 2 - 34} y1={684} x2={PW / 2 + 34} y2={684} stroke="#fff" strokeWidth={1.4} opacity={0.5} />
+					<line x1={PW / 2 - 34} y1={684} x2={PW / 2 + 34} y2={684} stroke={look.ink} strokeWidth={1.4} opacity={0.5} />
 					{footer === 'season' ? (
 						<>
 							<text x={PW / 2} y={758} fontFamily={SERIF} fontStyle="italic" fontSize={38} fontWeight={300}>
@@ -283,7 +288,11 @@ const LH = LW * RATIO;
 const LX = CW / 2 - LW / 2;
 const LY = 380 - LH / 2;
 
-export const CoverFront: React.FC<{readonly still?: boolean; readonly color?: string}> = ({still = false, color = NAVY}) => {
+export const CoverFront: React.FC<{readonly still?: boolean; readonly color?: string}> = ({still = false, color}) => {
+	const look = React.useContext(SeasonCtx);
+	const bg = color ?? look.bg;
+	const logo = color ? 'white' : look.logo;
+	const ink = color ? '#ffffff' : look.ink;
 	const cf = useCurrentFrame();
 	const f = still ? 0 : cf; // `still` = the cover exactly as the video's first frame shows it
 	const hand = p(f, OB.hand[0], OB.hand[1], EXPO_OUT);
@@ -294,7 +303,7 @@ export const CoverFront: React.FC<{readonly still?: boolean; readonly color?: st
 	const glow = oIn * (1 - p(f, OB.o[1], OB.o[1] + 50, IN_OUT) * 0.6);
 	const wordmark = p(f, OB.pullBack[0] + 6, OB.pullBack[1], QUART_OUT);
 	return (
-		<div style={{position: 'absolute', inset: 0, background: color, overflow: 'hidden'}}>
+		<div style={{position: 'absolute', inset: 0, background: bg, overflow: 'hidden'}}>
 			{/* light falling on the cloth */}
 			<div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle 420px at 50% ${(380 / CH) * 100}%, rgba(255,255,255,${0.035 + 0.05 * handIn}), transparent 72%)`}} />
 			<Grain seed={21} opacity={0.07} />
@@ -303,12 +312,12 @@ export const CoverFront: React.FC<{readonly still?: boolean; readonly color?: st
 				<div style={{position: 'absolute', left: 0.589 * LW - 130, top: 0.40 * LH - 130, width: 260, height: 260, borderRadius: 130, background: 'radial-gradient(circle, rgba(170,190,255,0.22), transparent 68%)', opacity: glow, transform: `scale(${mix(0.6, 1.15, o)})`}} />
 				{/* the hand rises, offering */}
 				<Img
-					src={staticFile('brand/parts/logo-white-hand.png')}
+					src={staticFile(`brand/parts/logo-${logo}-hand.png`)}
 					style={{position: 'absolute', inset: 0, width: '100%', opacity: handIn, transformOrigin: '8% 90%', transform: `translateY(${(1 - hand) * 46}px) rotate(${(1 - hand) * -6}deg)`, filter: `blur(${(1 - handIn) * 3}px)`}}
 				/>
 				{/* the O lifts out of the hand into its place above it */}
 				<Img
-					src={staticFile('brand/parts/logo-white-o.png')}
+					src={staticFile(`brand/parts/logo-${logo}-o.png`)}
 					style={{
 						position: 'absolute',
 						inset: 0,
@@ -322,12 +331,12 @@ export const CoverFront: React.FC<{readonly still?: boolean; readonly color?: st
 			</div>
 			<svg width={CW} height={CH} style={{position: 'absolute', inset: 0}}>
 				<g opacity={0.82}>
-					{still ? null : <Written id="motto" lines={MOTTO_LINE} start={OB.motto} color="#ffffff" speed={0.11} outline={false} feather={0.5} />}
+					{still ? null : <Written id="motto" lines={MOTTO_LINE} start={OB.motto} color={ink} speed={0.11} outline={false} feather={0.5} />}
 				</g>
-				<text x={CW / 2} y={CH - 92} textAnchor="middle" fill="#fff" opacity={0.75 * wordmark} fontFamily={SANS} fontSize={17} letterSpacing={7}>
+				<text x={CW / 2} y={CH - 92} textAnchor="middle" fill={ink} opacity={0.75 * wordmark} fontFamily={SANS} fontSize={17} letterSpacing={7}>
 					OFFERVISIONS
 				</text>
-				<text x={CW / 2} y={CH - 62} textAnchor="middle" fill="#fff" opacity={0.45 * wordmark} fontFamily={SANS} fontSize={13} letterSpacing={5}>
+				<text x={CW / 2} y={CH - 62} textAnchor="middle" fill={ink} opacity={0.45 * wordmark} fontFamily={SANS} fontSize={13} letterSpacing={5}>
 					2027
 				</text>
 			</svg>
@@ -337,13 +346,16 @@ export const CoverFront: React.FC<{readonly still?: boolean; readonly color?: st
 	);
 };
 
-export const CoverInside: React.FC<{readonly color?: string}> = ({color = '#10152d'}) => (
-	<div style={{position: 'absolute', inset: 0, background: color}}>
+export const CoverInside: React.FC<{readonly color?: string}> = ({color}) => {
+	const look = React.useContext(SeasonCtx);
+	return (
+	<div style={{position: 'absolute', inset: 0, background: color ?? (look.bg === NAVY ? '#10152d' : look.bg), filter: color || look.bg === NAVY ? undefined : 'brightness(0.82)'}}>
 		<div style={{position: 'absolute', inset: 14, border: '1px solid rgba(255,255,255,0.07)'}} />
 		<Grain seed={33} opacity={0.05} />
 		<Gutter side="left" strength={0.4} />
 	</div>
-);
+	);
+};
 
 /* ───────────────────────── 3D page with a real curl ───────────────────────── */
 
@@ -464,7 +476,7 @@ export const Opening: React.FC = () => {
  * The first frame of the video, re-usable: the camera close on the navy cover, before the hand rises.
  * The last scene dissolves into this, so the Reel loops seamlessly.
  */
-export const LoopFrame: React.FC<{readonly color?: string}> = ({color = NAVY}) => (
+export const LoopFrame: React.FC<{readonly color?: string}> = ({color}) => (
 	<AbsoluteFill>
 		<div style={{position: 'absolute', inset: 0, transformOrigin: ORIGIN, transform: 'scale(2)'}}>
 			<div style={{position: 'absolute', left: CX, top: CY, width: CW, height: CH}}>

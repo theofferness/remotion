@@ -19,7 +19,7 @@ const BLACK = '#0d0d0d';
 
 type CoverProps = {readonly h: number};
 
-const Backdrop: React.FC<{readonly color: string; readonly seed: number}> = ({color, seed}) => (
+export const Backdrop: React.FC<{readonly color: string; readonly seed: number}> = ({color, seed}) => (
 	<AbsoluteFill style={{backgroundColor: color}}>
 		<AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 60% at 50% 46%, rgba(255,255,255,0.07), transparent 70%)'}} />
 		<AbsoluteFill style={{background: 'radial-gradient(ellipse 100% 85% at 50% 50%, transparent 55%, rgba(0,0,0,0.45) 100%)'}} />
@@ -28,7 +28,7 @@ const Backdrop: React.FC<{readonly color: string; readonly seed: number}> = ({co
 );
 
 /** The series frame: logo + wordmark on top, episode + slot at the bottom. */
-const Frame: React.FC<{readonly h: number; readonly episode: string; readonly color?: string}> = ({h, episode, color = '#fff'}) => {
+export const Frame: React.FC<{readonly h: number; readonly episode: string; readonly color?: string}> = ({h, episode, color = '#fff'}) => {
 	const top = h > 1500 ? 170 : 70;
 	const bottom = h > 1500 ? h - 220 : h - 124;
 	const lw = 92;
