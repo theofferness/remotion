@@ -97,20 +97,20 @@ export const IntroDoorSlide: React.FC = () => (
 				<path d={`M ${R - 9} ${BASE} L ${R - 9} ${TOP + RAD + 4} L ${R} ${TOP + RAD} L ${R} ${BASE} Z`} fill="#cbbb9f" opacity={0.8} />
 				{/* the door, swung open inwards on its left hinge */}
 				<path
-					d={`M ${L} ${BASE} L ${L} ${TOP + RAD} C ${L + 4} ${TOP + 22}, ${L + 22} ${TOP + 12}, ${L + 40} ${TOP + 14} L ${L + 40} ${BASE - 7} Z`}
+					d={`M ${L} ${BASE} L ${L} ${TOP + RAD} A 20 ${RAD - 4} 0 0 1 ${L + 40} ${TOP + RAD} L ${L + 40} ${BASE - 7} Z`}
 					fill="url(#dr-wood)"
 				/>
 				<path
-					d={`M ${L} ${BASE} L ${L} ${TOP + RAD} C ${L + 4} ${TOP + 22}, ${L + 22} ${TOP + 12}, ${L + 40} ${TOP + 14} L ${L + 40} ${BASE - 7} Z`}
+					d={`M ${L} ${BASE} L ${L} ${TOP + RAD} A 20 ${RAD - 4} 0 0 1 ${L + 40} ${TOP + RAD} L ${L + 40} ${BASE - 7} Z`}
 					fill="#fff"
 					filter="url(#dr-grain)"
 					opacity={0.35}
 				/>
 				{/* recessed panels */}
-				<path d={`M ${L + 8} ${TOP + 70} L ${L + 33} ${TOP + 66} L ${L + 33} ${TOP + 128} L ${L + 8} ${TOP + 130} Z`} fill="none" stroke="#1a110b" strokeOpacity={0.7} strokeWidth={1.4} />
+				<path d={`M ${L + 8} ${TOP + 130} L ${L + 8} ${TOP + RAD + 4} A 12.5 ${RAD - 22} 0 0 1 ${L + 33} ${TOP + RAD + 4} L ${L + 33} ${TOP + 128} Z`} fill="none" stroke="#1a110b" strokeOpacity={0.7} strokeWidth={1.4} />
 				<path d={`M ${L + 8} ${TOP + 146} L ${L + 33} ${TOP + 143} L ${L + 33} ${BASE - 22} L ${L + 8} ${BASE - 18} Z`} fill="none" stroke="#1a110b" strokeOpacity={0.7} strokeWidth={1.4} />
 				{/* lit edge of the door */}
-				<path d={`M ${L + 40} ${TOP + 14} L ${L + 44} ${TOP + 16} L ${L + 44} ${BASE - 8} L ${L + 40} ${BASE - 7} Z`} fill="#e9d2ae" />
+				<path d={`M ${L + 40} ${TOP + RAD} L ${L + 44} ${TOP + RAD + 2} L ${L + 44} ${BASE - 8} L ${L + 40} ${BASE - 7} Z`} fill="#e9d2ae" />
 				{/* small brass handle */}
 				<circle cx={L + 35} cy={TOP + 138} r={2.6} fill="#d7b46a" />
 				{/* the door's soft shadow on the floor inside */}
