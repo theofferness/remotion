@@ -34,7 +34,8 @@
     "transcribe": "node scripts/transcribe.mjs",
     "post-sheet": "node scripts/post-sheet.mjs",
     "render": "remotion render",
-    "render-all": "node scripts/render-all.mjs"
+    "render-all": "node scripts/render-all.mjs",
+    "fetch-ted": "bash scripts/fetch-ted.sh"
   },
   "allowScripts": {
     "esbuild": false

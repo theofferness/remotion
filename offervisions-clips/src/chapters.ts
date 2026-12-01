@@ -25,7 +25,14 @@ export type Chapter = {
   // Optional picture-only inserts while the voice keeps running (a J-cut), e.g. to
   // cover a slide. at = seconds into the clip, from = seconds in the speech file.
   // position = where to aim the vertical crop, e.g. "30% center".
-  cutaways?: { at: number; duration: number; from: number; position?: string }[];
+  cutaways?: {
+    at: number;
+    duration: number;
+    from: number;
+    position?: string;
+  }[];
+  // Where to aim the vertical crop of the main footage, e.g. "40% center".
+  focus?: string;
   sample: string;
 };
 
@@ -169,8 +176,7 @@ export const CHAPTERS: Chapter[] = [
     keyword: "truth",
     clipStart: 0,
     clipEnd: 22,
-    sample:
-      "Speaking your truth is the most powerful tool we all have.",
+    sample: "Speaking your truth is the most powerful tool we all have.",
   },
   {
     id: "07-running-on-empty",
@@ -187,8 +193,16 @@ export const CHAPTERS: Chapter[] = [
     hook: "Proud of how little you sleep?",
     commentary: "Rest is not the reward for the work. It is part of it.",
     keyword: "sleep",
-    clipStart: 0,
-    clipEnd: 22,
+    // Source: official TED stream, npm run fetch-ted -- 07-running-on-empty https://www.ted.com/talks/arianna_huffington_how_to_succeed_get_more_sleep
+    clipStart: 55.95,
+    clipEnd: 82.75,
+    focus: "52% center",
+    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
+    cutaways: [
+      { at: 10.5, duration: 4.97, from: 96.71, position: "49% center" },
+      { at: 15.17, duration: 4.97, from: 150.9, position: "46% center" },
+      { at: 19.83, duration: 4.97, from: 119.84, position: "45% center" },
+    ],
     sample: "[sample captions] Sleep your way to the top.",
   },
   {
@@ -205,9 +219,11 @@ export const CHAPTERS: Chapter[] = [
     sensitive: false,
     hook: "when did you last do nothing at all",
     commentary: "going nowhere might be the trip you need most.",
-    keyword: "nowhere",
-    clipStart: 0,
-    clipEnd: 22,
+    keyword: "still",
+    // Source: official TED stream, npm run fetch-ted -- 08-the-art-of-rest https://www.ted.com/talks/pico_iyer_the_art_of_stillness
+    clipStart: 874.3,
+    clipEnd: 893.05,
+    focus: "48% center",
     sample: "[sample captions] The art of stillness, going nowhere.",
   },
   {
@@ -224,9 +240,16 @@ export const CHAPTERS: Chapter[] = [
     sensitive: true,
     hook: "“I'm fine”",
     commentary: "You don't have to be fine to be worth talking to.",
-    keyword: "fine",
-    clipStart: 0,
-    clipEnd: 22,
+    keyword: "depression",
+    // Source: official TED stream, npm run fetch-ted -- 09-behind-im-fine https://www.ted.com/talks/kevin_breel_confessions_of_a_depressed_comic
+    clipStart: 46.3,
+    clipEnd: 67.75,
+    focus: "51% center",
+    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
+    cutaways: [
+      { at: 14.5, duration: 3.3, from: 113.4, position: "48% center" },
+      { at: 17.5, duration: 3.3, from: 191.4, position: "50% center" },
+    ],
     sample: "[sample captions] Smiling on the outside, struggling inside.",
   },
   {
@@ -243,9 +266,16 @@ export const CHAPTERS: Chapter[] = [
     sensitive: true,
     hook: "Why is asking for help so hard?",
     commentary: "Asking is not weakness. It is trust.",
-    keyword: "asking",
-    clipStart: 0,
-    clipEnd: 22,
+    keyword: "ask",
+    // Source: official TED stream, npm run fetch-ted -- 10-brave-enough-to-ask https://www.ted.com/talks/amanda_palmer_the_art_of_asking
+    clipStart: 551.35,
+    clipEnd: 580.45,
+    focus: "59% center",
+    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
+    cutaways: [
+      { at: 0, duration: 3.8, from: 520.02, position: "55% center" },
+      { at: 19.5, duration: 4.3, from: 588.09, position: "57% center" },
+    ],
     sample: "[sample captions] The art of asking.",
   },
   {
@@ -341,10 +371,19 @@ export const CHAPTERS: Chapter[] = [
     sensitive: false,
     hook: "Thinking about it instead of doing it?",
     commentary: "You don't need the whole plan. You need the next move.",
-    keyword: "monkey",
-    clipStart: 0,
-    clipEnd: 22,
-    sample: "[sample captions] The panic monster and the instant gratification monkey.",
+    keyword: "procrastinating",
+    // Source: official TED stream, npm run fetch-ted -- 15-lost-in-overthinking https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator
+    clipStart: 765.35,
+    clipEnd: 792.3,
+    focus: "55% center",
+    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
+    cutaways: [
+      { at: 9.0, duration: 4.13, from: 692.4, position: "53% center" },
+      { at: 12.83, duration: 4.13, from: 607.4, position: "52% center" },
+      { at: 16.67, duration: 4.13, from: 750.4, position: "56% center" },
+    ],
+    sample:
+      "[sample captions] The panic monster and the instant gratification monkey.",
   },
   {
     id: "16-listening-within",
@@ -379,9 +418,13 @@ export const CHAPTERS: Chapter[] = [
     sensitive: true,
     hook: "Surrounded by people and still alone?",
     commentary: "One real connection is worth a hundred followers.",
-    keyword: "relationships",
-    clipStart: 0,
-    clipEnd: 22,
+    keyword: "lonely",
+    // Source: official TED stream, npm run fetch-ted -- 17-lonely-in-a-crowd https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness
+    clipStart: 412.0,
+    clipEnd: 440.8,
+    focus: "50% center",
+    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
+    cutaways: [{ at: 0, duration: 3.8, from: 447.2, position: "49% center" }],
     sample: "Good relationships keep us happier and healthier.",
   },
   {
@@ -401,8 +444,7 @@ export const CHAPTERS: Chapter[] = [
     keyword: "paddle",
     clipStart: 0,
     clipEnd: 22,
-    sample:
-      "If you want to change the world, find someone to help you paddle.",
+    sample: "If you want to change the world, find someone to help you paddle.",
   },
   {
     id: "19-what-fear-is-telling-you",
@@ -441,7 +483,8 @@ export const CHAPTERS: Chapter[] = [
     keyword: "forward",
     clipStart: 0,
     clipEnd: 22,
-    sample: "Fall forward. Every failed experiment is one step closer to success.",
+    sample:
+      "Fall forward. Every failed experiment is one step closer to success.",
   },
   {
     id: "21-running-low-in-a-season-of-giving",
@@ -458,8 +501,15 @@ export const CHAPTERS: Chapter[] = [
     hook: "Giving everyone everything but you?",
     commentary: "Saying yes to play is saying yes to yourself.",
     keyword: "play",
-    clipStart: 0,
-    clipEnd: 22,
+    // Source: official TED stream, npm run fetch-ted -- 21-running-low-in-a-season-of-giving https://www.ted.com/talks/shonda_rhimes_my_year_of_saying_yes_to_everything
+    clipStart: 633.4,
+    clipEnd: 656.3,
+    focus: "40% center",
+    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
+    cutaways: [
+      { at: 15.0, duration: 4.3, from: 659.66, position: "47% center" },
+      { at: 19.0, duration: 4.3, from: 599.1, position: "53% center" },
+    ],
     sample: "[sample captions] Saying yes to play when work takes everything.",
   },
   {
@@ -477,8 +527,12 @@ export const CHAPTERS: Chapter[] = [
     hook: "waiting to be happy before you feel grateful?",
     commentary: "gratitude first. the happiness follows.",
     keyword: "grateful",
-    clipStart: 0,
-    clipEnd: 22,
+    // Source: official TED stream, npm run fetch-ted -- 22-the-gift-of-gratitude https://www.ted.com/talks/david_steindl_rast_want_to_be_happy_be_grateful
+    clipStart: 97.4,
+    clipEnd: 125.05,
+    focus: "34% center",
+    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
+    cutaways: [{ at: 0, duration: 5.6, from: 152.4, position: "72% center" }],
     sample:
       "It is not happiness that makes us grateful. It is gratefulness that makes us happy.",
   },
