@@ -1,0 +1,261 @@
+import { Audio, Video } from "@remotion/media";
+import type { Caption } from "@remotion/captions";
+import React, { useMemo } from "react";
+import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { BLACK, FADE_FRAMES, INK, PAPER, SANS, SERIF, WHITE } from "../brand";
+import { pagesFor } from "../captions";
+import type { Chapter } from "../chapters";
+import { BigWords, EditorialWords, PhraseCaptions, StackedWords } from "../components/Captions";
+import { Footage } from "../components/Footage";
+import { useSegmentLength } from "../segment";
+import { ChapterTag, Credit, Hook } from "../components/Overlays";
+
+export type LookProps = {
+  readonly c: Chapter;
+  readonly accent: string;
+  readonly captions: Caption[];
+  readonly src: string | null;
+  readonly brollSrc: string | null;
+};
+
+const TAG_TOP = 300;
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+
+// A. Dark cinematic: darkened black and white, one small phrase at a time.
+export const LookA: React.FC<LookProps> = ({ c, accent, captions, src }) => {
+  const pages = useMemo(() => pagesFor(captions, 1500), [captions]);
+  return (
+    <AbsoluteFill style={{ backgroundColor: BLACK }}>
+      <Footage
+        src={src}
+        trimBeforeS={c.clipStart}
+        label={c.speaker}
+        filter="grayscale(1) brightness(0.6) contrast(1.12)"
+      />
+      <AbsoluteFill
+        style={{
+          background:
+            "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 35%, rgba(0,0,0,0.75) 100%)",
+        }}
+      />
+      <Hook
+        text={c.hook}
+        top={TAG_TOP}
+        style={{ fontFamily: SANS, fontSize: 56, fontWeight: 700, letterSpacing: "-0.02em", color: WHITE }}
+      />
+      <ChapterTag chapter={c.chapter} title={c.title} top={TAG_TOP} color={WHITE} accent={accent} />
+      <PhraseCaptions
+        pages={pages}
+        top={960}
+        style={{
+          fontFamily: SANS,
+          fontSize: 42,
+          fontWeight: 500,
+          letterSpacing: "-0.01em",
+          lineHeight: 1.25,
+          color: WHITE,
+          textShadow: "0 2px 18px rgba(0,0,0,0.6)",
+        }}
+      />
+      <Credit speaker={c.speaker} event={c.event} year={c.year} color={WHITE} />
+    </AbsoluteFill>
+  );
+};
+
+// B. Rounded card: speaker in a rounded box on black, big bold words over it.
+export const LookB: React.FC<LookProps> = ({ c, accent, captions, src }) => {
+  const pages = useMemo(() => pagesFor(captions, 450), [captions]);
+  const card = { left: 70, top: 480, width: 940, height: 880 };
+  return (
+    <AbsoluteFill style={{ backgroundColor: BLACK }}>
+      <div
+        style={{
+          position: "absolute",
+          ...card,
+          borderRadius: 56,
+          overflow: "hidden",
+          backgroundColor: "#111",
+        }}
+      >
+        <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} filter="brightness(0.82)" />
+      </div>
+      <Hook
+        text={c.hook}
+        top={TAG_TOP}
+        style={{ fontFamily: SANS, fontSize: 52, fontWeight: 700, letterSpacing: "-0.025em", color: WHITE }}
+      />
+      <ChapterTag chapter={c.chapter} title={c.title} top={TAG_TOP} color={WHITE} accent={accent} />
+      <BigWords pages={pages} top={card.top + card.height / 2} keyword={c.keyword} accent={accent} />
+      <Credit speaker={c.speaker} event={c.event} year={c.year} color={WHITE} top={card.top + card.height + 44} />
+    </AbsoluteFill>
+  );
+};
+
+// C. Stacked captions: full-screen footage, heavy words synced to the voice.
+export const LookC: React.FC<LookProps> = ({ c, accent, captions, src }) => {
+  const pages = useMemo(() => pagesFor(captions, 1100), [captions]);
+  return (
+    <AbsoluteFill style={{ backgroundColor: BLACK }}>
+      <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} filter="brightness(0.7) saturate(0.9)" />
+      <AbsoluteFill
+        style={{
+          background:
+            "linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 28%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.6) 100%)",
+        }}
+      />
+      <Hook
+        text={c.hook}
+        top={TAG_TOP}
+        style={{ fontFamily: SANS, fontSize: 54, fontWeight: 800, letterSpacing: "-0.025em", color: WHITE }}
+      />
+      <ChapterTag chapter={c.chapter} title={c.title} top={TAG_TOP} color={WHITE} accent={accent} />
+      <StackedWords pages={pages} top={980} keyword={c.keyword} accent={accent} />
+      <Credit speaker={c.speaker} event={c.event} year={c.year} color={WHITE} />
+    </AbsoluteFill>
+  );
+};
+
+// D. Clean editorial: white page, rounded clips, a serif italic keyword.
+export const LookD: React.FC<LookProps> = ({ c, accent, captions, src }) => {
+  const pages = useMemo(() => pagesFor(captions, 1200), [captions]);
+  const box = { left: 130, top: 470, width: 820, height: 900 };
+  return (
+    <AbsoluteFill style={{ backgroundColor: PAPER }}>
+      <div style={{ position: "absolute", ...box }}>
+        <EditorialFrame c={c} src={src} box={box} />
+        <EditorialWords pages={pages} top={box.height / 2} keyword={c.keyword} accent={accent} />
+      </div>
+      <Hook
+        text={c.hook}
+        top={TAG_TOP - 10}
+        style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 66, lineHeight: 1.05, color: INK }}
+      />
+      <ChapterTag chapter={c.chapter} title={c.title} top={TAG_TOP} color={INK} accent={INK} />
+      <Credit speaker={c.speaker} event={c.event} year={c.year} color={INK} top={box.top + box.height + 30} />
+    </AbsoluteFill>
+  );
+};
+
+// The single card and the 2x2 collage are one object: they crossfade in the same box.
+// The main clip stays mounted the whole time, so the voice never cuts.
+const EditorialFrame: React.FC<{
+  c: Chapter;
+  src: string | null;
+  box: { width: number; height: number };
+}> = ({ c, src, box }) => {
+  const frame = useCurrentFrame();
+  const durationInFrames = useSegmentLength();
+  const inAt = Math.round(durationInFrames * 0.38);
+  const outAt = Math.round(durationInFrames * 0.6);
+  const grid = interpolate(
+    frame,
+    [inAt, inAt + 10, outAt, outAt + 10],
+    [0, 1, 1, 0],
+    clamp,
+  );
+  const gap = 20;
+  const tw = (box.width - gap) / 2;
+  const th = (box.height - gap) / 2;
+  // Other moments of the same speech fill the collage tiles.
+  const tiles = [
+    { x: 0, y: 0, offset: 0, pos: "30% center" },
+    { x: tw + gap, y: 0, offset: 9, pos: "70% center" },
+    { x: 0, y: th + gap, offset: 18, pos: "center 30%" },
+    { x: tw + gap, y: th + gap, offset: 27, pos: "center" },
+  ];
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          borderRadius: 44,
+          overflow: "hidden",
+          opacity: 1 - grid,
+        }}
+      >
+        <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} tone="light" />
+      </div>
+      {grid > 0
+        ? tiles.map((t, i) => (
+            <div
+              key={i}
+              style={{
+                position: "absolute",
+                left: t.x,
+                top: t.y,
+                width: tw,
+                height: th,
+                borderRadius: 28,
+                overflow: "hidden",
+                opacity: grid,
+              }}
+            >
+              <Footage
+                src={src}
+                trimBeforeS={c.clipStart + t.offset}
+                label={`${c.speaker} ${i + 1}`}
+                muted
+                objectPosition={t.pos}
+                tone="light"
+              />
+            </div>
+          ))
+        : null}
+    </>
+  );
+};
+
+// E. Soft and warm: warm b-roll under the voice, thin lowercase captions.
+export const LookE: React.FC<LookProps> = ({ c, accent, captions, src, brollSrc }) => {
+  const pages = useMemo(() => pagesFor(captions, 1700), [captions]);
+  const { fps } = useVideoConfig();
+  const durationInFrames = useSegmentLength();
+  const band = { left: 0, top: 620, width: 1080, height: 608 };
+  const warm = "sepia(0.35) saturate(1.15) brightness(0.82)";
+  return (
+    <AbsoluteFill style={{ backgroundColor: BLACK }}>
+      <div style={{ position: "absolute", ...band, overflow: "hidden" }}>
+        {brollSrc ? (
+          <>
+            <Video src={brollSrc} muted loop objectFit="cover" style={{ width: "100%", height: "100%", filter: warm }} />
+            {src ? (
+              <Audio
+                src={src}
+                trimBefore={Math.round(c.clipStart * fps)}
+                volume={(f) =>
+                  interpolate(f, [durationInFrames - FADE_FRAMES, durationInFrames], [1, 0], clamp)
+                }
+              />
+            ) : null}
+          </>
+        ) : (
+          <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} filter={warm} tone="warm" />
+        )}
+      </div>
+      <Hook
+        text={c.hook}
+        top={TAG_TOP}
+        style={{ fontFamily: SANS, fontSize: 46, fontWeight: 300, letterSpacing: "0.005em", color: WHITE, textTransform: "lowercase" }}
+      />
+      <ChapterTag chapter={c.chapter} title={c.title} top={TAG_TOP} color={WHITE} accent={accent} />
+      <PhraseCaptions
+        pages={pages}
+        top={band.top + band.height / 2}
+        lowercase
+        style={{
+          fontFamily: SANS,
+          fontSize: 40,
+          fontWeight: 300,
+          letterSpacing: "0.01em",
+          lineHeight: 1.3,
+          color: WHITE,
+          textShadow: "0 2px 20px rgba(0,0,0,0.55)",
+        }}
+      />
+      <Credit speaker={c.speaker} event={c.event} year={c.year} color={WHITE} top={band.top + band.height + 60} lowercase />
+    </AbsoluteFill>
+  );
+};
+
+export const LOOKS = { A: LookA, B: LookB, C: LookC, D: LookD, E: LookE } as const;
