@@ -10,23 +10,17 @@ import {SANS} from '../editorial/fonts';
 
 const W = 1080;
 const H = 1350;
-const K = 1080 / 921;
+const QY = 944;
+const QS = 48;
+const QL = 1.25;
+const CY = 1274;
 const QUOTE = '"Liberation Serif", "Times New Roman", Times, serif';
 
-const STARS = Array.from({length: 40}, (_, i) => {
-	const r = (k: number) => {
-		const x = Math.sin(i * 91.7 + k * 271.3) * 43758.5453;
-		return x - Math.floor(x);
-	};
-	return {x: r(1) * W, y: r(2) * H, s: 1 + r(3) * 1.6, o: 0.1 + r(4) * 0.25};
-});
 
 export const IntroBookPhotoSlide: React.FC = () => (
-	<AbsoluteFill style={{background: 'radial-gradient(85% 65% at 50% 32%, #1e1e1e 0%, #191919 55%, #141414 100%)'}}>
-		{STARS.filter((s) => !(s.y > 160 && s.y < 790 && s.x > 60 && s.x < 1020)).map((s, i) => (
-			<div key={i} style={{position: 'absolute', left: s.x, top: s.y, width: s.s, height: s.s, borderRadius: '50%', background: '#fff', opacity: s.o}} />
-		))}
-		<Img src={staticFile('carousel/intro-book-photo.png')} style={{position: 'absolute', left: 56 * K, top: 146 * K, width: 810 * K, height: 518 * K}} />
+	<AbsoluteFill style={{background: '#181818'}}>
+		{/* the original slide's own background (stars and glow), with the line drawing removed and the book photo in its place */}
+		<Img src={staticFile('carousel/intro-02-bg.png')} style={{position: 'absolute', inset: 0, width: W, height: H}} />
 		{/* printed on the pages */}
 		<Img src={staticFile('brand/offervisions-logo-black.png')} style={{position: 'absolute', left: 540 - 108, top: 342, width: 216, opacity: 0.92, mixBlendMode: 'multiply'}} />
 		<div style={{position: 'absolute', left: 0, right: 0, top: 552, textAlign: 'center', fontFamily: SANS, fontSize: 30, lineHeight: 1, fontWeight: 400, letterSpacing: '0.3em', paddingLeft: '0.3em', color: '#1d1b18', opacity: 0.9, mixBlendMode: 'multiply'}}>
@@ -35,13 +29,14 @@ export const IntroBookPhotoSlide: React.FC = () => (
 		<div style={{position: 'absolute', left: 0, right: 0, top: 607, textAlign: 'center', fontFamily: SANS, fontSize: 17.5, lineHeight: 1, fontWeight: 500, letterSpacing: '0.3em', paddingLeft: '0.3em', color: '#2b2824', opacity: 0.88, mixBlendMode: 'multiply'}}>
 			A SELF-DEVELOPMENT PODCAST
 		</div>
-		<div style={{position: 'absolute', left: 0, right: 0, top: 858, height: 2, background: '#cfcac0', opacity: 0.8}} />
-		<div style={{position: 'absolute', left: 0, right: 0, top: 946, textAlign: 'center', fontFamily: QUOTE, fontStyle: 'italic', fontSize: 47, lineHeight: 1.28, color: '#e6e0d4'}}>
+		{/* the connecting horizon line: same height and colour as slides 03 and 04 */}
+		<div style={{position: 'absolute', left: 0, right: 0, top: 859, height: 2, background: 'rgb(213,208,202)'}} />
+		<div style={{position: 'absolute', left: 0, right: 0, top: QY, textAlign: 'center', fontFamily: QUOTE, fontStyle: 'italic', fontSize: QS, lineHeight: QL, color: '#e8e2d7'}}>
 			Opening up to yourself, to others,
 			<br />
 			and to everything life has to offer.
 		</div>
-		<div style={{position: 'absolute', left: 0, right: 0, top: 1270, textAlign: 'center', fontFamily: SANS, fontSize: 20, letterSpacing: '0.3em', color: '#86837c'}}>
+		<div style={{position: 'absolute', left: 0, right: 0, top: CY, textAlign: 'center', fontFamily: SANS, fontSize: 20, lineHeight: 1, letterSpacing: '0.2em', paddingLeft: '0.2em', color: '#8a8780'}}>
 			02&nbsp;&nbsp;/&nbsp;&nbsp;12
 		</div>
 	</AbsoluteFill>
