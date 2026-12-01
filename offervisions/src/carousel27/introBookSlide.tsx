@@ -101,7 +101,7 @@ const Book: React.FC = () => (
 		/>
 
 		{/* page block: a few sheets fanning out at the outer edges and bottom */}
-		{[6, 4.5, 3, 1.5].map((k, i) => (
+		{[9, 8, 7, 6, 5, 4, 3, 2, 1].map((k, i) => (
 			<g key={k} transform={`translate(0 ${k})`}>
 				<path d={pagePath(-1)} fill={i % 2 ? '#bdb7aa' : '#cbc5b8'} transform={`translate(${-k * 0.9} 0)`} />
 				<path d={pagePath(1)} fill={i % 2 ? '#b5afa2' : '#c4beb1'} transform={`translate(${k * 0.9} 0)`} />
@@ -122,6 +122,16 @@ const Book: React.FC = () => (
 				)),
 			)}
 		</g>
+		{/* fine sheet edges along the outer sides */}
+		{Array.from({length: 7}, (_, i) => (
+			<g key={i} opacity={0.35}>
+				<line x1={CX - HALF - 1 - i * 1.1} x2={CX - HALF - 1 - i * 1.1} y1={TOP + 10 + i} y2={BOT - 2 + i} stroke={i % 2 ? '#8f897c' : '#e4dfd3'} strokeWidth={0.6} />
+				<line x1={CX + HALF + 1 + i * 1.1} x2={CX + HALF + 1 + i * 1.1} y1={TOP + 10 + i} y2={BOT - 2 + i} stroke={i % 2 ? '#8a8477' : '#dcd7cb'} strokeWidth={0.6} />
+			</g>
+		))}
+		{/* soft highlight along the top edges, where the light catches the paper */}
+		<path d={`M ${CX - HALF + 4} ${TOP + 5} C ${CX - HALF * 0.7} ${TOP - 1}, ${CX - HALF * 0.25} ${TOP - 5}, ${CX - 6} ${TOP + SAG - 1}`} stroke="#fff" strokeOpacity={0.5} strokeWidth={1.2} fill="none" />
+		<path d={`M ${CX + 6} ${TOP + SAG - 1} C ${CX + HALF * 0.25} ${TOP - 5}, ${CX + HALF * 0.7} ${TOP - 1}, ${CX + HALF - 4} ${TOP + 5}`} stroke="#fff" strokeOpacity={0.35} strokeWidth={1.2} fill="none" />
 		{/* spine fold line */}
 		<path d={`M ${CX} ${TOP + SAG} L ${CX} ${BOT + SAG * 0.4}`} stroke="#5d584f" strokeOpacity={0.5} strokeWidth={1.4} />
 	</svg>
