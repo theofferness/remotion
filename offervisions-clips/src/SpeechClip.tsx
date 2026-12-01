@@ -43,7 +43,8 @@ const getChapter = (id: string): Chapter => {
   return c;
 };
 
-const speechFrames = (c: Chapter) => Math.round((c.clipEnd - c.clipStart) * FPS);
+const speechFrames = (c: Chapter) =>
+  Math.round((c.clipEnd - c.clipStart) * FPS);
 
 // Drop files into public/ with these names and the clip picks them up:
 //   speeches/<id>.mp4        the speech (full file, cut with clipStart/clipEnd)
@@ -51,9 +52,9 @@ const speechFrames = (c: Chapter) => Math.round((c.clipEnd - c.clipStart) * FPS)
 //   broll/<id>.mp4 or broll/look-E.mp4   warm b-roll for look E
 //   brand/logo-white.png     end card logo
 //   music/look-<A..E>.mp3    royalty-free bed for that look (optional)
-export const calculateMetadata: CalculateMetadataFunction<SpeechClipProps> = async ({
-  props,
-}) => {
+export const calculateMetadata: CalculateMetadataFunction<
+  SpeechClipProps
+> = async ({ props }) => {
   const c = getChapter(props.chapterId);
   const files = new Set(getStaticFiles().map((f) => f.name));
   const pick = (...names: string[]) => {
@@ -73,7 +74,8 @@ export const calculateMetadata: CalculateMetadataFunction<SpeechClipProps> = asy
 
   return {
     durationInFrames:
-      speechFrames(c) + Math.round((COMMENTARY_SECONDS + END_CARD_SECONDS) * FPS),
+      speechFrames(c) +
+      Math.round((COMMENTARY_SECONDS + END_CARD_SECONDS) * FPS),
     props: {
       ...props,
       src: pick(`speeches/${c.id}.mp4`, `speeches/${c.id}.mov`),
@@ -104,19 +106,40 @@ export const SpeechClip: React.FC<SpeechClipProps> = ({
   const end = Math.round(END_CARD_SECONDS * fps);
   const light = c.look === "D";
   const label = c.chapter === 0 ? c.title : `Chapter ${c.chapter} · ${c.title}`;
-  const partLine = c.chapter === 0 ? "Intro" : `Part ${part}, Chapter ${c.chapter}`;
+  const partLine =
+    c.chapter === 0 ? "Intro" : `Part ${part}, Chapter ${c.chapter}`;
 
   return (
     <AbsoluteFill style={{ backgroundColor: BLACK }}>
       <Segment name="Speech" durationInFrames={speech}>
-        <Look c={c} accent={accent} captions={captions} src={src} brollSrc={brollSrc} />
+        <Look
+          c={c}
+          accent={accent}
+          captions={captions}
+          src={src}
+          brollSrc={brollSrc}
+        />
         <FadeOut color={light ? PAPER : BLACK} />
       </Segment>
       <Segment name="Commentary" from={speech} durationInFrames={commentary}>
-        <Commentary text={c.commentary} label={label} accent={accent} light={light} />
+        <Commentary
+          text={c.commentary}
+          label={label}
+          accent={accent}
+          light={light}
+        />
       </Segment>
-      <Segment name="End card" from={speech + commentary} durationInFrames={end}>
-        <EndCard partLine={partLine} accent={accent} sensitive={c.sensitive} logoSrc={logoSrc} />
+      <Segment
+        name="End card"
+        from={speech + commentary}
+        durationInFrames={end}
+      >
+        <EndCard
+          partLine={partLine}
+          accent={accent}
+          sensitive={c.sensitive}
+          logoSrc={logoSrc}
+        />
       </Segment>
       {musicSrc ? <Music src={musicSrc} /> : null}
     </AbsoluteFill>
@@ -126,11 +149,18 @@ export const SpeechClip: React.FC<SpeechClipProps> = ({
 const FadeOut: React.FC<{ color: string }> = ({ color }) => {
   const frame = useCurrentFrame();
   const durationInFrames = useSegmentLength();
-  const o = interpolate(frame, [durationInFrames - FADE_FRAMES, durationInFrames], [0, 1], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
-  return o > 0 ? <AbsoluteFill style={{ backgroundColor: color, opacity: o }} /> : null;
+  const o = interpolate(
+    frame,
+    [durationInFrames - FADE_FRAMES, durationInFrames],
+    [0, 1],
+    {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    },
+  );
+  return o > 0 ? (
+    <AbsoluteFill style={{ backgroundColor: color, opacity: o }} />
+  ) : null;
 };
 
 const Music: React.FC<{ src: string }> = ({ src }) => {
@@ -140,10 +170,15 @@ const Music: React.FC<{ src: string }> = ({ src }) => {
       src={src}
       loop
       volume={(f) =>
-        interpolate(f, [0, fps * 0.5, durationInFrames - fps, durationInFrames], [0, 0.12, 0.12, 0], {
-          extrapolateLeft: "clamp",
-          extrapolateRight: "clamp",
-        })
+        interpolate(
+          f,
+          [0, fps * 0.5, durationInFrames - fps, durationInFrames],
+          [0, 0.12, 0.12, 0],
+          {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          },
+        )
       }
     />
   );

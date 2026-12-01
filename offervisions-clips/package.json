@@ -35,7 +35,8 @@
     "post-sheet": "node scripts/post-sheet.mjs",
     "render": "remotion render",
     "render-all": "node scripts/render-all.mjs",
-    "fetch-ted": "bash scripts/fetch-ted.sh"
+    "fetch-ted": "bash scripts/fetch-ted.sh",
+    "stills": "node scripts/stills.mjs"
   },
   "allowScripts": {
     "esbuild": false

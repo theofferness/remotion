@@ -37,7 +37,11 @@ export const windowCaptions = (
 // break after punctuation, at a pause, or when the phrase gets too long.
 export const phrasePages = (
   captions: Caption[],
-  { maxMs, maxWords, minWords = 2 }: { maxMs: number; maxWords: number; minWords?: number },
+  {
+    maxMs,
+    maxWords,
+    minWords = 2,
+  }: { maxMs: number; maxWords: number; minWords?: number },
 ): TikTokPage[] => {
   const pages: TikTokPage[] = [];
   let cur: Caption[] = [];
@@ -49,7 +53,11 @@ export const phrasePages = (
       text: cur.map((c) => c.text).join(""),
       startMs: first.startMs,
       durationMs: last.endMs - first.startMs,
-      tokens: cur.map((c) => ({ text: c.text, fromMs: c.startMs, toMs: c.endMs })),
+      tokens: cur.map((c) => ({
+        text: c.text,
+        fromMs: c.startMs,
+        toMs: c.endMs,
+      })),
     });
     cur = [];
   };
@@ -59,14 +67,22 @@ export const phrasePages = (
     const punct = /[,.?!;:—]["”']?$/.test(c.text.trim());
     const pause = next ? next.startMs - c.endMs > 250 : true;
     const long = c.endMs - cur[0].startMs >= maxMs || cur.length >= maxWords;
-    if (((punct || pause) && cur.length >= minWords) || long || (punct && pause)) flush();
+    if (
+      ((punct || pause) && cur.length >= minWords) ||
+      long ||
+      (punct && pause)
+    )
+      flush();
   });
   flush();
   return pages;
 };
 
 export const clean = (s: string) =>
-  s.toLowerCase().replace(/[^a-z0-9'’-]/g, "").replace(/’/g, "'");
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9'’-]/g, "")
+    .replace(/’/g, "'");
 
 export const isKeyword = (token: string, keyword: string) => {
   const t = clean(token);

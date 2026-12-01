@@ -1,32 +1,70 @@
 import { Video } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
+import {
+  AbsoluteFill,
+  Img,
+  interpolate,
+  Sequence,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
 import type { Chapter } from "../chapters";
 import { useSegmentLength } from "../segment";
 import { FADE_FRAMES, SANS } from "../brand";
+
+// Speech footage is 16:9 (all TED and conference recordings are).
+const SRC_ASPECT = 16 / 9;
+
+type Box = { readonly w: number; readonly h: number };
 
 type Props = {
   readonly src: string | null;
   readonly trimBeforeS: number;
   readonly label: string;
+  readonly box: Box;
   readonly muted?: boolean;
   readonly filter?: string;
-  readonly objectPosition?: string;
   readonly tone?: "dark" | "light" | "warm";
-  readonly cutaways?: Chapter["cutaways"];
+  // Where the speaker usually stands, 0 = left edge, 1 = right edge.
+  readonly focusX?: number;
+  readonly zooms?: Chapter["zooms"];
+  readonly stills?: Chapter["stills"];
+  readonly stillPrefix?: string;
+  // Extra framing for collage tiles: scale on top of the current framing, and a
+  // vertical nudge (fraction of the frame).
+  readonly view?: { scale: number; dy: number };
+};
+
+// Places a 16:9 picture in the box, scaled by z and centred on (x, y) of the
+// source frame, without ever showing an empty edge.
+const place = (box: Box, z: number, x: number, y: number) => {
+  const fitW = box.w / box.h > SRC_ASPECT ? box.w : box.h * SRC_ASPECT;
+  const w = fitW * z;
+  const h = (fitW / SRC_ASPECT) * z;
+  const left = Math.min(0, Math.max(box.w - w, box.w / 2 - x * w));
+  const top = Math.min(0, Math.max(box.h - h, box.h / 2 - y * h));
+  return { position: "absolute" as const, left, top, width: w, height: h };
 };
 
 // The speech itself, or a clearly marked stand-in while the file isn't uploaded yet.
+// The picture always shows the moment the words are spoken: wide shots get a
+// punch-in (zoom on the live footage), never a shot from another moment.
 export const Footage: React.FC<Props> = ({
   src,
   trimBeforeS,
   label,
+  box,
   muted = false,
   filter,
-  objectPosition = "center",
   tone = "dark",
-  cutaways = [],
+  focusX = 0.5,
+  zooms = [],
+  stills = [],
+  stillPrefix,
+  view = { scale: 1, dy: 0 },
 }) => {
+  const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const durationInFrames = useSegmentLength();
 
@@ -34,40 +72,67 @@ export const Footage: React.FC<Props> = ({
     return <Placeholder label={label} tone={tone} filter={filter} />;
   }
 
-  const style = { width: "100%", height: "100%", filter, objectPosition };
+  const t = frame / fps;
+  const zoom = zooms.find((z) => t >= z.at && t < z.at + z.duration);
+  const z = (zoom ? zoom.scale : 1) * view.scale;
+  const x = zoom ? zoom.x : focusX;
+  const y = (zoom ? zoom.y : 0.5) + view.dy;
+
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ overflow: "hidden" }}>
       <Video
         src={src}
         trimBefore={Math.round(trimBeforeS * fps)}
         muted={muted}
-        objectFit="cover"
+        objectFit="fill"
         volume={(f) =>
-          interpolate(f, [durationInFrames - FADE_FRAMES, durationInFrames], [1, 0], {
-            extrapolateLeft: "clamp",
-            extrapolateRight: "clamp",
-          })
+          interpolate(
+            f,
+            [durationInFrames - FADE_FRAMES, durationInFrames],
+            [1, 0],
+            {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            },
+          )
         }
-        style={style}
+        style={{ ...place(box, z, x, y), filter }}
       />
-      {/* Picture-only inserts: the voice above keeps playing underneath. */}
-      {cutaways.map((cut, i) => (
-        <Sequence
-          key={i}
-          name={`Cutaway ${i + 1}`}
-          from={Math.round(cut.at * fps)}
-          durationInFrames={Math.round(cut.duration * fps)}
-        >
-          <Video
-            src={src}
-            trimBefore={Math.round(cut.from * fps)}
-            muted
-            objectFit="cover"
-            style={{ ...style, objectPosition: cut.position ?? objectPosition }}
-          />
-        </Sequence>
-      ))}
+      {/* Stills cover slides (no speaker on camera): a frozen frame with a slow push-in. */}
+      {stillPrefix
+        ? stills.map((s, i) => (
+            <Sequence
+              key={i}
+              name={`Still ${i + 1}`}
+              from={Math.round(s.at * fps)}
+              durationInFrames={Math.round(s.duration * fps)}
+            >
+              <Still
+                src={staticFile(`stills/${stillPrefix}-${s.from}.jpg`)}
+                box={box}
+                x={s.x}
+                scale={view.scale}
+                filter={filter}
+              />
+            </Sequence>
+          ))
+        : null}
     </AbsoluteFill>
+  );
+};
+
+const Still: React.FC<{
+  src: string;
+  box: Box;
+  x: number;
+  scale: number;
+  filter?: string;
+}> = ({ src, box, x, scale, filter }) => {
+  const frame = useCurrentFrame();
+  const len = useVideoConfig().durationInFrames;
+  const push = interpolate(frame, [0, len], [1, 1.06]);
+  return (
+    <Img src={src} style={{ ...place(box, scale * push, x, 0.45), filter }} />
   );
 };
 
@@ -77,11 +142,11 @@ const TONES = {
   warm: ["#c98a52", "#5a2f2a", "rgba(255,240,225,0.5)"],
 } as const;
 
-const Placeholder: React.FC<{ label: string; tone: keyof typeof TONES; filter?: string }> = ({
-  label,
-  tone,
-  filter,
-}) => {
+const Placeholder: React.FC<{
+  label: string;
+  tone: keyof typeof TONES;
+  filter?: string;
+}> = ({ label, tone, filter }) => {
   const frame = useCurrentFrame();
   const [a, b, ink] = TONES[tone];
   // Slow drift so previews don't read as frozen.

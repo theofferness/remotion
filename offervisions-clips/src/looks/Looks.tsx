@@ -29,6 +29,15 @@ export type LookProps = {
 };
 
 const TAG_TOP = 300;
+
+// How each chapter's footage is framed: crop focus, punch-ins on wide shots,
+// stills over slides. All of it stays on the live moment.
+const framing = (c: Chapter) => ({
+  focusX: c.focus ?? 0.5,
+  zooms: c.zooms,
+  stills: c.stills,
+  stillPrefix: c.id,
+});
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 // A. Dark cinematic: darkened black and white, one small phrase at a time.
@@ -43,8 +52,8 @@ export const LookA: React.FC<LookProps> = ({ c, accent, captions, src }) => {
         src={src}
         trimBeforeS={c.clipStart}
         label={c.speaker}
-        cutaways={c.cutaways}
-        objectPosition={c.focus}
+        {...framing(c)}
+        box={{ w: 1080, h: 1920 }}
         filter="grayscale(1) brightness(0.6) contrast(1.12)"
       />
       <AbsoluteFill
@@ -111,8 +120,8 @@ export const LookB: React.FC<LookProps> = ({ c, accent, captions, src }) => {
           src={src}
           trimBeforeS={c.clipStart}
           label={c.speaker}
-          cutaways={c.cutaways}
-          objectPosition={c.focus}
+          {...framing(c)}
+          box={{ w: card.width, h: card.height }}
           filter="brightness(0.82)"
         />
       </div>
@@ -163,8 +172,8 @@ export const LookC: React.FC<LookProps> = ({ c, accent, captions, src }) => {
         src={src}
         trimBeforeS={c.clipStart}
         label={c.speaker}
-        cutaways={c.cutaways}
-        objectPosition={c.focus}
+        {...framing(c)}
+        box={{ w: 1080, h: 1920 }}
         filter="brightness(0.7) saturate(0.9)"
       />
       <AbsoluteFill
@@ -269,12 +278,12 @@ const EditorialFrame: React.FC<{
   const gap = 20;
   const tw = (box.width - gap) / 2;
   const th = (box.height - gap) / 2;
-  // Other moments of the same speech fill the collage tiles.
+  // Four crops of the same live moment (never other moments, so lips stay in sync).
   const tiles = [
-    { x: 0, y: 0, offset: 0, pos: "30% center" },
-    { x: tw + gap, y: 0, offset: 9, pos: "70% center" },
-    { x: 0, y: th + gap, offset: 18, pos: "center 30%" },
-    { x: tw + gap, y: th + gap, offset: 27, pos: "center" },
+    { x: 0, y: 0, view: { scale: 1.9, dy: -0.12 } },
+    { x: tw + gap, y: 0, view: { scale: 1, dy: 0 } },
+    { x: 0, y: th + gap, view: { scale: 1.3, dy: 0.08 } },
+    { x: tw + gap, y: th + gap, view: { scale: 1.6, dy: 0.02 } },
   ];
   return (
     <>
@@ -291,8 +300,8 @@ const EditorialFrame: React.FC<{
           src={src}
           trimBeforeS={c.clipStart}
           label={c.speaker}
-          cutaways={c.cutaways}
-          objectPosition={c.focus}
+          {...framing(c)}
+          box={{ w: box.width, h: box.height }}
           tone="light"
         />
       </div>
@@ -313,10 +322,12 @@ const EditorialFrame: React.FC<{
             >
               <Footage
                 src={src}
-                trimBeforeS={c.clipStart + t.offset}
+                trimBeforeS={c.clipStart}
                 label={`${c.speaker} ${i + 1}`}
                 muted
-                objectPosition={t.pos}
+                {...framing(c)}
+                box={{ w: tw, h: th }}
+                view={t.view}
                 tone="light"
               />
             </div>
@@ -374,8 +385,8 @@ export const LookE: React.FC<LookProps> = ({
             src={src}
             trimBeforeS={c.clipStart}
             label={c.speaker}
-            cutaways={c.cutaways}
-            objectPosition={c.focus}
+            {...framing(c)}
+            box={{ w: band.width, h: band.height }}
             filter={warm}
             tone="warm"
           />

@@ -22,17 +22,21 @@ export type Chapter = {
   keyword: string; // word that gets the Part color when it is spoken
   clipStart: number;
   clipEnd: number;
-  // Optional picture-only inserts while the voice keeps running (a J-cut), e.g. to
-  // cover a slide. at = seconds into the clip, from = seconds in the speech file.
-  // position = where to aim the vertical crop, e.g. "30% center".
-  cutaways?: {
+  // Punch-ins on wide shots: zoom into the live footage (lips stay in sync).
+  // at = seconds into the clip; x, y = the point to zoom on (0-1 of the frame).
+  // Start and end them on the camera's own cuts.
+  zooms?: {
     at: number;
     duration: number;
-    from: number;
-    position?: string;
+    scale: number;
+    x: number;
+    y: number;
   }[];
-  // Where to aim the vertical crop of the main footage, e.g. "40% center".
-  focus?: string;
+  // Slides with no speaker on camera: a frozen frame (mouth closed) with a slow
+  // push-in. from = seconds in the speech file; run npm run stills to extract it.
+  stills?: { at: number; duration: number; from: number; x: number }[];
+  // Where the speaker usually stands, 0 = left edge, 1 = right edge.
+  focus?: number;
   sample: string;
 };
 
@@ -116,8 +120,8 @@ export const CHAPTERS: Chapter[] = [
     // (ted.com/talks/brene_brown_the_power_of_vulnerability). Times below are in the excerpt.
     clipStart: 65.64,
     clipEnd: 82.94,
-    // The talk shows a slide for the first 5.9 s of the cut: show Brené instead.
-    cutaways: [{ at: 0, duration: 6.0, from: 31.8, position: "30% center" }],
+    // The talk shows a slide for the first 5.9 s: a still of Brené (mouth closed) instead.
+    stills: [{ at: 0, duration: 5.9, from: 33.35, x: 0.31 }],
     sample: "[sample captions] Shame and the fear of not being enough.",
   },
   {
@@ -196,13 +200,9 @@ export const CHAPTERS: Chapter[] = [
     // Source: official TED stream, npm run fetch-ted -- 07-running-on-empty https://www.ted.com/talks/arianna_huffington_how_to_succeed_get_more_sleep
     clipStart: 55.95,
     clipEnd: 82.75,
-    focus: "52% center",
-    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
-    cutaways: [
-      { at: 10.5, duration: 4.97, from: 96.71, position: "49% center" },
-      { at: 15.17, duration: 4.97, from: 150.9, position: "46% center" },
-      { at: 19.83, duration: 4.97, from: 119.84, position: "45% center" },
-    ],
+    focus: 0.52,
+    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    zooms: [{ at: 10.62, duration: 11.88, scale: 1.5, x: 0.55, y: 0.33 }],
     sample: "[sample captions] Sleep your way to the top.",
   },
   {
@@ -223,7 +223,7 @@ export const CHAPTERS: Chapter[] = [
     // Source: official TED stream, npm run fetch-ted -- 08-the-art-of-rest https://www.ted.com/talks/pico_iyer_the_art_of_stillness
     clipStart: 874.3,
     clipEnd: 893.05,
-    focus: "48% center",
+    focus: 0.48,
     sample: "[sample captions] The art of stillness, going nowhere.",
   },
   {
@@ -244,12 +244,7 @@ export const CHAPTERS: Chapter[] = [
     // Source: official TED stream, npm run fetch-ted -- 09-behind-im-fine https://www.ted.com/talks/kevin_breel_confessions_of_a_depressed_comic
     clipStart: 46.3,
     clipEnd: 67.75,
-    focus: "51% center",
-    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
-    cutaways: [
-      { at: 14.5, duration: 3.3, from: 113.4, position: "48% center" },
-      { at: 17.5, duration: 3.3, from: 191.4, position: "50% center" },
-    ],
+    focus: 0.51,
     sample: "[sample captions] Smiling on the outside, struggling inside.",
   },
   {
@@ -268,13 +263,13 @@ export const CHAPTERS: Chapter[] = [
     commentary: "Asking is not weakness. It is trust.",
     keyword: "ask",
     // Source: official TED stream, npm run fetch-ted -- 10-brave-enough-to-ask https://www.ted.com/talks/amanda_palmer_the_art_of_asking
-    clipStart: 551.35,
+    clipStart: 551.48,
     clipEnd: 580.45,
-    focus: "59% center",
-    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
-    cutaways: [
-      { at: 0, duration: 3.8, from: 520.02, position: "55% center" },
-      { at: 19.5, duration: 4.3, from: 588.09, position: "57% center" },
+    focus: 0.59,
+    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    zooms: [
+      { at: 0, duration: 3.45, scale: 1.9, x: 0.62, y: 0.45 },
+      { at: 19.42, duration: 4.13, scale: 2.6, x: 0.74, y: 0.52 },
     ],
     sample: "[sample captions] The art of asking.",
   },
@@ -375,12 +370,11 @@ export const CHAPTERS: Chapter[] = [
     // Source: official TED stream, npm run fetch-ted -- 15-lost-in-overthinking https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator
     clipStart: 765.35,
     clipEnd: 792.3,
-    focus: "55% center",
-    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
-    cutaways: [
-      { at: 9.0, duration: 4.13, from: 692.4, position: "53% center" },
-      { at: 12.83, duration: 4.13, from: 607.4, position: "52% center" },
-      { at: 16.67, duration: 4.13, from: 750.4, position: "56% center" },
+    focus: 0.55,
+    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    zooms: [
+      { at: 15.76, duration: 5.05, scale: 2.4, x: 0.4, y: 0.55 },
+      { at: 26.23, duration: 1, scale: 2, x: 0.77, y: 0.5 },
     ],
     sample:
       "[sample captions] The panic monster and the instant gratification monkey.",
@@ -422,9 +416,9 @@ export const CHAPTERS: Chapter[] = [
     // Source: official TED stream, npm run fetch-ted -- 17-lonely-in-a-crowd https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness
     clipStart: 412.0,
     clipEnd: 440.8,
-    focus: "50% center",
-    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
-    cutaways: [{ at: 0, duration: 3.8, from: 447.2, position: "49% center" }],
+    focus: 0.5,
+    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    zooms: [{ at: 0, duration: 3.46, scale: 1.9, x: 0.19, y: 0.62 }],
     sample: "Good relationships keep us happier and healthier.",
   },
   {
@@ -504,12 +498,9 @@ export const CHAPTERS: Chapter[] = [
     // Source: official TED stream, npm run fetch-ted -- 21-running-low-in-a-season-of-giving https://www.ted.com/talks/shonda_rhimes_my_year_of_saying_yes_to_everything
     clipStart: 633.4,
     clipEnd: 656.3,
-    focus: "40% center",
-    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
-    cutaways: [
-      { at: 15.0, duration: 4.3, from: 659.66, position: "47% center" },
-      { at: 19.0, duration: 4.3, from: 599.1, position: "53% center" },
-    ],
+    focus: 0.4,
+    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    zooms: [{ at: 14.66, duration: 8.3, scale: 2.2, x: 0.58, y: 0.45 }],
     sample: "[sample captions] Saying yes to play when work takes everything.",
   },
   {
@@ -530,9 +521,9 @@ export const CHAPTERS: Chapter[] = [
     // Source: official TED stream, npm run fetch-ted -- 22-the-gift-of-gratitude https://www.ted.com/talks/david_steindl_rast_want_to_be_happy_be_grateful
     clipStart: 97.4,
     clipEnd: 125.05,
-    focus: "34% center",
-    // Close-ups from elsewhere in the talk over wide shots, voice keeps running.
-    cutaways: [{ at: 0, duration: 5.6, from: 152.4, position: "72% center" }],
+    focus: 0.34,
+    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    zooms: [{ at: 0, duration: 4.36, scale: 1.8, x: 0.6, y: 0.45 }],
     sample:
       "It is not happiness that makes us grateful. It is gratefulness that makes us happy.",
   },

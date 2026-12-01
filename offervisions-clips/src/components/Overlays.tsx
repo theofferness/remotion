@@ -64,7 +64,9 @@ export const ChapterTag: React.FC<{
         opacity,
       }}
     >
-      <span style={{ color: accent }}>{chapter === 0 ? "Intro" : `Chapter ${chapter}`}</span>
+      <span style={{ color: accent }}>
+        {chapter === 0 ? "Intro" : `Chapter ${chapter}`}
+      </span>
       <span style={{ opacity: 0.5 }}>{"  ·  "}</span>
       {title}
     </div>

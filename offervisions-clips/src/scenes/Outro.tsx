@@ -17,7 +17,10 @@ import {
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 const rise = (frame: number, start: number, dur: number, dist: number) => {
-  const t = interpolate(frame, [start, start + dur], [0, 1], { ...clamp, easing: EASE_OUT });
+  const t = interpolate(frame, [start, start + dur], [0, 1], {
+    ...clamp,
+    easing: EASE_OUT,
+  });
   return { opacity: t, translate: `0 ${(1 - t) * dist}px` };
 };
 
@@ -47,7 +50,14 @@ export const Commentary: React.FC<{
         padding: `0 ${SAFE.side + 20}px`,
       }}
     >
-      <div style={{ ...enter, opacity: enter.opacity * out, textAlign: "center", marginTop: -80 }}>
+      <div
+        style={{
+          ...enter,
+          opacity: enter.opacity * out,
+          textAlign: "center",
+          marginTop: -80,
+        }}
+      >
         <div
           style={{
             fontFamily: SANS,
@@ -87,10 +97,17 @@ export const EndCard: React.FC<{
   readonly logoSrc: string | null;
 }> = ({ partLine, accent, sensitive, logoSrc }) => {
   const frame = useCurrentFrame();
-  const logoT = interpolate(frame, [0, 18], [0, 1], { ...clamp, easing: EASE_OUT });
+  const logoT = interpolate(frame, [0, 18], [0, 1], {
+    ...clamp,
+    easing: EASE_OUT,
+  });
   return (
     <AbsoluteFill
-      style={{ backgroundColor: BLACK, alignItems: "center", justifyContent: "center" }}
+      style={{
+        backgroundColor: BLACK,
+        alignItems: "center",
+        justifyContent: "center",
+      }}
     >
       <div style={{ textAlign: "center", marginTop: -120 }}>
         <div style={{ opacity: logoT, scale: String(0.96 + 0.04 * logoT) }}>

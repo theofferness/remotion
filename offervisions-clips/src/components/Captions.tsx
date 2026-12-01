@@ -16,11 +16,11 @@ const usePage = (pages: TikTokPage[]) => {
   return { page, age, ms, fps };
 };
 
-const Box: React.FC<{ top: number; children: React.ReactNode; style?: React.CSSProperties }> = ({
-  top,
-  children,
-  style,
-}) => (
+const Box: React.FC<{
+  top: number;
+  children: React.ReactNode;
+  style?: React.CSSProperties;
+}> = ({ top, children, style }) => (
   <div
     style={{
       position: "absolute",
@@ -51,7 +51,10 @@ export const PhraseCaptions: React.FC<{
   if (!page) return null;
   const t = interpolate(age, [0, 6], [0, 1], { ...clamp, easing: EASE_OUT });
   return (
-    <Box top={top} style={{ opacity: t, translate: `0 ${(1 - t) * 8}px`, ...style }}>
+    <Box
+      top={top}
+      style={{ opacity: t, translate: `0 ${(1 - t) * 8}px`, ...style }}
+    >
       <span style={{ textWrap: "balance", maxWidth: 820 }}>
         {lowercase ? page.text.trim().toLowerCase() : page.text.trim()}
       </span>
@@ -92,7 +95,11 @@ export const BigWords: React.FC<{
             key={i}
             style={
               key
-                ? { fontFamily: SANS_ITALIC, fontStyle: "italic", color: accent }
+                ? {
+                    fontFamily: SANS_ITALIC,
+                    fontStyle: "italic",
+                    color: accent,
+                  }
                 : undefined
             }
           >
@@ -119,7 +126,8 @@ export const StackedWords: React.FC<{
   for (const tok of page.tokens) {
     const last = lines[lines.length - 1];
     const len = last ? last.map((x) => x.text.trim()).join(" ").length : 0;
-    if (last && last.length < 2 && len + tok.text.trim().length < 11) last.push(tok);
+    if (last && last.length < 2 && len + tok.text.trim().length < 11)
+      last.push(tok);
     else lines.push([tok]);
   }
 
@@ -143,7 +151,10 @@ export const StackedWords: React.FC<{
         <div key={li} style={{ display: "flex", columnGap: "0.22em" }}>
           {line.map((tok, i) => {
             const age = ((ms - tok.fromMs) / 1000) * fps;
-            const t = interpolate(age, [0, 4], [0, 1], { ...clamp, easing: EASE_OUT });
+            const t = interpolate(age, [0, 4], [0, 1], {
+              ...clamp,
+              easing: EASE_OUT,
+            });
             return (
               <span
                 key={i}
