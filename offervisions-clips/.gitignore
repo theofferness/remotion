@@ -6,3 +6,9 @@ dist
 # Ignore the output video from Git but not videos you import into src/.
 out
 whisper
+
+# Source footage stays local (download again from the official source)
+public/speeches/*
+!public/speeches/.gitkeep
+public/broll/*
+!public/broll/.gitkeep

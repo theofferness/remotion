@@ -3,7 +3,7 @@ import type { Caption } from "@remotion/captions";
 import React, { useMemo } from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { BLACK, FADE_FRAMES, INK, PAPER, SANS, SERIF, WHITE } from "../brand";
-import { pagesFor } from "../captions";
+import { phrasePages } from "../captions";
 import type { Chapter } from "../chapters";
 import { BigWords, EditorialWords, PhraseCaptions, StackedWords } from "../components/Captions";
 import { Footage } from "../components/Footage";
@@ -23,13 +23,14 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 // A. Dark cinematic: darkened black and white, one small phrase at a time.
 export const LookA: React.FC<LookProps> = ({ c, accent, captions, src }) => {
-  const pages = useMemo(() => pagesFor(captions, 1500), [captions]);
+  const pages = useMemo(() => phrasePages(captions, { maxMs: 2400, maxWords: 7 }), [captions]);
   return (
     <AbsoluteFill style={{ backgroundColor: BLACK }}>
       <Footage
         src={src}
         trimBeforeS={c.clipStart}
         label={c.speaker}
+        cutaways={c.cutaways}
         filter="grayscale(1) brightness(0.6) contrast(1.12)"
       />
       <AbsoluteFill
@@ -64,7 +65,7 @@ export const LookA: React.FC<LookProps> = ({ c, accent, captions, src }) => {
 
 // B. Rounded card: speaker in a rounded box on black, big bold words over it.
 export const LookB: React.FC<LookProps> = ({ c, accent, captions, src }) => {
-  const pages = useMemo(() => pagesFor(captions, 450), [captions]);
+  const pages = useMemo(() => phrasePages(captions, { maxMs: 900, maxWords: 3, minWords: 1 }), [captions]);
   const card = { left: 70, top: 480, width: 940, height: 880 };
   return (
     <AbsoluteFill style={{ backgroundColor: BLACK }}>
@@ -77,7 +78,7 @@ export const LookB: React.FC<LookProps> = ({ c, accent, captions, src }) => {
           backgroundColor: "#111",
         }}
       >
-        <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} filter="brightness(0.82)" />
+        <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} cutaways={c.cutaways} filter="brightness(0.82)" />
       </div>
       <Hook
         text={c.hook}
@@ -93,10 +94,10 @@ export const LookB: React.FC<LookProps> = ({ c, accent, captions, src }) => {
 
 // C. Stacked captions: full-screen footage, heavy words synced to the voice.
 export const LookC: React.FC<LookProps> = ({ c, accent, captions, src }) => {
-  const pages = useMemo(() => pagesFor(captions, 1100), [captions]);
+  const pages = useMemo(() => phrasePages(captions, { maxMs: 1500, maxWords: 4 }), [captions]);
   return (
     <AbsoluteFill style={{ backgroundColor: BLACK }}>
-      <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} filter="brightness(0.7) saturate(0.9)" />
+      <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} cutaways={c.cutaways} filter="brightness(0.7) saturate(0.9)" />
       <AbsoluteFill
         style={{
           background:
@@ -117,7 +118,7 @@ export const LookC: React.FC<LookProps> = ({ c, accent, captions, src }) => {
 
 // D. Clean editorial: white page, rounded clips, a serif italic keyword.
 export const LookD: React.FC<LookProps> = ({ c, accent, captions, src }) => {
-  const pages = useMemo(() => pagesFor(captions, 1200), [captions]);
+  const pages = useMemo(() => phrasePages(captions, { maxMs: 2000, maxWords: 5 }), [captions]);
   const box = { left: 130, top: 470, width: 820, height: 900 };
   return (
     <AbsoluteFill style={{ backgroundColor: PAPER }}>
@@ -174,7 +175,7 @@ const EditorialFrame: React.FC<{
           opacity: 1 - grid,
         }}
       >
-        <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} tone="light" />
+        <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} cutaways={c.cutaways} tone="light" />
       </div>
       {grid > 0
         ? tiles.map((t, i) => (
@@ -208,7 +209,7 @@ const EditorialFrame: React.FC<{
 
 // E. Soft and warm: warm b-roll under the voice, thin lowercase captions.
 export const LookE: React.FC<LookProps> = ({ c, accent, captions, src, brollSrc }) => {
-  const pages = useMemo(() => pagesFor(captions, 1700), [captions]);
+  const pages = useMemo(() => phrasePages(captions, { maxMs: 2600, maxWords: 7 }), [captions]);
   const { fps } = useVideoConfig();
   const durationInFrames = useSegmentLength();
   const band = { left: 0, top: 620, width: 1080, height: 608 };
@@ -230,7 +231,7 @@ export const LookE: React.FC<LookProps> = ({ c, accent, captions, src, brollSrc 
             ) : null}
           </>
         ) : (
-          <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} filter={warm} tone="warm" />
+          <Footage src={src} trimBeforeS={c.clipStart} label={c.speaker} cutaways={c.cutaways} filter={warm} tone="warm" />
         )}
       </div>
       <Hook

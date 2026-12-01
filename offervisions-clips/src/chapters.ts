@@ -22,6 +22,10 @@ export type Chapter = {
   keyword: string; // word that gets the Part color when it is spoken
   clipStart: number;
   clipEnd: number;
+  // Optional picture-only inserts while the voice keeps running (a J-cut), e.g. to
+  // cover a slide. at = seconds into the clip, from = seconds in the speech file.
+  // position = where to aim the vertical crop, e.g. "30% center".
+  cutaways?: { at: number; duration: number; from: number; position?: string }[];
   sample: string;
 };
 
@@ -101,8 +105,12 @@ export const CHAPTERS: Chapter[] = [
     hook: "That voice saying you're not enough",
     commentary: "The voice that judges you is loud. It is not always right.",
     keyword: "enough",
-    clipStart: 0,
-    clipEnd: 22,
+    // Source: official TED download, 720p excerpt from 3:42 to 5:23 of the talk
+    // (ted.com/talks/brene_brown_the_power_of_vulnerability). Times below are in the excerpt.
+    clipStart: 65.64,
+    clipEnd: 82.94,
+    // The talk shows a slide for the first 5.9 s of the cut: show Brené instead.
+    cutaways: [{ at: 0, duration: 6.0, from: 31.8, position: "30% center" }],
     sample: "[sample captions] Shame and the fear of not being enough.",
   },
   {

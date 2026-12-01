@@ -24,12 +24,13 @@ Total length is 20–45 s. The speech audio fades out over the last 8 frames bef
 
 ## Making a clip
 
-1. **Add the speech.** Put the full speech at `public/speeches/<id>.mp4`. The id is the chapter id in `src/chapters.ts`, for example `00-intro.mp4`. Use a clean download from the official channel, never a re-upload with someone else's captions on it.
-2. **Transcribe it.** Run `npm run transcribe`, which writes `public/captions/<id>.json` with timings for every word. The first run downloads whisper.cpp and the model into `./whisper`. If a word is misheard, edit its `text` in the JSON.
-3. **Set the cut.** In `src/chapters.ts`, set `clipStart` and `clipEnd` (in seconds within the speech file) and rewrite `hook`, `commentary` and `keyword`.
-4. **Preview it** with `npm run dev`, which opens Remotion Studio.
-5. **Render it.** `npm run render-all -- 00` renders a single chapter, and `npm run render-all` renders every chapter that has a speech file. Files go to `out/<id>.mp4`.
-6. **Post it.** `npm run post-sheet` writes `posts/post-sheet.csv` and `.md`, with the Day +2 date (Day +4 as backup) and the caption for each clip. The caption includes the credit, the original channel and the 988 line on sensitive chapters.
+1. **Get the speech.** TED and TEDx talks hosted on ted.com have official downloads (chapter 3 came from there). Other speeches come from the official channel.
+2. **Add the speech.** Put the full speech at `public/speeches/<id>.mp4`. The id is the chapter id in `src/chapters.ts`, for example `00-intro.mp4`. Use a clean download from the official channel, never a re-upload with someone else's captions on it.
+3. **Transcribe it.** Run `npm run transcribe`, which writes `public/captions/<id>.json` with timings for every word. The first run downloads whisper.cpp and the model into `./whisper`. If a word is misheard, edit its `text` in the JSON. Word timings can drift by up to a second; scrub the clip in Studio and fix any phrase that lands early or late.
+4. **Set the cut.** In `src/chapters.ts`, set `clipStart` and `clipEnd` (in seconds within the speech file) and rewrite `hook`, `commentary` and `keyword`. If the speech shows a slide or a wide shot, add a `cutaway` (picture from another moment while the voice keeps playing). Chapter 3 has an example.
+5. **Preview it** with `npm run dev`, which opens Remotion Studio.
+6. **Render it.** `npm run render-all -- 00` renders a single chapter, and `npm run render-all` renders every chapter that has a speech file. Files go to `out/<id>.mp4`.
+7. **Post it.** `npm run post-sheet` writes `posts/post-sheet.csv` and `.md`, with the Day +2 date (Day +4 as backup) and the caption for each clip. The caption includes the credit, the original channel and the 988 line on sensitive chapters.
 
 Until a speech file exists, a chapter renders with a marked placeholder and stand-in captions (the `sample` text in `chapters.ts`, which is not a checked transcript).
 

@@ -1,6 +1,7 @@
 import { Video } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
+import type { Chapter } from "../chapters";
 import { useSegmentLength } from "../segment";
 import { FADE_FRAMES, SANS } from "../brand";
 
@@ -12,6 +13,7 @@ type Props = {
   readonly filter?: string;
   readonly objectPosition?: string;
   readonly tone?: "dark" | "light" | "warm";
+  readonly cutaways?: Chapter["cutaways"];
 };
 
 // The speech itself, or a clearly marked stand-in while the file isn't uploaded yet.
@@ -23,6 +25,7 @@ export const Footage: React.FC<Props> = ({
   filter,
   objectPosition = "center",
   tone = "dark",
+  cutaways = [],
 }) => {
   const { fps } = useVideoConfig();
   const durationInFrames = useSegmentLength();
@@ -31,20 +34,40 @@ export const Footage: React.FC<Props> = ({
     return <Placeholder label={label} tone={tone} filter={filter} />;
   }
 
+  const style = { width: "100%", height: "100%", filter, objectPosition };
   return (
-    <Video
-      src={src}
-      trimBefore={Math.round(trimBeforeS * fps)}
-      muted={muted}
-      objectFit="cover"
-      volume={(f) =>
-        interpolate(f, [durationInFrames - FADE_FRAMES, durationInFrames], [1, 0], {
-          extrapolateLeft: "clamp",
-          extrapolateRight: "clamp",
-        })
-      }
-      style={{ width: "100%", height: "100%", filter, objectPosition }}
-    />
+    <AbsoluteFill>
+      <Video
+        src={src}
+        trimBefore={Math.round(trimBeforeS * fps)}
+        muted={muted}
+        objectFit="cover"
+        volume={(f) =>
+          interpolate(f, [durationInFrames - FADE_FRAMES, durationInFrames], [1, 0], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          })
+        }
+        style={style}
+      />
+      {/* Picture-only inserts: the voice above keeps playing underneath. */}
+      {cutaways.map((cut, i) => (
+        <Sequence
+          key={i}
+          name={`Cutaway ${i + 1}`}
+          from={Math.round(cut.at * fps)}
+          durationInFrames={Math.round(cut.duration * fps)}
+        >
+          <Video
+            src={src}
+            trimBefore={Math.round(cut.from * fps)}
+            muted
+            objectFit="cover"
+            style={{ ...style, objectPosition: cut.position ?? objectPosition }}
+          />
+        </Sequence>
+      ))}
+    </AbsoluteFill>
   );
 };
 

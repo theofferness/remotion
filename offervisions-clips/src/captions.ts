@@ -1,5 +1,5 @@
 import type { Caption } from "@remotion/captions";
-import { createTikTokStyleCaptions, type TikTokPage } from "@remotion/captions";
+import type { TikTokPage } from "@remotion/captions";
 
 // Stand-in word timings, used only until a real transcript exists for a clip.
 // Spreads the words at a natural speaking pace (~2.5 words/s) from 0.3s on.
@@ -26,15 +26,44 @@ export const windowCaptions = (
 ): Caption[] => {
   const a = clipStartS * 1000;
   const b = clipEndS * 1000;
+  // A word belongs to the clip if it starts inside the cut (small tolerance for
+  // a word whose first sound sits right on the cut point).
   return all
-    .filter((c) => c.endMs > a && c.startMs < b)
+    .filter((c) => c.startMs >= a - 120 && c.startMs < b)
     .map((c) => ({ ...c, startMs: c.startMs - a, endMs: c.endMs - a }));
 };
 
-// How long each look keeps words together on screen.
-export const pagesFor = (captions: Caption[], combineMs: number): TikTokPage[] =>
-  createTikTokStyleCaptions({ captions, combineTokensWithinMilliseconds: combineMs })
-    .pages;
+// Groups words into on-screen phrases the way a person would cut them:
+// break after punctuation, at a pause, or when the phrase gets too long.
+export const phrasePages = (
+  captions: Caption[],
+  { maxMs, maxWords, minWords = 2 }: { maxMs: number; maxWords: number; minWords?: number },
+): TikTokPage[] => {
+  const pages: TikTokPage[] = [];
+  let cur: Caption[] = [];
+  const flush = () => {
+    if (cur.length === 0) return;
+    const first = cur[0];
+    const last = cur[cur.length - 1];
+    pages.push({
+      text: cur.map((c) => c.text).join(""),
+      startMs: first.startMs,
+      durationMs: last.endMs - first.startMs,
+      tokens: cur.map((c) => ({ text: c.text, fromMs: c.startMs, toMs: c.endMs })),
+    });
+    cur = [];
+  };
+  captions.forEach((c, i) => {
+    cur.push(c);
+    const next = captions[i + 1];
+    const punct = /[,.?!;:—]["”']?$/.test(c.text.trim());
+    const pause = next ? next.startMs - c.endMs > 250 : true;
+    const long = c.endMs - cur[0].startMs >= maxMs || cur.length >= maxWords;
+    if (((punct || pause) && cur.length >= minWords) || long || (punct && pause)) flush();
+  });
+  flush();
+  return pages;
+};
 
 export const clean = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9'’-]/g, "").replace(/’/g, "'");
