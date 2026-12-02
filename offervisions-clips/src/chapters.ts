@@ -116,12 +116,13 @@ export const CHAPTERS: Chapter[] = [
     hook: "That voice saying you're not enough",
     commentary: "The voice that judges you is loud. It is not always right.",
     keyword: "enough",
-    // Source: official TED download, 720p excerpt from 3:42 to 5:23 of the talk
+    // Source: official TED download, 720p excerpt starting at 3:42.117 of the talk
     // (ted.com/talks/brene_brown_the_power_of_vulnerability). Times below are in the excerpt.
-    clipStart: 65.64,
-    clipEnd: 82.94,
-    // The talk shows a slide for the first 5.9 s: a still of Brené (mouth closed) instead.
-    stills: [{ at: 0, duration: 5.9, from: 33.35, x: 0.31 }],
+    clipStart: 65.25,
+    clipEnd: 84.25,
+    focus: 0.4,
+    // The talk shows a slide here: a still of the speaker (mouth closed) instead.
+    stills: [{ at: 0, duration: 6.49, from: 33.56, x: 0.31 }],
     sample: "[sample captions] Shame and the fear of not being enough.",
   },
   {
@@ -198,11 +199,14 @@ export const CHAPTERS: Chapter[] = [
     commentary: "Rest is not the reward for the work. It is part of it.",
     keyword: "sleep",
     // Source: official TED stream, npm run fetch-ted -- 07-running-on-empty https://www.ted.com/talks/arianna_huffington_how_to_succeed_get_more_sleep
-    clipStart: 55.95,
-    clipEnd: 82.75,
-    focus: 0.52,
-    // Punch-ins on the wide shots (camera cuts at the start and end of each).
-    zooms: [{ at: 10.62, duration: 11.88, scale: 1.5, x: 0.55, y: 0.33 }],
+    clipStart: 56.5,
+    clipEnd: 82.5,
+    focus: 0.5,
+    // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
+    zooms: [
+      { at: 10.07, duration: 11.88, scale: 1.5, x: 0.5, y: 0.35 },
+      { at: 21.95, duration: 4.1, scale: 1.25, x: 0.48, y: 0.35 },
+    ],
     sample: "[sample captions] Sleep your way to the top.",
   },
   {
@@ -221,9 +225,11 @@ export const CHAPTERS: Chapter[] = [
     commentary: "going nowhere might be the trip you need most.",
     keyword: "still",
     // Source: official TED stream, npm run fetch-ted -- 08-the-art-of-rest https://www.ted.com/talks/pico_iyer_the_art_of_stillness
-    clipStart: 874.3,
-    clipEnd: 893.05,
-    focus: 0.48,
+    clipStart: 881.9,
+    clipEnd: 900.45,
+    focus: 0.45,
+    // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
+    zooms: [{ at: 13.33, duration: 5.3, scale: 2.0, x: 0.25, y: 0.45 }],
     sample: "[sample captions] The art of stillness, going nowhere.",
   },
   {
@@ -242,9 +248,9 @@ export const CHAPTERS: Chapter[] = [
     commentary: "You don't have to be fine to be worth talking to.",
     keyword: "depression",
     // Source: official TED stream, npm run fetch-ted -- 09-behind-im-fine https://www.ted.com/talks/kevin_breel_confessions_of_a_depressed_comic
-    clipStart: 46.3,
-    clipEnd: 67.75,
-    focus: 0.51,
+    clipStart: 46.0,
+    clipEnd: 67.3,
+    focus: 0.5,
     sample: "[sample captions] Smiling on the outside, struggling inside.",
   },
   {
@@ -263,13 +269,13 @@ export const CHAPTERS: Chapter[] = [
     commentary: "Asking is not weakness. It is trust.",
     keyword: "ask",
     // Source: official TED stream, npm run fetch-ted -- 10-brave-enough-to-ask https://www.ted.com/talks/amanda_palmer_the_art_of_asking
-    clipStart: 551.48,
-    clipEnd: 580.45,
-    focus: 0.59,
-    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    clipStart: 556.3,
+    clipEnd: 585.55,
+    focus: 0.6,
+    // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
     zooms: [
-      { at: 0, duration: 3.45, scale: 1.9, x: 0.62, y: 0.45 },
-      { at: 19.42, duration: 4.13, scale: 2.6, x: 0.74, y: 0.52 },
+      { at: 14.6, duration: 4.13, scale: 2.4, x: 0.61, y: 0.6 },
+      { at: 24.41, duration: 4.9, scale: 2.0, x: 0.6, y: 0.5 },
     ],
     sample: "[sample captions] The art of asking.",
   },
@@ -368,13 +374,13 @@ export const CHAPTERS: Chapter[] = [
     commentary: "You don't need the whole plan. You need the next move.",
     keyword: "procrastinating",
     // Source: official TED stream, npm run fetch-ted -- 15-lost-in-overthinking https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator
-    clipStart: 765.35,
-    clipEnd: 792.3,
-    focus: 0.55,
-    // Punch-ins on the wide shots (camera cuts at the start and end of each).
+    clipStart: 773.25,
+    clipEnd: 799.45,
+    focus: 0.5,
+    // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
     zooms: [
-      { at: 15.76, duration: 5.05, scale: 2.4, x: 0.4, y: 0.55 },
-      { at: 26.23, duration: 1, scale: 2, x: 0.77, y: 0.5 },
+      { at: 7.86, duration: 5.05, scale: 2.4, x: 0.36, y: 0.62 },
+      { at: 18.33, duration: 7.9, scale: 2.0, x: 0.77, y: 0.55 },
     ],
     sample:
       "[sample captions] The panic monster and the instant gratification monkey.",
@@ -414,11 +420,11 @@ export const CHAPTERS: Chapter[] = [
     commentary: "One real connection is worth a hundred followers.",
     keyword: "lonely",
     // Source: official TED stream, npm run fetch-ted -- 17-lonely-in-a-crowd https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness
-    clipStart: 412.0,
-    clipEnd: 440.8,
+    clipStart: 417.0,
+    clipEnd: 445.95,
     focus: 0.5,
-    // Punch-ins on the wide shots (camera cuts at the start and end of each).
-    zooms: [{ at: 0, duration: 3.46, scale: 1.9, x: 0.19, y: 0.62 }],
+    // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
+    zooms: [{ at: 24.69, duration: 4.3, scale: 2.0, x: 0.2, y: 0.6 }],
     sample: "Good relationships keep us happier and healthier.",
   },
   {
@@ -496,11 +502,11 @@ export const CHAPTERS: Chapter[] = [
     commentary: "Saying yes to play is saying yes to yourself.",
     keyword: "play",
     // Source: official TED stream, npm run fetch-ted -- 21-running-low-in-a-season-of-giving https://www.ted.com/talks/shonda_rhimes_my_year_of_saying_yes_to_everything
-    clipStart: 633.4,
-    clipEnd: 656.3,
-    focus: 0.4,
-    // Punch-ins on the wide shots (camera cuts at the start and end of each).
-    zooms: [{ at: 14.66, duration: 8.3, scale: 2.2, x: 0.58, y: 0.45 }],
+    clipStart: 640.0,
+    clipEnd: 663.0,
+    focus: 0.45,
+    // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
+    zooms: [{ at: 8.06, duration: 10.31, scale: 2.2, x: 0.58, y: 0.5 }],
     sample: "[sample captions] Saying yes to play when work takes everything.",
   },
   {
@@ -519,11 +525,11 @@ export const CHAPTERS: Chapter[] = [
     commentary: "gratitude first. the happiness follows.",
     keyword: "grateful",
     // Source: official TED stream, npm run fetch-ted -- 22-the-gift-of-gratitude https://www.ted.com/talks/david_steindl_rast_want_to_be_happy_be_grateful
-    clipStart: 97.4,
-    clipEnd: 125.05,
-    focus: 0.34,
-    // Punch-ins on the wide shots (camera cuts at the start and end of each).
-    zooms: [{ at: 0, duration: 4.36, scale: 1.8, x: 0.6, y: 0.45 }],
+    clipStart: 98.35,
+    clipEnd: 125.95,
+    focus: 0.5,
+    // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
+    zooms: [{ at: 0, duration: 3.41, scale: 1.8, x: 0.6, y: 0.5 }],
     sample:
       "It is not happiness that makes us grateful. It is gratefulness that makes us happy.",
   },

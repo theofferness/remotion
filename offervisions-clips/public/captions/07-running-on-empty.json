@@ -679,494 +679,494 @@
   "confidence": 0.882783
  },
  {
+  "text": " value",
+  "startMs": 48250,
+  "endMs": 48740,
+  "timestampMs": 48680,
+  "confidence": 0.797714
+ },
+ {
   "text": " of",
-  "startMs": 48360,
-  "endMs": 48550,
-  "timestampMs": 48300,
-  "confidence": 0.996151
+  "startMs": 48740,
+  "endMs": 48850,
+  "timestampMs": 48940,
+  "confidence": 0.99915
  },
  {
-  "text": " sleep",
-  "startMs": 48550,
-  "endMs": 49420,
-  "timestampMs": 48700,
-  "confidence": 0.994677
+  "text": " sleep.",
+  "startMs": 48850,
+  "endMs": 49780,
+  "timestampMs": 49320,
+  "confidence": 0.999405
  },
  {
-  "text": " and",
-  "startMs": 49420,
-  "endMs": 50340,
-  "timestampMs": 50480,
-  "confidence": 0.225101
+  "text": " And",
+  "startMs": 49780,
+  "endMs": 50220,
+  "timestampMs": 51140,
+  "confidence": 0.962784
  },
  {
   "text": " in",
-  "startMs": 50340,
-  "endMs": 50530,
-  "timestampMs": 50640,
-  "confidence": 0.995452
+  "startMs": 50220,
+  "endMs": 50510,
+  "timestampMs": 51300,
+  "confidence": 0.971747
  },
  {
   "text": " the",
-  "startMs": 50530,
-  "endMs": 50810,
-  "timestampMs": 50800,
-  "confidence": 0.999722
+  "startMs": 50510,
+  "endMs": 50950,
+  "timestampMs": 51460,
+  "confidence": 0.998582
  },
  {
   "text": " course",
-  "startMs": 50810,
-  "endMs": 51380,
-  "timestampMs": 51120,
-  "confidence": 0.998007
+  "startMs": 50950,
+  "endMs": 51830,
+  "timestampMs": 51780,
+  "confidence": 0.999051
  },
  {
   "text": " of",
-  "startMs": 51380,
-  "endMs": 51560,
-  "timestampMs": 51400,
-  "confidence": 0.999283
+  "startMs": 51830,
+  "endMs": 52040,
+  "timestampMs": 52040,
+  "confidence": 0.999401
  },
  {
-  "text": " that",
-  "startMs": 51560,
-  "endMs": 51920,
-  "timestampMs": 51720,
-  "confidence": 0.998685
+  "text": " that,",
+  "startMs": 52040,
+  "endMs": 52740,
+  "timestampMs": 52380,
+  "confidence": 0.999516
  },
  {
   "text": " I",
-  "startMs": 51920,
-  "endMs": 52270,
-  "timestampMs": 52460,
-  "confidence": 0.890525
- },
- {
-  "text": " studied",
-  "startMs": 52270,
-  "endMs": 52700,
+  "startMs": 52740,
+  "endMs": 52830,
   "timestampMs": 53100,
-  "confidence": 0.950682
+  "confidence": 0.999253
+ },
+ {
+  "text": " studied,",
+  "startMs": 52830,
+  "endMs": 53700,
+  "timestampMs": 53740,
+  "confidence": 0.973781
  },
  {
   "text": " I",
-  "startMs": 52700,
-  "endMs": 52810,
-  "timestampMs": 53400,
-  "confidence": 0.591595
+  "startMs": 53700,
+  "endMs": 53770,
+  "timestampMs": 54040,
+  "confidence": 0.971454
  },
  {
   "text": " met",
-  "startMs": 52810,
-  "endMs": 53070,
-  "timestampMs": 53600,
-  "confidence": 0.991514
+  "startMs": 53770,
+  "endMs": 53980,
+  "timestampMs": 54260,
+  "confidence": 0.990909
  },
  {
   "text": " with",
-  "startMs": 53070,
-  "endMs": 53450,
-  "timestampMs": 53920,
-  "confidence": 0.999268
+  "startMs": 53980,
+  "endMs": 54370,
+  "timestampMs": 54540,
+  "confidence": 0.993506
  },
  {
   "text": " medical",
-  "startMs": 53450,
-  "endMs": 54110,
-  "timestampMs": 54320,
-  "confidence": 0.979578
+  "startMs": 54370,
+  "endMs": 54740,
+  "timestampMs": 54980,
+  "confidence": 0.997236
  },
  {
-  "text": " doctors",
-  "startMs": 54110,
-  "endMs": 54820,
-  "timestampMs": 54800,
-  "confidence": 0.862312
+  "text": " doctors,",
+  "startMs": 54740,
+  "endMs": 55380,
+  "timestampMs": 55440,
+  "confidence": 0.985332
  },
  {
-  "text": " scientists",
-  "startMs": 54820,
-  "endMs": 55710,
-  "timestampMs": 55620,
-  "confidence": 0.786247
+  "text": " scientists,",
+  "startMs": 55380,
+  "endMs": 56300,
+  "timestampMs": 56300,
+  "confidence": 0.904142
  },
  {
   "text": " and",
-  "startMs": 55710,
-  "endMs": 55970,
-  "timestampMs": 56040,
-  "confidence": 0.991741
+  "startMs": 56300,
+  "endMs": 56600,
+  "timestampMs": 56680,
+  "confidence": 0.998452
  },
  {
   "text": " I'm",
-  "startMs": 55970,
-  "endMs": 56140,
-  "timestampMs": 56180,
-  "confidence": 0.986673
+  "startMs": 56600,
+  "endMs": 56900,
+  "timestampMs": 56840,
+  "confidence": 0.999081
  },
  {
   "text": " here",
-  "startMs": 56140,
-  "endMs": 56530,
-  "timestampMs": 56540,
-  "confidence": 0.999519
+  "startMs": 56900,
+  "endMs": 57310,
+  "timestampMs": 57180,
+  "confidence": 0.999336
  },
  {
   "text": " to",
-  "startMs": 56530,
-  "endMs": 56720,
-  "timestampMs": 56740,
-  "confidence": 0.999939
+  "startMs": 57310,
+  "endMs": 57510,
+  "timestampMs": 57380,
+  "confidence": 0.999817
  },
  {
   "text": " tell",
-  "startMs": 56720,
-  "endMs": 57110,
-  "timestampMs": 56980,
-  "confidence": 0.999847
+  "startMs": 57510,
+  "endMs": 57930,
+  "timestampMs": 57640,
+  "confidence": 0.999794
  },
  {
   "text": " you",
-  "startMs": 57110,
-  "endMs": 57370,
-  "timestampMs": 57340,
-  "confidence": 0.999748
+  "startMs": 57930,
+  "endMs": 58260,
+  "timestampMs": 58000,
+  "confidence": 0.999558
  },
  {
   "text": " that",
-  "startMs": 57370,
-  "endMs": 58070,
-  "timestampMs": 58000,
-  "confidence": 0.997337
+  "startMs": 58260,
+  "endMs": 58610,
+  "timestampMs": 58640,
+  "confidence": 0.999085
  },
  {
   "text": " the",
-  "startMs": 58070,
-  "endMs": 58080,
-  "timestampMs": 58220,
-  "confidence": 0.810257
+  "startMs": 58610,
+  "endMs": 58870,
+  "timestampMs": 58860,
+  "confidence": 0.972956
  },
  {
   "text": " way",
-  "startMs": 58080,
-  "endMs": 58370,
-  "timestampMs": 58500,
-  "confidence": 0.996485
+  "startMs": 58870,
+  "endMs": 59170,
+  "timestampMs": 59140,
+  "confidence": 0.998776
  },
  {
   "text": " to",
-  "startMs": 58370,
-  "endMs": 58560,
-  "timestampMs": 58700,
-  "confidence": 0.992237
+  "startMs": 59170,
+  "endMs": 59300,
+  "timestampMs": 59360,
+  "confidence": 0.99511
  },
  {
   "text": " a",
-  "startMs": 58560,
-  "endMs": 58650,
-  "timestampMs": 58840,
-  "confidence": 0.993453
+  "startMs": 59300,
+  "endMs": 59380,
+  "timestampMs": 59500,
+  "confidence": 0.995486
  },
  {
   "text": " more",
-  "startMs": 58650,
-  "endMs": 59040,
-  "timestampMs": 59060,
+  "startMs": 59380,
+  "endMs": 59890,
+  "timestampMs": 59700,
   "confidence": 0.999722
  },
  {
-  "text": " productive",
-  "startMs": 59040,
-  "endMs": 60100,
-  "timestampMs": 59920,
-  "confidence": 0.997879
+  "text": " productive,",
+  "startMs": 59890,
+  "endMs": 60820,
+  "timestampMs": 60500,
+  "confidence": 0.998788
  },
  {
   "text": " more",
-  "startMs": 60100,
-  "endMs": 60620,
-  "timestampMs": 60620,
-  "confidence": 0.854289
+  "startMs": 60820,
+  "endMs": 61230,
+  "timestampMs": 61300,
+  "confidence": 0.739646
  },
  {
-  "text": " inspired",
-  "startMs": 60620,
-  "endMs": 61660,
-  "timestampMs": 61480,
-  "confidence": 0.991679
+  "text": " inspired,",
+  "startMs": 61230,
+  "endMs": 62340,
+  "timestampMs": 62080,
+  "confidence": 0.998056
  },
  {
   "text": " more",
-  "startMs": 61660,
-  "endMs": 62090,
-  "timestampMs": 62180,
-  "confidence": 0.973186
+  "startMs": 62340,
+  "endMs": 62720,
+  "timestampMs": 62820,
+  "confidence": 0.999306
  },
  {
   "text": " joyful",
-  "startMs": 62090,
-  "endMs": 62740,
-  "timestampMs": 62740,
-  "confidence": 0.979581
+  "startMs": 62720,
+  "endMs": 63300,
+  "timestampMs": 63380,
+  "confidence": 0.998673
  },
  {
   "text": " life",
-  "startMs": 62740,
-  "endMs": 63380,
-  "timestampMs": 63120,
-  "confidence": 0.705854
+  "startMs": 63300,
+  "endMs": 63700,
+  "timestampMs": 63780,
+  "confidence": 0.999424
  },
  {
   "text": " is",
-  "startMs": 63380,
-  "endMs": 63700,
-  "timestampMs": 63420,
-  "confidence": 0.99947
+  "startMs": 63700,
+  "endMs": 63970,
+  "timestampMs": 64060,
+  "confidence": 0.855879
  },
  {
   "text": " getting",
-  "startMs": 63700,
-  "endMs": 64830,
-  "timestampMs": 63920,
-  "confidence": 0.998845
+  "startMs": 63970,
+  "endMs": 64600,
+  "timestampMs": 64560,
+  "confidence": 0.9939
  },
  {
   "text": " enough",
-  "startMs": 64830,
-  "endMs": 65790,
-  "timestampMs": 64420,
-  "confidence": 0.998254
+  "startMs": 64600,
+  "endMs": 65020,
+  "timestampMs": 65060,
+  "confidence": 0.999825
  },
  {
-  "text": " sleep",
-  "startMs": 65790,
-  "endMs": 66620,
-  "timestampMs": 65440,
-  "confidence": 0.997212
+  "text": " sleep.",
+  "startMs": 65020,
+  "endMs": 66020,
+  "timestampMs": 65720,
+  "confidence": 0.999928
  },
  {
-  "text": " and",
-  "startMs": 70060,
-  "endMs": 70340,
-  "timestampMs": 71260,
-  "confidence": 0.973751
+  "text": " And",
+  "startMs": 66020,
+  "endMs": 66930,
+  "timestampMs": 71860,
+  "confidence": 0.979705
  },
  {
   "text": " we",
-  "startMs": 70340,
-  "endMs": 70530,
-  "timestampMs": 71560,
-  "confidence": 0.960715
+  "startMs": 66930,
+  "endMs": 67350,
+  "timestampMs": 72220,
+  "confidence": 0.991166
  },
  {
   "text": " women",
-  "startMs": 70530,
-  "endMs": 71000,
-  "timestampMs": 71960,
-  "confidence": 0.995908
+  "startMs": 67350,
+  "endMs": 68670,
+  "timestampMs": 72640,
+  "confidence": 0.972678
  },
  {
   "text": " are",
-  "startMs": 71000,
-  "endMs": 71280,
-  "timestampMs": 72280,
-  "confidence": 0.998563
+  "startMs": 68670,
+  "endMs": 70100,
+  "timestampMs": 72940,
+  "confidence": 0.990849
  },
  {
   "text": " going",
-  "startMs": 71280,
-  "endMs": 71840,
-  "timestampMs": 72560,
-  "confidence": 0.999611
+  "startMs": 70100,
+  "endMs": 70810,
+  "timestampMs": 73220,
+  "confidence": 0.999367
  },
  {
   "text": " to",
-  "startMs": 71840,
-  "endMs": 71990,
-  "timestampMs": 72820,
-  "confidence": 0.999767
+  "startMs": 70810,
+  "endMs": 71340,
+  "timestampMs": 73500,
+  "confidence": 0.994765
  },
  {
   "text": " lead",
-  "startMs": 71990,
-  "endMs": 72320,
-  "timestampMs": 73020,
-  "confidence": 0.997465
+  "startMs": 71340,
+  "endMs": 72460,
+  "timestampMs": 73680,
+  "confidence": 0.999638
  },
  {
   "text": " the",
-  "startMs": 72320,
-  "endMs": 72600,
-  "timestampMs": 73260,
-  "confidence": 0.998555
+  "startMs": 72460,
+  "endMs": 73210,
+  "timestampMs": 73900,
+  "confidence": 0.995801
  },
  {
   "text": " way",
-  "startMs": 72600,
-  "endMs": 72880,
-  "timestampMs": 73520,
-  "confidence": 0.999535
+  "startMs": 73210,
+  "endMs": 74060,
+  "timestampMs": 74180,
+  "confidence": 0.999821
  },
  {
   "text": " in",
-  "startMs": 72880,
-  "endMs": 73070,
-  "timestampMs": 73780,
-  "confidence": 0.997931
+  "startMs": 74060,
+  "endMs": 74190,
+  "timestampMs": 74420,
+  "confidence": 0.623128
  },
  {
   "text": " this",
-  "startMs": 73070,
-  "endMs": 73450,
-  "timestampMs": 73980,
-  "confidence": 0.997817
+  "startMs": 74190,
+  "endMs": 74450,
+  "timestampMs": 74640,
+  "confidence": 0.998711
  },
  {
   "text": " new",
-  "startMs": 73450,
-  "endMs": 73730,
-  "timestampMs": 74320,
-  "confidence": 0.996504
+  "startMs": 74450,
+  "endMs": 74650,
+  "timestampMs": 74960,
+  "confidence": 0.996968
  },
  {
-  "text": " revolution",
-  "startMs": 73730,
-  "endMs": 74680,
-  "timestampMs": 74880,
-  "confidence": 0.959616
+  "text": " revolution,",
+  "startMs": 74650,
+  "endMs": 75460,
+  "timestampMs": 75440,
+  "confidence": 0.997975
  },
  {
   "text": " this",
-  "startMs": 74680,
-  "endMs": 75060,
-  "timestampMs": 75180,
-  "confidence": 0.911271
+  "startMs": 75460,
+  "endMs": 75890,
+  "timestampMs": 75820,
+  "confidence": 0.997219
  },
  {
   "text": " new",
-  "startMs": 75060,
-  "endMs": 75420,
-  "timestampMs": 75540,
-  "confidence": 0.998102
+  "startMs": 75890,
+  "endMs": 76210,
+  "timestampMs": 76180,
+  "confidence": 0.998498
  },
  {
   "text": " feminist",
-  "startMs": 75420,
-  "endMs": 76160,
-  "timestampMs": 76140,
-  "confidence": 0.831833
+  "startMs": 76210,
+  "endMs": 77090,
+  "timestampMs": 76780,
+  "confidence": 0.990956
  },
  {
-  "text": " issue",
-  "startMs": 76160,
-  "endMs": 76620,
-  "timestampMs": 76700,
-  "confidence": 0.995706
+  "text": " issue.",
+  "startMs": 77090,
+  "endMs": 77940,
+  "timestampMs": 77360,
+  "confidence": 0.983607
  },
  {
-  "text": " we",
-  "startMs": 76620,
-  "endMs": 76800,
-  "timestampMs": 77580,
-  "confidence": 0.88637
+  "text": " We",
+  "startMs": 77940,
+  "endMs": 78080,
+  "timestampMs": 78220,
+  "confidence": 0.998224
  },
  {
   "text": " are",
-  "startMs": 76800,
-  "endMs": 77070,
-  "timestampMs": 77760,
-  "confidence": 0.999584
+  "startMs": 78080,
+  "endMs": 78290,
+  "timestampMs": 78440,
+  "confidence": 0.975975
  },
  {
   "text": " literally",
-  "startMs": 77070,
-  "endMs": 78090,
-  "timestampMs": 78240,
-  "confidence": 0.984686
+  "startMs": 78290,
+  "endMs": 78940,
+  "timestampMs": 78920,
+  "confidence": 0.992793
  },
  {
   "text": " going",
-  "startMs": 78090,
-  "endMs": 78360,
-  "timestampMs": 78620,
-  "confidence": 0.999493
+  "startMs": 78940,
+  "endMs": 79290,
+  "timestampMs": 79280,
+  "confidence": 0.998161
  },
  {
   "text": " to",
-  "startMs": 78360,
-  "endMs": 78540,
-  "timestampMs": 78860,
-  "confidence": 0.999901
+  "startMs": 79290,
+  "endMs": 79460,
+  "timestampMs": 79520,
+  "confidence": 0.997261
  },
  {
   "text": " sleep",
-  "startMs": 78540,
-  "endMs": 79000,
-  "timestampMs": 79200,
-  "confidence": 0.600219
+  "startMs": 79460,
+  "endMs": 79800,
+  "timestampMs": 79860,
+  "confidence": 0.67228
  },
  {
   "text": " our",
-  "startMs": 79000,
-  "endMs": 79270,
-  "timestampMs": 79500,
-  "confidence": 0.987182
+  "startMs": 79800,
+  "endMs": 80010,
+  "timestampMs": 80140,
+  "confidence": 0.979032
  },
  {
   "text": " way",
-  "startMs": 79270,
-  "endMs": 79570,
-  "timestampMs": 79700,
-  "confidence": 0.99625
+  "startMs": 80010,
+  "endMs": 80220,
+  "timestampMs": 80340,
+  "confidence": 0.999165
  },
  {
   "text": " to",
-  "startMs": 79570,
-  "endMs": 80220,
-  "timestampMs": 79880,
-  "confidence": 0.971032
+  "startMs": 80220,
+  "endMs": 80360,
+  "timestampMs": 80540,
+  "confidence": 0.993019
  },
  {
   "text": " the",
-  "startMs": 80220,
-  "endMs": 81170,
-  "timestampMs": 80060,
-  "confidence": 0.998559
+  "startMs": 80360,
+  "endMs": 80570,
+  "timestampMs": 80740,
+  "confidence": 0.999386
  },
  {
-  "text": " top",
-  "startMs": 81170,
-  "endMs": 82130,
-  "timestampMs": 80360,
-  "confidence": 0.998536
+  "text": " top,",
+  "startMs": 80570,
+  "endMs": 80980,
+  "timestampMs": 81020,
+  "confidence": 0.998723
  },
  {
-  "text": " literally",
-  "startMs": 82130,
-  "endMs": 82860,
-  "timestampMs": 81000,
-  "confidence": 0.638388
+  "text": " literally.",
+  "startMs": 80980,
+  "endMs": 82020,
+  "timestampMs": 81660,
+  "confidence": 0.844623
  },
  {
-  "text": " for",
-  "startMs": 88600,
-  "endMs": 89540,
-  "timestampMs": 91160,
-  "confidence": 0.905377
+  "text": " Because,",
+  "startMs": 82020,
+  "endMs": 89800,
+  "timestampMs": 89240,
+  "confidence": 0.993597
  },
  {
-  "text": " men",
-  "startMs": 89540,
-  "endMs": 89840,
-  "timestampMs": 91700,
-  "confidence": 0.899215
- },
- {
-  "text": " sleep",
-  "startMs": 89840,
+  "text": " unfortunately,",
+  "startMs": 89800,
   "endMs": 90880,
-  "timestampMs": 92400,
-  "confidence": 0.280821
+  "timestampMs": 90780,
+  "confidence": 0.987609
  },
  {
   "text": " deprivation",
