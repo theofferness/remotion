@@ -117,11 +117,19 @@ export const SpeechClip: React.FC<SpeechClipProps> = ({
     : c.chapter === 0
       ? c.title
       : `Chapter ${c.chapter} · ${c.title}`;
-  const partLine = c.series
-    ? c.series
-    : c.chapter === 0
-      ? "Intro"
-      : `Part ${part}, Chapter ${c.chapter}`;
+  // End card: the chapter this video belongs to (its own, or the one a reel links to).
+  const linked =
+    c.chapter >= 0
+      ? c
+      : (CHAPTERS.find((x) => x.chapter === c.relatedChapter) ?? null);
+  const chapterLine = linked
+    ? linked.chapter === 0
+      ? `Introduction: ${linked.title}`
+      : `Chapter ${linked.chapter}: ${linked.title}`
+    : null;
+  const chapterAccent = linked
+    ? PARTS[partForChapter(Math.max(1, linked.chapter))].color
+    : accent;
 
   return (
     <AbsoluteFill style={{ backgroundColor: BLACK }}>
@@ -149,8 +157,8 @@ export const SpeechClip: React.FC<SpeechClipProps> = ({
         durationInFrames={end}
       >
         <EndCard
-          partLine={partLine}
-          accent={accent}
+          chapterLine={chapterLine}
+          accent={chapterAccent}
           sensitive={c.sensitive}
           logoSrc={logoSrc}
         />

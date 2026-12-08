@@ -41,6 +41,8 @@ export type Chapter = {
   // and their own accent color instead of the Part color.
   series?: string;
   accent?: string;
+  // For a stand-alone reel: the chapter whose topic it belongs to (shown on the end card).
+  relatedChapter?: number;
   // Source picture shape; most talks are 16:9, older ones 4:3.
   aspect?: number;
   // Stretches (seconds into the clip) where the footage already shows the words,

@@ -10,6 +10,8 @@ import {
   SANS,
   SAFE,
   SHOW_LINE,
+  SUBTITLE,
+  CTA_LINE,
   WELLBEING_LINE,
   WHITE,
 } from "../brand";
@@ -90,17 +92,20 @@ export const Commentary: React.FC<{
 };
 
 // Always black with the white logo, so every clip in the feed ends the same way.
+// Logo and subtitle are one lockup; the chapter and the call to action follow.
 export const EndCard: React.FC<{
-  readonly partLine: string;
+  readonly chapterLine: string | null;
   readonly accent: string;
   readonly sensitive: boolean;
   readonly logoSrc: string | null;
-}> = ({ partLine, accent, sensitive, logoSrc }) => {
+}> = ({ chapterLine, accent, sensitive, logoSrc }) => {
   const frame = useCurrentFrame();
   const logoT = interpolate(frame, [0, 18], [0, 1], {
     ...clamp,
     easing: EASE_OUT,
   });
+  const fade = (start: number, to = 1) =>
+    interpolate(frame, [start, start + 14], [0, to], clamp);
   return (
     <AbsoluteFill
       style={{
@@ -109,7 +114,7 @@ export const EndCard: React.FC<{
         justifyContent: "center",
       }}
     >
-      <div style={{ textAlign: "center", marginTop: -120 }}>
+      <div style={{ textAlign: "center", marginTop: -120, padding: "0 90px" }}>
         <div style={{ opacity: logoT, scale: String(0.96 + 0.04 * logoT) }}>
           {logoSrc ? (
             <Img src={logoSrc} style={{ width: 520, height: "auto" }} />
@@ -130,26 +135,54 @@ export const EndCard: React.FC<{
         </div>
         <div
           style={{
-            ...rise(frame, 5, 16, 8),
-            marginTop: 44,
+            opacity: fade(4, 0.75),
+            marginTop: 18,
             fontFamily: SANS,
-            fontSize: 40,
-            fontWeight: 700,
-            letterSpacing: "-0.01em",
-            color: accent,
+            fontSize: 28,
+            fontWeight: 400,
+            letterSpacing: "0.01em",
+            color: WHITE,
           }}
         >
-          {partLine}
+          {SUBTITLE}
+        </div>
+        {chapterLine ? (
+          <div
+            style={{
+              ...rise(frame, 7, 16, 8),
+              marginTop: 64,
+              fontFamily: SANS,
+              fontSize: 42,
+              fontWeight: 700,
+              letterSpacing: "-0.01em",
+              lineHeight: 1.15,
+              color: accent,
+              textWrap: "balance",
+            }}
+          >
+            {chapterLine}
+          </div>
+        ) : null}
+        <div
+          style={{
+            ...rise(frame, 11, 16, 6),
+            marginTop: chapterLine ? 20 : 64,
+            fontFamily: SANS,
+            fontSize: 34,
+            fontWeight: 600,
+            color: WHITE,
+          }}
+        >
+          {CTA_LINE}
         </div>
         <div
           style={{
-            ...rise(frame, 9, 16, 6),
+            opacity: fade(14, 0.6),
             marginTop: 14,
             fontFamily: SANS,
-            fontSize: 30,
+            fontSize: 24,
             fontWeight: 400,
             color: WHITE,
-            opacity: rise(frame, 9, 16, 6).opacity * 0.8,
           }}
         >
           {SHOW_LINE}
@@ -157,8 +190,8 @@ export const EndCard: React.FC<{
         {sensitive ? (
           <div
             style={{
-              opacity: interpolate(frame, [13, 28], [0, 0.7], clamp),
-              marginTop: 64,
+              opacity: fade(17, 0.7),
+              marginTop: 56,
               fontFamily: SANS,
               fontSize: 24,
               fontWeight: 400,

@@ -8,23 +8,27 @@ Stand-alone reels from icons' most shareable moments, in the same looks as the c
 | --- | --- | --- | --- | --- |
 | 1 | Shah Rukh Khan, TED 2017 | B | The world's biggest movie star started broke | Where you start doesn't decide where you end. |
 | 2 | Serena Williams, TED 2017 | C | 23 Grand Slams. She still chases this feeling. | Find the thing that feels like your first win. |
-| 3 | Elon Musk, TED 2017 | A | Why should you even get up in the morning? | Find a future worth waking up for. |
+| 3 | Elon Musk, TED 2017 | C | Why should you even get up in the morning? | Find a future worth waking up for. |
 | 4 | Justin Baldoni, TEDWomen 2017 | D | A Hollywood actor asks men the hardest question | Strength is letting people see you. |
 | 5 | Simon Sinek, TEDxPugetSound 2009 | B | This is why people buy from you. Or don't. | Start with why. The rest follows. |
 | 6 | Amy Cuddy, TEDGlobal 2012 | B | Stop faking it till you make it. | Practise who you want to become. |
 | 7 | Rita Pierson, TED Talks Education 2013 | E | every kid needs one adult like this | be someone's champion today. |
 | 8 | Tony Robbins, TED 2006 | D | You don't lack resources. You lack this. | Resourcefulness beats resources. |
 
-### Post captions (edit freely)
+### Linked chapters and captions
 
-1. **The world's biggest movie star started broke.** Shah Rukh Khan on how the son of a broke freedom fighter became Bollywood's king of romance. 🎤 Shah Rukh Khan, TED 2017. Original: TED.
-2. **23 Grand Slams, and she still chases her first win.** 🎤 Serena Williams with Gayle King, TED 2017. Original: TED.
-3. **What gets you out of bed?** Elon Musk on needing a future worth waking up for. 🎤 Elon Musk, TED 2017. Original: TED.
-4. **Are you brave enough to be vulnerable?** 🎤 Justin Baldoni, TEDWomen 2017. Original: TED.
-5. **People don't buy what you do.** 🎤 Simon Sinek, TEDxPugetSound 2009. Original: TED.
-6. **Fake it till you *become* it.** 🎤 Amy Cuddy, TEDGlobal 2012. Original: TED.
-7. **Every child deserves a champion.** Tag a teacher who was yours. 🎤 Rita Pierson, TED Talks Education 2013. Original: TED.
-8. **It's never resources. It's resourcefulness.** 🎤 Tony Robbins, TED 2006. Original: TED.
+Each reel's end card names the chapter it belongs to, and its post caption sends people to that episode on Spotify. All captions, including these, are in `posts/post-sheet.md` (regenerate with `npm run post-sheet`).
+
+| Reel | Linked chapter | Why |
+| --- | --- | --- |
+| Shah Rukh Khan | 12. Beginning Again | Where you start doesn't decide where you end |
+| Serena Williams | 1. Letting Go of Resolutions | Chasing the feeling of one small win |
+| Elon Musk | 2. Your Vision for 2027 | A future worth waking up for |
+| Justin Baldoni | 10. Brave Enough to Ask | "Brave enough to reach out when you need help" |
+| Simon Sinek | 2. Your Vision for 2027 | Start with why |
+| Amy Cuddy | 3. The Voice That Judges You | Feeling like an impostor |
+| Rita Pierson | 18. Building Your Circle | Every kid needs a champion |
+| Tony Robbins | 20. One Brave Step | Resourcefulness over excuses |
 
 ## Next: famous moments that need a file from you
 

@@ -51,7 +51,7 @@ export const partForChapter = (chapter: number): number => {
 // Fixed segment lengths, in seconds.
 export const HOOK_SECONDS = 2.6; // hook text sits over the opening of the speech
 export const COMMENTARY_SECONDS = 3.6;
-export const END_CARD_SECONDS = 3;
+export const END_CARD_SECONDS = 3.6;
 export const FADE_FRAMES = 8;
 
 // One easing family for the whole series: a strong ease-out.
@@ -60,5 +60,8 @@ export const EASE_OUT = Easing.bezier(0.16, 1, 0.3, 1);
 // TikTok / Reels / Shorts UI covers the bottom ~22% and the right edge.
 export const SAFE = { top: 220, bottom: 440, side: 90 };
 
-export const SHOW_LINE = "Mondays 11 AM, Big Bang Radio";
+export const SHOW_LINE = "Live Mondays 11 AM, Big Bang Radio";
+export const SUBTITLE = "A year of growth, one chapter at a time";
+export const CTA_LINE = "Listen on Spotify \u00b7 link in bio";
+export const SLOGAN = "Be open. Be visionary.";
 export const WELLBEING_LINE = "If you're struggling, call or text 988.";
