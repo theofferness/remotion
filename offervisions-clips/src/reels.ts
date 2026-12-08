@@ -57,8 +57,8 @@ export const REELS: Chapter[] = [
     keyword: "winning",
     clipStart: 535.0,
     clipEnd: 565.0,
-    focus: 0.3,
-    zooms: [{ at: 16.26, duration: 9.63, scale: 1.6, x: 0.29, y: 0.45 }],
+    focus: 0.55,
+    zooms: [{ at: 16.26, duration: 9.63, scale: 1.6, x: 0.29, y: 0.3 }],
   }),
   reel({
     id: "r03-elon-musk",
@@ -69,7 +69,7 @@ export const REELS: Chapter[] = [
     channel:
       "TED (ted.com/talks/elon_musk_the_future_we_re_building_and_boring)",
     moment: "Reasons to get up in the morning",
-    look: "A",
+    look: "C",
     hook: "Why should you even get up in the morning?",
     commentary: "Find a future worth waking up for.",
     keyword: "future",
@@ -77,7 +77,7 @@ export const REELS: Chapter[] = [
     clipEnd: 2115.6,
     focus: 0.45,
     zooms: [
-      { at: 0, duration: 4.49, scale: 2.0, x: 0.78, y: 0.45 },
+      { at: 0, duration: 4.49, scale: 2.0, x: 0.8, y: 0.25 },
       { at: 30.02, duration: 1.6, scale: 1.3, x: 0.32, y: 0.4 },
     ],
   }),
