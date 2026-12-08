@@ -36,6 +36,7 @@ type Props = {
   readonly view?: { scale: number; dy: number };
   // Source picture shape (width / height).
   readonly aspect?: number;
+  readonly broll?: Chapter["broll"];
 };
 
 // Places a 16:9 picture in the box, scaled by z and centred on (x, y) of the
@@ -72,6 +73,7 @@ export const Footage: React.FC<Props> = ({
   stillPrefix,
   view = { scale: 1, dy: 0 },
   aspect = SRC_ASPECT,
+  broll = [],
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -107,6 +109,23 @@ export const Footage: React.FC<Props> = ({
         }
         style={{ ...place(box, z, x, y, aspect), filter }}
       />
+      {/* Stock footage under the voice (no speaker on screen, so nothing to sync). */}
+      {broll.map((b, i) => (
+        <Sequence
+          key={`b${i}`}
+          name={`B-roll ${i + 1}`}
+          from={Math.round(b.at * fps)}
+          durationInFrames={Math.round(b.duration * fps)}
+        >
+          <Video
+            src={staticFile(`broll/${b.file}`)}
+            trimBefore={Math.round((b.from ?? 1) * fps)}
+            muted
+            objectFit="fill"
+            style={{ ...place(box, 1, 0.5, 0.5, SRC_ASPECT), filter }}
+          />
+        </Sequence>
+      ))}
       {/* Stills cover slides (no speaker on camera): a frozen frame with a slow push-in. */}
       {stillPrefix
         ? stills.map((s, i) => (

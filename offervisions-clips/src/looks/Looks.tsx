@@ -16,6 +16,7 @@ import {
   PhraseCaptions,
   StackedWords,
 } from "../components/Captions";
+import { BookMotif } from "../components/BookMotif";
 import { Footage } from "../components/Footage";
 import { useSegmentLength } from "../segment";
 import { ChapterTag, Credit, Hook } from "../components/Overlays";
@@ -38,6 +39,7 @@ const framing = (c: Chapter) => ({
   stills: c.stills,
   stillPrefix: c.id,
   aspect: c.aspect,
+  broll: c.broll,
 });
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -443,10 +445,73 @@ export const LookE: React.FC<LookProps> = ({
   );
 };
 
+// F. Story: the speaker and calm stock footage under the voice, small warm-yellow
+// captions, and the thin-line book that opens and closes with the clip.
+export const LookF: React.FC<LookProps> = ({ c, accent, captions, src }) => {
+  const pages = useMemo(
+    () => phrasePages(captions, { maxMs: 2000, maxWords: 6 }),
+    [captions],
+  );
+  return (
+    <AbsoluteFill style={{ backgroundColor: BLACK }}>
+      <Footage
+        src={src}
+        trimBeforeS={c.clipStart}
+        label={c.speaker}
+        {...framing(c)}
+        box={{ w: 1080, h: 1920 }}
+        filter="saturate(0.92) contrast(1.04) brightness(0.88) sepia(0.08)"
+      />
+      <AbsoluteFill
+        style={{
+          background:
+            "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)",
+        }}
+      />
+      <Hook
+        text={c.hook}
+        top={TAG_TOP}
+        style={{
+          fontFamily: SANS,
+          fontSize: 50,
+          fontWeight: 600,
+          letterSpacing: "-0.02em",
+          color: WHITE,
+          textShadow: "0 2px 18px rgba(0,0,0,0.5)",
+        }}
+      />
+      <ChapterTag
+        chapter={c.chapter}
+        series={c.series}
+        title={c.title}
+        top={TAG_TOP}
+        color={WHITE}
+        accent={accent}
+      />
+      <PhraseCaptions
+        pages={pages}
+        top={1010}
+        style={{
+          fontFamily: SANS,
+          fontSize: 48,
+          fontWeight: 500,
+          letterSpacing: "-0.01em",
+          lineHeight: 1.2,
+          color: "#F6D66E",
+          textShadow: "0 2px 14px rgba(0,0,0,0.65)",
+        }}
+      />
+      <BookMotif color={accent} left={455} top={1150} />
+      <Credit speaker={c.speaker} event={c.event} year={c.year} color={WHITE} />
+    </AbsoluteFill>
+  );
+};
+
 export const LOOKS = {
   A: LookA,
   B: LookB,
   C: LookC,
   D: LookD,
   E: LookE,
+  F: LookF,
 } as const;

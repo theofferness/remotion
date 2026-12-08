@@ -3,7 +3,7 @@
 // clipStart / clipEnd are seconds inside the uploaded speech file: set them when cutting.
 // sample: stand-in caption text, used for previews until a real transcript exists.
 
-export type Look = "A" | "B" | "C" | "D" | "E";
+export type Look = "A" | "B" | "C" | "D" | "E" | "F";
 
 export type Chapter = {
   id: string; // also the file name: public/speeches/<id>.mp4, public/captions/<id>.json
@@ -43,6 +43,11 @@ export type Chapter = {
   accent?: string;
   // For a stand-alone reel: the chapter whose topic it belongs to (shown on the end card).
   relatedChapter?: number;
+  // Reuse another clip's speech file and transcript (id of that clip).
+  source?: string;
+  // Stock footage under the voice (look F): at = seconds into the clip, file in
+  // public/broll/, from = seconds into that file. The voice keeps playing.
+  broll?: { at: number; duration: number; file: string; from?: number }[];
   // Source picture shape; most talks are 16:9, older ones 4:3.
   aspect?: number;
   // Stretches (seconds into the clip) where the footage already shows the words,
@@ -239,6 +244,8 @@ export const CHAPTERS: Chapter[] = [
     clipStart: 881.9,
     clipEnd: 900.45,
     focus: 0.45,
+    // Whisper heard a stray "a wonderful" over the last syllable.
+    hideCaptions: [{ at: 18.05, duration: 1 }],
     // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
     zooms: [{ at: 13.33, duration: 5.3, scale: 2.0, x: 0.25, y: 0.45 }],
     sample: "[sample captions] The art of stillness, going nowhere.",
@@ -540,7 +547,12 @@ export const CHAPTERS: Chapter[] = [
     clipEnd: 125.95,
     focus: 0.5,
     // Punch-ins on wide shots, timed to the camera cuts (live footage, in sync).
-    zooms: [{ at: 0, duration: 3.41, scale: 1.8, x: 0.6, y: 0.5 }],
+    zooms: [
+      { at: 0, duration: 3.41, scale: 1.8, x: 0.6, y: 0.5 },
+      // Re-aim the crop per camera shot: close-ups, then the medium shot.
+      { at: 11.33, duration: 9.48, scale: 1, x: 0.55, y: 0.5 },
+      { at: 20.81, duration: 7, scale: 1, x: 0.33, y: 0.5 },
+    ],
     sample:
       "It is not happiness that makes us grateful. It is gratefulness that makes us happy.",
   },

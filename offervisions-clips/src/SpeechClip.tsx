@@ -23,6 +23,7 @@ import {
 import { sampleCaptions, windowCaptions } from "./captions";
 import { CHAPTERS, type Chapter } from "./chapters";
 import { REELS } from "./reels";
+import { STORIES } from "./stories";
 import { LOOKS } from "./looks/Looks";
 import { Commentary, EndCard } from "./scenes/Outro";
 import { Segment, useSegmentLength } from "./segment";
@@ -39,7 +40,7 @@ export type SpeechClipProps = {
 };
 
 const getChapter = (id: string): Chapter => {
-  const c = [...CHAPTERS, ...REELS].find((x) => x.id === id);
+  const c = [...CHAPTERS, ...REELS, ...STORIES].find((x) => x.id === id);
   if (!c) throw new Error(`Unknown chapter ${id}`);
   return c;
 };
@@ -66,7 +67,8 @@ export const calculateMetadata: CalculateMetadataFunction<
   const speechMs = (c.clipEnd - c.clipStart) * 1000;
   let captions = sampleCaptions(c.sample, speechMs);
   let transcriptFound = false;
-  const captionsSrc = pick(`captions/${c.id}.json`);
+  const file = c.source ?? c.id;
+  const captionsSrc = pick(`captions/${file}.json`);
   if (captionsSrc) {
     const all = (await (await fetch(captionsSrc)).json()) as Caption[];
     captions = windowCaptions(all, c.clipStart, c.clipEnd).filter(
@@ -85,7 +87,7 @@ export const calculateMetadata: CalculateMetadataFunction<
       Math.round((COMMENTARY_SECONDS + END_CARD_SECONDS) * FPS),
     props: {
       ...props,
-      src: pick(`speeches/${c.id}.mp4`, `speeches/${c.id}.mov`),
+      src: pick(`speeches/${file}.mp4`, `speeches/${file}.mov`),
       brollSrc: pick(`broll/${c.id}.mp4`, "broll/look-E.mp4"),
       logoSrc: pick("brand/logo-white.png", "brand/logo-white.svg"),
       musicSrc: pick(`music/look-${c.look}.mp3`),
