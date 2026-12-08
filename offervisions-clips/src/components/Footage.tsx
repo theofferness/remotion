@@ -34,14 +34,22 @@ type Props = {
   // Extra framing for collage tiles: scale on top of the current framing, and a
   // vertical nudge (fraction of the frame).
   readonly view?: { scale: number; dy: number };
+  // Source picture shape (width / height).
+  readonly aspect?: number;
 };
 
 // Places a 16:9 picture in the box, scaled by z and centred on (x, y) of the
 // source frame, without ever showing an empty edge.
-const place = (box: Box, z: number, x: number, y: number) => {
-  const fitW = box.w / box.h > SRC_ASPECT ? box.w : box.h * SRC_ASPECT;
+const place = (
+  box: Box,
+  z: number,
+  x: number,
+  y: number,
+  aspect: number = SRC_ASPECT,
+) => {
+  const fitW = box.w / box.h > aspect ? box.w : box.h * aspect;
   const w = fitW * z;
-  const h = (fitW / SRC_ASPECT) * z;
+  const h = (fitW / aspect) * z;
   const left = Math.min(0, Math.max(box.w - w, box.w / 2 - x * w));
   const top = Math.min(0, Math.max(box.h - h, box.h / 2 - y * h));
   return { position: "absolute" as const, left, top, width: w, height: h };
@@ -63,6 +71,7 @@ export const Footage: React.FC<Props> = ({
   stills = [],
   stillPrefix,
   view = { scale: 1, dy: 0 },
+  aspect = SRC_ASPECT,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -96,7 +105,7 @@ export const Footage: React.FC<Props> = ({
             },
           )
         }
-        style={{ ...place(box, z, x, y), filter }}
+        style={{ ...place(box, z, x, y, aspect), filter }}
       />
       {/* Stills cover slides (no speaker on camera): a frozen frame with a slow push-in. */}
       {stillPrefix
@@ -112,6 +121,7 @@ export const Footage: React.FC<Props> = ({
                 box={box}
                 x={s.x}
                 scale={view.scale}
+                aspect={aspect}
                 filter={filter}
               />
             </Sequence>
@@ -126,13 +136,17 @@ const Still: React.FC<{
   box: Box;
   x: number;
   scale: number;
+  aspect: number;
   filter?: string;
-}> = ({ src, box, x, scale, filter }) => {
+}> = ({ src, box, x, scale, aspect, filter }) => {
   const frame = useCurrentFrame();
   const len = useVideoConfig().durationInFrames;
   const push = interpolate(frame, [0, len], [1, 1.06]);
   return (
-    <Img src={src} style={{ ...place(box, scale * push, x, 0.45), filter }} />
+    <Img
+      src={src}
+      style={{ ...place(box, scale * push, x, 0.45, aspect), filter }}
+    />
   );
 };
 

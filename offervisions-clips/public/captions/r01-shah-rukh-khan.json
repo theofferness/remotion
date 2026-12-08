@@ -1,0 +1,548 @@
+[
+ {
+  "text": " human",
+  "startMs": 672570,
+  "endMs": 672820,
+  "timestampMs": 672980,
+  "confidence": 0.999737
+ },
+ {
+  "text": " creativity.",
+  "startMs": 672820,
+  "endMs": 673880,
+  "timestampMs": 673540,
+  "confidence": 0.999668
+ },
+ {
+  "text": " The",
+  "startMs": 673880,
+  "endMs": 674210,
+  "timestampMs": 674380,
+  "confidence": 0.990841
+ },
+ {
+  "text": " land",
+  "startMs": 674210,
+  "endMs": 674550,
+  "timestampMs": 674600,
+  "confidence": 0.999348
+ },
+ {
+  "text": " I",
+  "startMs": 674550,
+  "endMs": 674700,
+  "timestampMs": 674780,
+  "confidence": 0.99768
+ },
+ {
+  "text": " come",
+  "startMs": 674700,
+  "endMs": 675020,
+  "timestampMs": 674980,
+  "confidence": 0.997474
+ },
+ {
+  "text": " from",
+  "startMs": 675020,
+  "endMs": 675240,
+  "timestampMs": 675460,
+  "confidence": 0.999779
+ },
+ {
+  "text": " is",
+  "startMs": 675240,
+  "endMs": 675950,
+  "timestampMs": 675900,
+  "confidence": 0.827871
+ },
+ {
+  "text": " the",
+  "startMs": 675950,
+  "endMs": 676070,
+  "timestampMs": 676060,
+  "confidence": 0.997733
+ },
+ {
+  "text": " source",
+  "startMs": 676070,
+  "endMs": 676800,
+  "timestampMs": 676460,
+  "confidence": 0.999802
+ },
+ {
+  "text": " of",
+  "startMs": 676800,
+  "endMs": 677620,
+  "timestampMs": 677360,
+  "confidence": 0.805662
+ },
+ {
+  "text": " inexplicable",
+  "startMs": 677620,
+  "endMs": 678520,
+  "timestampMs": 678140,
+  "confidence": 0.992451
+ },
+ {
+  "text": " but",
+  "startMs": 678520,
+  "endMs": 678840,
+  "timestampMs": 678960,
+  "confidence": 0.99942
+ },
+ {
+  "text": " very",
+  "startMs": 678840,
+  "endMs": 678990,
+  "timestampMs": 679220,
+  "confidence": 0.999222
+ },
+ {
+  "text": " simple",
+  "startMs": 678990,
+  "endMs": 679380,
+  "timestampMs": 679660,
+  "confidence": 0.998936
+ },
+ {
+  "text": " spirituality.",
+  "startMs": 679380,
+  "endMs": 680420,
+  "timestampMs": 680460,
+  "confidence": 0.997558
+ },
+ {
+  "text": " In",
+  "startMs": 680420,
+  "endMs": 680750,
+  "timestampMs": 682060,
+  "confidence": 0.984549
+ },
+ {
+  "text": " its",
+  "startMs": 680750,
+  "endMs": 681000,
+  "timestampMs": 682180,
+  "confidence": 0.953905
+ },
+ {
+  "text": " immense",
+  "startMs": 681000,
+  "endMs": 682490,
+  "timestampMs": 682580,
+  "confidence": 0.999531
+ },
+ {
+  "text": " generosity,",
+  "startMs": 682490,
+  "endMs": 683260,
+  "timestampMs": 683320,
+  "confidence": 0.999771
+ },
+ {
+  "text": " India",
+  "startMs": 683260,
+  "endMs": 684250,
+  "timestampMs": 684700,
+  "confidence": 0.999661
+ },
+ {
+  "text": " decided",
+  "startMs": 684250,
+  "endMs": 685510,
+  "timestampMs": 685260,
+  "confidence": 0.998913
+ },
+ {
+  "text": " somehow",
+  "startMs": 685510,
+  "endMs": 686840,
+  "timestampMs": 686520,
+  "confidence": 0.774675
+ },
+ {
+  "text": " that",
+  "startMs": 686840,
+  "endMs": 687230,
+  "timestampMs": 687320,
+  "confidence": 0.999489
+ },
+ {
+  "text": " I,",
+  "startMs": 687230,
+  "endMs": 687510,
+  "timestampMs": 687620,
+  "confidence": 0.992142
+ },
+ {
+  "text": " the",
+  "startMs": 687510,
+  "endMs": 687830,
+  "timestampMs": 688320,
+  "confidence": 0.989683
+ },
+ {
+  "text": " Muslim",
+  "startMs": 687830,
+  "endMs": 688200,
+  "timestampMs": 688680,
+  "confidence": 0.99779
+ },
+ {
+  "text": " son",
+  "startMs": 688200,
+  "endMs": 688870,
+  "timestampMs": 689060,
+  "confidence": 0.997527
+ },
+ {
+  "text": " of",
+  "startMs": 688870,
+  "endMs": 688910,
+  "timestampMs": 689380,
+  "confidence": 0.992388
+ },
+ {
+  "text": " a",
+  "startMs": 688910,
+  "endMs": 688960,
+  "timestampMs": 689620,
+  "confidence": 0.996204
+ },
+ {
+  "text": " broke",
+  "startMs": 688960,
+  "endMs": 689400,
+  "timestampMs": 689780,
+  "confidence": 0.983109
+ },
+ {
+  "text": " freedom",
+  "startMs": 689400,
+  "endMs": 690580,
+  "timestampMs": 690100,
+  "confidence": 0.995628
+ },
+ {
+  "text": " fighter",
+  "startMs": 690580,
+  "endMs": 690880,
+  "timestampMs": 690480,
+  "confidence": 0.998491
+ },
+ {
+  "text": " who",
+  "startMs": 690880,
+  "endMs": 691210,
+  "timestampMs": 691320,
+  "confidence": 0.99902
+ },
+ {
+  "text": " accidentally",
+  "startMs": 691210,
+  "endMs": 691870,
+  "timestampMs": 692040,
+  "confidence": 0.954376
+ },
+ {
+  "text": " ventured",
+  "startMs": 691870,
+  "endMs": 692270,
+  "timestampMs": 692480,
+  "confidence": 0.998643
+ },
+ {
+  "text": " into",
+  "startMs": 692270,
+  "endMs": 692950,
+  "timestampMs": 692800,
+  "confidence": 0.979449
+ },
+ {
+  "text": " the",
+  "startMs": 692950,
+  "endMs": 693080,
+  "timestampMs": 693140,
+  "confidence": 0.998967
+ },
+ {
+  "text": " business",
+  "startMs": 693080,
+  "endMs": 693800,
+  "timestampMs": 693740,
+  "confidence": 0.999127
+ },
+ {
+  "text": " of",
+  "startMs": 693800,
+  "endMs": 694620,
+  "timestampMs": 693920,
+  "confidence": 0.990966
+ },
+ {
+  "text": " selling",
+  "startMs": 694620,
+  "endMs": 695040,
+  "timestampMs": 694240,
+  "confidence": 0.999447
+ },
+ {
+  "text": " dreams,",
+  "startMs": 695040,
+  "endMs": 695640,
+  "timestampMs": 694520,
+  "confidence": 0.170696
+ },
+ {
+  "text": " should",
+  "startMs": 695640,
+  "endMs": 696530,
+  "timestampMs": 696160,
+  "confidence": 0.946669
+ },
+ {
+  "text": " become",
+  "startMs": 696530,
+  "endMs": 697710,
+  "timestampMs": 697060,
+  "confidence": 0.999451
+ },
+ {
+  "text": " its",
+  "startMs": 697710,
+  "endMs": 697830,
+  "timestampMs": 698020,
+  "confidence": 0.942015
+ },
+ {
+  "text": " king",
+  "startMs": 697830,
+  "endMs": 698360,
+  "timestampMs": 698520,
+  "confidence": 0.927509
+ },
+ {
+  "text": " of",
+  "startMs": 698360,
+  "endMs": 698650,
+  "timestampMs": 698920,
+  "confidence": 0.999622
+ },
+ {
+  "text": " romance.",
+  "startMs": 698650,
+  "endMs": 699580,
+  "timestampMs": 699560,
+  "confidence": 0.997575
+ },
+ {
+  "text": " The",
+  "startMs": 700740,
+  "endMs": 700740,
+  "timestampMs": 701120,
+  "confidence": 0.981691
+ },
+ {
+  "text": " \"Badshah",
+  "startMs": 700740,
+  "endMs": 701140,
+  "timestampMs": 701720,
+  "confidence": 0.619935
+ },
+ {
+  "text": " of",
+  "startMs": 701140,
+  "endMs": 701560,
+  "timestampMs": 702560,
+  "confidence": 0.999253
+ },
+ {
+  "text": " Bollywood,\"",
+  "startMs": 701560,
+  "endMs": 703720,
+  "timestampMs": 702800,
+  "confidence": 0.981081
+ },
+ {
+  "text": " the",
+  "startMs": 703720,
+  "endMs": 704050,
+  "timestampMs": 704080,
+  "confidence": 0.998174
+ },
+ {
+  "text": " greatest",
+  "startMs": 704050,
+  "endMs": 704540,
+  "timestampMs": 704480,
+  "confidence": 0.999249
+ },
+ {
+  "text": " lover",
+  "startMs": 704540,
+  "endMs": 704840,
+  "timestampMs": 704880,
+  "confidence": 0.999283
+ },
+ {
+  "text": " the",
+  "startMs": 704840,
+  "endMs": 705040,
+  "timestampMs": 705440,
+  "confidence": 0.991537
+ },
+ {
+  "text": " country",
+  "startMs": 705040,
+  "endMs": 705600,
+  "timestampMs": 705760,
+  "confidence": 0.999825
+ },
+ {
+  "text": " has",
+  "startMs": 705600,
+  "endMs": 705790,
+  "timestampMs": 705960,
+  "confidence": 0.999302
+ },
+ {
+  "text": " ever",
+  "startMs": 705790,
+  "endMs": 706030,
+  "timestampMs": 706140,
+  "confidence": 0.999253
+ },
+ {
+  "text": " seen.",
+  "startMs": 706030,
+  "endMs": 706540,
+  "timestampMs": 706920,
+  "confidence": 0.999893
+ },
+ {
+  "text": " With",
+  "startMs": 706540,
+  "endMs": 707070,
+  "timestampMs": 707700,
+  "confidence": 0.94846
+ },
+ {
+  "text": " this",
+  "startMs": 707070,
+  "endMs": 707600,
+  "timestampMs": 707860,
+  "confidence": 0.990467
+ },
+ {
+  "text": " face.",
+  "startMs": 707600,
+  "endMs": 708560,
+  "timestampMs": 708320,
+  "confidence": 0.845575
+ },
+ {
+  "text": " (Laughter)",
+  "startMs": 708560,
+  "endMs": 710280,
+  "timestampMs": 709600,
+  "confidence": 0.980883
+ },
+ {
+  "text": " Yeah,",
+  "startMs": 710280,
+  "endMs": 710610,
+  "timestampMs": 709600,
+  "confidence": 0.766275
+ },
+ {
+  "text": " which",
+  "startMs": 710610,
+  "endMs": 710850,
+  "timestampMs": 711020,
+  "confidence": 0.991957
+ },
+ {
+  "text": " has",
+  "startMs": 710850,
+  "endMs": 711010,
+  "timestampMs": 711200,
+  "confidence": 0.989625
+ },
+ {
+  "text": " alternately",
+  "startMs": 711010,
+  "endMs": 711580,
+  "timestampMs": 711560,
+  "confidence": 0.831809
+ },
+ {
+  "text": " been",
+  "startMs": 711580,
+  "endMs": 711800,
+  "timestampMs": 711880,
+  "confidence": 0.997075
+ },
+ {
+  "text": " described",
+  "startMs": 711800,
+  "endMs": 712350,
+  "timestampMs": 712260,
+  "confidence": 0.996291
+ },
+ {
+  "text": " as",
+  "startMs": 712350,
+  "endMs": 712370,
+  "timestampMs": 712460,
+  "confidence": 0.710333
+ },
+ {
+  "text": " ugly,",
+  "startMs": 712370,
+  "endMs": 712680,
+  "timestampMs": 712720,
+  "confidence": 0.904751
+ },
+ {
+  "text": " unconventional",
+  "startMs": 712680,
+  "endMs": 713480,
+  "timestampMs": 713480,
+  "confidence": 0.95245
+ },
+ {
+  "text": " and",
+  "startMs": 713480,
+  "endMs": 713800,
+  "timestampMs": 713740,
+  "confidence": 0.999752
+ },
+ {
+  "text": " strangely,",
+  "startMs": 713800,
+  "endMs": 714520,
+  "timestampMs": 714220,
+  "confidence": 0.797406
+ },
+ {
+  "text": " not",
+  "startMs": 714520,
+  "endMs": 714740,
+  "timestampMs": 714960,
+  "confidence": 0.954001
+ },
+ {
+  "text": " chocolatey",
+  "startMs": 714740,
+  "endMs": 715550,
+  "timestampMs": 715460,
+  "confidence": 0.512585
+ },
+ {
+  "text": " enough.",
+  "startMs": 715550,
+  "endMs": 716200,
+  "timestampMs": 715940,
+  "confidence": 0.998536
+ }
+]

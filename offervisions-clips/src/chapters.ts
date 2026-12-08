@@ -37,6 +37,15 @@ export type Chapter = {
   stills?: { at: number; duration: number; from: number; x: number }[];
   // Where the speaker usually stands, 0 = left edge, 1 = right edge.
   focus?: number;
+  // Stand-alone reels (not a chapter): series name shown instead of "Chapter N",
+  // and their own accent color instead of the Part color.
+  series?: string;
+  accent?: string;
+  // Source picture shape; most talks are 16:9, older ones 4:3.
+  aspect?: number;
+  // Stretches (seconds into the clip) where the footage already shows the words,
+  // e.g. a slide with the quote: our captions stay off there.
+  hideCaptions?: { at: number; duration: number }[];
   sample: string;
 };
 

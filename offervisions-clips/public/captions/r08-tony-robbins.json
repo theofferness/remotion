@@ -1,0 +1,583 @@
+[
+ {
+  "text": " what",
+  "startMs": 333500,
+  "endMs": 334300,
+  "timestampMs": 336140,
+  "confidence": 0.576329
+ },
+ {
+  "text": " do",
+  "startMs": 334300,
+  "endMs": 334700,
+  "timestampMs": 336300,
+  "confidence": 0.439108
+ },
+ {
+  "text": " all",
+  "startMs": 334700,
+  "endMs": 335300,
+  "timestampMs": 336440,
+  "confidence": 0.951764
+ },
+ {
+  "text": " those,",
+  "startMs": 335300,
+  "endMs": 336700,
+  "timestampMs": 336660,
+  "confidence": 0.814661
+ },
+ {
+  "text": " including",
+  "startMs": 336700,
+  "endMs": 337070,
+  "timestampMs": 336960,
+  "confidence": 0.952171
+ },
+ {
+  "text": " the",
+  "startMs": 337070,
+  "endMs": 337190,
+  "timestampMs": 337200,
+  "confidence": 0.957167
+ },
+ {
+  "text": " Supreme",
+  "startMs": 337190,
+  "endMs": 337500,
+  "timestampMs": 337460,
+  "confidence": 0.973912
+ },
+ {
+  "text": " Court,",
+  "startMs": 337500,
+  "endMs": 338520,
+  "timestampMs": 337760,
+  "confidence": 0.972411
+ },
+ {
+  "text": " have",
+  "startMs": 338520,
+  "endMs": 339100,
+  "timestampMs": 337980,
+  "confidence": 0.941076
+ },
+ {
+  "text": " in",
+  "startMs": 339100,
+  "endMs": 339390,
+  "timestampMs": 338160,
+  "confidence": 0.996869
+ },
+ {
+  "text": " common?",
+  "startMs": 339390,
+  "endMs": 340720,
+  "timestampMs": 338520,
+  "confidence": 0.99646
+ },
+ {
+  "text": " They",
+  "startMs": 340720,
+  "endMs": 341100,
+  "timestampMs": 340800,
+  "confidence": 0.996736
+ },
+ {
+  "text": " are",
+  "startMs": 341100,
+  "endMs": 341390,
+  "timestampMs": 340980,
+  "confidence": 0.980931
+ },
+ {
+  "text": " a",
+  "startMs": 341390,
+  "endMs": 341480,
+  "timestampMs": 341260,
+  "confidence": 0.939809
+ },
+ {
+  "text": " claim",
+  "startMs": 341480,
+  "endMs": 341960,
+  "timestampMs": 341620,
+  "confidence": 0.999192
+ },
+ {
+  "text": " to",
+  "startMs": 341960,
+  "endMs": 342150,
+  "timestampMs": 341980,
+  "confidence": 0.998845
+ },
+ {
+  "text": " you",
+  "startMs": 342150,
+  "endMs": 342440,
+  "timestampMs": 342160,
+  "confidence": 0.964571
+ },
+ {
+  "text": " missing",
+  "startMs": 342440,
+  "endMs": 343110,
+  "timestampMs": 342520,
+  "confidence": 0.990796
+ },
+ {
+  "text": " resources,",
+  "startMs": 343110,
+  "endMs": 344200,
+  "timestampMs": 343260,
+  "confidence": 0.998361
+ },
+ {
+  "text": " and",
+  "startMs": 344200,
+  "endMs": 344350,
+  "timestampMs": 344200,
+  "confidence": 0.986041
+ },
+ {
+  "text": " they",
+  "startMs": 344350,
+  "endMs": 344560,
+  "timestampMs": 344360,
+  "confidence": 0.996371
+ },
+ {
+  "text": " may",
+  "startMs": 344560,
+  "endMs": 344710,
+  "timestampMs": 344520,
+  "confidence": 0.984887
+ },
+ {
+  "text": " be",
+  "startMs": 344710,
+  "endMs": 344810,
+  "timestampMs": 344840,
+  "confidence": 0.998662
+ },
+ {
+  "text": " accurate.",
+  "startMs": 344810,
+  "endMs": 345420,
+  "timestampMs": 345260,
+  "confidence": 0.993237
+ },
+ {
+  "text": " You",
+  "startMs": 345420,
+  "endMs": 345540,
+  "timestampMs": 345440,
+  "confidence": 0.999306
+ },
+ {
+  "text": " may",
+  "startMs": 345540,
+  "endMs": 345660,
+  "timestampMs": 345600,
+  "confidence": 0.996713
+ },
+ {
+  "text": " not",
+  "startMs": 345660,
+  "endMs": 345780,
+  "timestampMs": 345780,
+  "confidence": 0.998993
+ },
+ {
+  "text": " have",
+  "startMs": 345780,
+  "endMs": 345940,
+  "timestampMs": 345960,
+  "confidence": 0.99851
+ },
+ {
+  "text": " the",
+  "startMs": 345940,
+  "endMs": 346060,
+  "timestampMs": 346100,
+  "confidence": 0.996196
+ },
+ {
+  "text": " money.",
+  "startMs": 346060,
+  "endMs": 346420,
+  "timestampMs": 346260,
+  "confidence": 0.99979
+ },
+ {
+  "text": " You",
+  "startMs": 346420,
+  "endMs": 346890,
+  "timestampMs": 346400,
+  "confidence": 0.999371
+ },
+ {
+  "text": " may",
+  "startMs": 346890,
+  "endMs": 347360,
+  "timestampMs": 346560,
+  "confidence": 0.998643
+ },
+ {
+  "text": " not",
+  "startMs": 347360,
+  "endMs": 347830,
+  "timestampMs": 346740,
+  "confidence": 0.999039
+ },
+ {
+  "text": " have",
+  "startMs": 347830,
+  "endMs": 348460,
+  "timestampMs": 346880,
+  "confidence": 0.998216
+ },
+ {
+  "text": " the",
+  "startMs": 348460,
+  "endMs": 348930,
+  "timestampMs": 347040,
+  "confidence": 0.996208
+ },
+ {
+  "text": " Supreme",
+  "startMs": 348930,
+  "endMs": 350040,
+  "timestampMs": 347300,
+  "confidence": 0.992703
+ },
+ {
+  "text": " Court,",
+  "startMs": 350040,
+  "endMs": 351140,
+  "timestampMs": 347660,
+  "confidence": 0.996592
+ },
+ {
+  "text": " but",
+  "startMs": 351140,
+  "endMs": 351610,
+  "timestampMs": 348060,
+  "confidence": 0.998609
+ },
+ {
+  "text": " that",
+  "startMs": 351610,
+  "endMs": 352240,
+  "timestampMs": 348240,
+  "confidence": 0.998951
+ },
+ {
+  "text": " is",
+  "startMs": 352240,
+  "endMs": 352550,
+  "timestampMs": 348380,
+  "confidence": 0.997592
+ },
+ {
+  "text": " not",
+  "startMs": 352550,
+  "endMs": 353020,
+  "timestampMs": 348660,
+  "confidence": 0.99712
+ },
+ {
+  "text": " the",
+  "startMs": 353020,
+  "endMs": 353490,
+  "timestampMs": 348840,
+  "confidence": 0.997177
+ },
+ {
+  "text": " defining",
+  "startMs": 353490,
+  "endMs": 354760,
+  "timestampMs": 349220,
+  "confidence": 0.998921
+ },
+ {
+  "text": " factor.",
+  "startMs": 354760,
+  "endMs": 356280,
+  "timestampMs": 349920,
+  "confidence": 0.996991
+ },
+ {
+  "text": " And",
+  "startMs": 356280,
+  "endMs": 356550,
+  "timestampMs": 356260,
+  "confidence": 0.928281
+ },
+ {
+  "text": " you",
+  "startMs": 356550,
+  "endMs": 356820,
+  "timestampMs": 356440,
+  "confidence": 0.995801
+ },
+ {
+  "text": " correct",
+  "startMs": 356820,
+  "endMs": 357450,
+  "timestampMs": 356780,
+  "confidence": 0.973725
+ },
+ {
+  "text": " me",
+  "startMs": 357450,
+  "endMs": 357630,
+  "timestampMs": 356980,
+  "confidence": 0.997957
+ },
+ {
+  "text": " if",
+  "startMs": 357630,
+  "endMs": 357810,
+  "timestampMs": 357120,
+  "confidence": 0.995383
+ },
+ {
+  "text": " I'm",
+  "startMs": 357810,
+  "endMs": 358080,
+  "timestampMs": 357220,
+  "confidence": 0.999165
+ },
+ {
+  "text": " wrong.",
+  "startMs": 358080,
+  "endMs": 358840,
+  "timestampMs": 357620,
+  "confidence": 0.999817
+ },
+ {
+  "text": " The",
+  "startMs": 358840,
+  "endMs": 359000,
+  "timestampMs": 358900,
+  "confidence": 0.983172
+ },
+ {
+  "text": " defining",
+  "startMs": 359000,
+  "endMs": 359440,
+  "timestampMs": 359260,
+  "confidence": 0.998936
+ },
+ {
+  "text": " factor",
+  "startMs": 359440,
+  "endMs": 359770,
+  "timestampMs": 359740,
+  "confidence": 0.99279
+ },
+ {
+  "text": " is",
+  "startMs": 359770,
+  "endMs": 359880,
+  "timestampMs": 359880,
+  "confidence": 0.990044
+ },
+ {
+  "text": " never",
+  "startMs": 359880,
+  "endMs": 360150,
+  "timestampMs": 360120,
+  "confidence": 0.896907
+ },
+ {
+  "text": " resources,",
+  "startMs": 360150,
+  "endMs": 360750,
+  "timestampMs": 360720,
+  "confidence": 0.959355
+ },
+ {
+  "text": " it's",
+  "startMs": 360750,
+  "endMs": 360970,
+  "timestampMs": 360940,
+  "confidence": 0.970221
+ },
+ {
+  "text": " resourcefulness.",
+  "startMs": 360970,
+  "endMs": 361980,
+  "timestampMs": 361320,
+  "confidence": 0.998717
+ },
+ {
+  "text": " And",
+  "startMs": 361980,
+  "endMs": 362130,
+  "timestampMs": 362000,
+  "confidence": 0.986636
+ },
+ {
+  "text": " what",
+  "startMs": 362130,
+  "endMs": 362330,
+  "timestampMs": 362100,
+  "confidence": 0.997257
+ },
+ {
+  "text": " I",
+  "startMs": 362330,
+  "endMs": 362380,
+  "timestampMs": 362220,
+  "confidence": 0.997603
+ },
+ {
+  "text": " mean",
+  "startMs": 362380,
+  "endMs": 362580,
+  "timestampMs": 362480,
+  "confidence": 0.996725
+ },
+ {
+  "text": " specifically,",
+  "startMs": 362580,
+  "endMs": 363280,
+  "timestampMs": 363120,
+  "confidence": 0.952072
+ },
+ {
+  "text": " rather",
+  "startMs": 363280,
+  "endMs": 363580,
+  "timestampMs": 363300,
+  "confidence": 0.985064
+ },
+ {
+  "text": " than",
+  "startMs": 363580,
+  "endMs": 363780,
+  "timestampMs": 363380,
+  "confidence": 0.986139
+ },
+ {
+  "text": " just",
+  "startMs": 363780,
+  "endMs": 363980,
+  "timestampMs": 363520,
+  "confidence": 0.963505
+ },
+ {
+  "text": " some",
+  "startMs": 363980,
+  "endMs": 364180,
+  "timestampMs": 363700,
+  "confidence": 0.990221
+ },
+ {
+  "text": " phrase,",
+  "startMs": 364180,
+  "endMs": 364620,
+  "timestampMs": 364120,
+  "confidence": 0.998502
+ },
+ {
+  "text": " is",
+  "startMs": 364620,
+  "endMs": 364820,
+  "timestampMs": 364640,
+  "confidence": 0.97837
+ },
+ {
+  "text": " if",
+  "startMs": 364820,
+  "endMs": 365020,
+  "timestampMs": 364800,
+  "confidence": 0.924302
+ },
+ {
+  "text": " you",
+  "startMs": 365020,
+  "endMs": 365320,
+  "timestampMs": 364980,
+  "confidence": 0.998414
+ },
+ {
+  "text": " have",
+  "startMs": 365320,
+  "endMs": 365720,
+  "timestampMs": 365420,
+  "confidence": 0.998654
+ },
+ {
+  "text": " emotion,",
+  "startMs": 365720,
+  "endMs": 366620,
+  "timestampMs": 366180,
+  "confidence": 0.95579
+ },
+ {
+  "text": " human",
+  "startMs": 366620,
+  "endMs": 366980,
+  "timestampMs": 366940,
+  "confidence": 0.99682
+ },
+ {
+  "text": " emotion,",
+  "startMs": 366980,
+  "endMs": 367630,
+  "timestampMs": 367400,
+  "confidence": 0.997489
+ },
+ {
+  "text": " something",
+  "startMs": 367630,
+  "endMs": 368290,
+  "timestampMs": 368560,
+  "confidence": 0.996386
+ },
+ {
+  "text": " that",
+  "startMs": 368290,
+  "endMs": 368580,
+  "timestampMs": 368780,
+  "confidence": 0.993801
+ },
+ {
+  "text": " I",
+  "startMs": 368580,
+  "endMs": 368650,
+  "timestampMs": 368980,
+  "confidence": 0.998837
+ },
+ {
+  "text": " experienced",
+  "startMs": 368650,
+  "endMs": 369450,
+  "timestampMs": 369480,
+  "confidence": 0.913262
+ },
+ {
+  "text": " from",
+  "startMs": 369450,
+  "endMs": 369740,
+  "timestampMs": 369760,
+  "confidence": 0.996675
+ },
+ {
+  "text": " you",
+  "startMs": 369740,
+  "endMs": 369960,
+  "timestampMs": 370120,
+  "confidence": 0.997866
+ },
+ {
+  "text": " the",
+  "startMs": 369960,
+  "endMs": 370180,
+  "timestampMs": 370760,
+  "confidence": 0.561549
+ }
+]

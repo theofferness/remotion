@@ -22,6 +22,7 @@ import {
 } from "./brand";
 import { sampleCaptions, windowCaptions } from "./captions";
 import { CHAPTERS, type Chapter } from "./chapters";
+import { REELS } from "./reels";
 import { LOOKS } from "./looks/Looks";
 import { Commentary, EndCard } from "./scenes/Outro";
 import { Segment, useSegmentLength } from "./segment";
@@ -38,7 +39,7 @@ export type SpeechClipProps = {
 };
 
 const getChapter = (id: string): Chapter => {
-  const c = CHAPTERS.find((x) => x.id === id);
+  const c = [...CHAPTERS, ...REELS].find((x) => x.id === id);
   if (!c) throw new Error(`Unknown chapter ${id}`);
   return c;
 };
@@ -68,7 +69,13 @@ export const calculateMetadata: CalculateMetadataFunction<
   const captionsSrc = pick(`captions/${c.id}.json`);
   if (captionsSrc) {
     const all = (await (await fetch(captionsSrc)).json()) as Caption[];
-    captions = windowCaptions(all, c.clipStart, c.clipEnd);
+    captions = windowCaptions(all, c.clipStart, c.clipEnd).filter(
+      (w) =>
+        !(c.hideCaptions ?? []).some(
+          (h) =>
+            w.startMs >= h.at * 1000 && w.startMs < (h.at + h.duration) * 1000,
+        ),
+    );
     transcriptFound = true;
   }
 
@@ -99,15 +106,22 @@ export const SpeechClip: React.FC<SpeechClipProps> = ({
   const c = getChapter(chapterId);
   const { fps } = useVideoConfig();
   const part = partForChapter(Math.max(1, c.chapter));
-  const accent = PARTS[part].color;
+  const accent = c.accent ?? PARTS[part].color;
   const Look = LOOKS[c.look];
   const speech = speechFrames(c);
   const commentary = Math.round(COMMENTARY_SECONDS * fps);
   const end = Math.round(END_CARD_SECONDS * fps);
   const light = c.look === "D";
-  const label = c.chapter === 0 ? c.title : `Chapter ${c.chapter} · ${c.title}`;
-  const partLine =
-    c.chapter === 0 ? "Intro" : `Part ${part}, Chapter ${c.chapter}`;
+  const label = c.series
+    ? `${c.series} · ${c.title}`
+    : c.chapter === 0
+      ? c.title
+      : `Chapter ${c.chapter} · ${c.title}`;
+  const partLine = c.series
+    ? c.series
+    : c.chapter === 0
+      ? "Intro"
+      : `Part ${part}, Chapter ${c.chapter}`;
 
   return (
     <AbsoluteFill style={{ backgroundColor: BLACK }}>

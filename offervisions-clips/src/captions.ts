@@ -28,9 +28,13 @@ export const windowCaptions = (
   const b = clipEndS * 1000;
   // A word belongs to the clip if it starts inside the cut (small tolerance for
   // a word whose first sound sits right on the cut point).
-  return all
-    .filter((c) => c.startMs >= a - 120 && c.startMs < b)
-    .map((c) => ({ ...c, startMs: c.startMs - a, endMs: c.endMs - a }));
+  return (
+    all
+      .filter((c) => c.startMs >= a - 120 && c.startMs < b)
+      // Drop stage notes such as "(Laughter)" and "(Applause)".
+      .filter((c) => !/^\s*[([].*[)\]]\s*$/.test(c.text))
+      .map((c) => ({ ...c, startMs: c.startMs - a, endMs: c.endMs - a }))
+  );
 };
 
 // Groups words into on-screen phrases the way a person would cut them:

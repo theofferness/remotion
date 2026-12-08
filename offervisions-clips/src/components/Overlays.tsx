@@ -40,7 +40,8 @@ export const ChapterTag: React.FC<{
   readonly top: number;
   readonly color: string;
   readonly accent: string;
-}> = ({ chapter, title, top, color, accent }) => {
+  readonly series?: string;
+}> = ({ chapter, title, top, color, accent, series }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   // Two different texts in one spot look broken mid-crossfade, so the tag
@@ -65,7 +66,7 @@ export const ChapterTag: React.FC<{
       }}
     >
       <span style={{ color: accent }}>
-        {chapter === 0 ? "Intro" : `Chapter ${chapter}`}
+        {series ?? (chapter === 0 ? "Intro" : `Chapter ${chapter}`)}
       </span>
       <span style={{ opacity: 0.5 }}>{"  ·  "}</span>
       {title}

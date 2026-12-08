@@ -37,6 +37,7 @@ const framing = (c: Chapter) => ({
   zooms: c.zooms,
   stills: c.stills,
   stillPrefix: c.id,
+  aspect: c.aspect,
 });
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -75,6 +76,7 @@ export const LookA: React.FC<LookProps> = ({ c, accent, captions, src }) => {
       />
       <ChapterTag
         chapter={c.chapter}
+        series={c.series}
         title={c.title}
         top={TAG_TOP}
         color={WHITE}
@@ -138,6 +140,7 @@ export const LookB: React.FC<LookProps> = ({ c, accent, captions, src }) => {
       />
       <ChapterTag
         chapter={c.chapter}
+        series={c.series}
         title={c.title}
         top={TAG_TOP}
         color={WHITE}
@@ -195,6 +198,7 @@ export const LookC: React.FC<LookProps> = ({ c, accent, captions, src }) => {
       />
       <ChapterTag
         chapter={c.chapter}
+        series={c.series}
         title={c.title}
         top={TAG_TOP}
         color={WHITE}
@@ -242,6 +246,7 @@ export const LookD: React.FC<LookProps> = ({ c, accent, captions, src }) => {
       />
       <ChapterTag
         chapter={c.chapter}
+        series={c.series}
         title={c.title}
         top={TAG_TOP}
         color={INK}
@@ -406,6 +411,7 @@ export const LookE: React.FC<LookProps> = ({
       />
       <ChapterTag
         chapter={c.chapter}
+        series={c.series}
         title={c.title}
         top={TAG_TOP}
         color={WHITE}
