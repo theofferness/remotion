@@ -1,0 +1,940 @@
+[
+ {
+  "text": " Yeah.",
+  "startMs": 528060,
+  "endMs": 529240,
+  "timestampMs": 528420,
+  "confidence": 0.801998
+ },
+ {
+  "text": " You",
+  "startMs": 529240,
+  "endMs": 529320,
+  "timestampMs": 529000,
+  "confidence": 0.588709
+ },
+ {
+  "text": " know,",
+  "startMs": 529320,
+  "endMs": 529480,
+  "timestampMs": 529120,
+  "confidence": 0.918131
+ },
+ {
+  "text": " you",
+  "startMs": 529480,
+  "endMs": 529630,
+  "timestampMs": 529300,
+  "confidence": 0.729914
+ },
+ {
+  "text": " said",
+  "startMs": 529630,
+  "endMs": 529670,
+  "timestampMs": 529540,
+  "confidence": 0.947739
+ },
+ {
+  "text": " that",
+  "startMs": 529670,
+  "endMs": 529780,
+  "timestampMs": 529780,
+  "confidence": 0.963744
+ },
+ {
+  "text": " for",
+  "startMs": 529780,
+  "endMs": 529860,
+  "timestampMs": 529940,
+  "confidence": 0.430035
+ },
+ {
+  "text": " you--",
+  "startMs": 529860,
+  "endMs": 530060,
+  "timestampMs": 530100,
+  "confidence": 0.898003
+ },
+ {
+  "text": " I've",
+  "startMs": 530060,
+  "endMs": 530310,
+  "timestampMs": 530240,
+  "confidence": 0.998399
+ },
+ {
+  "text": " heard",
+  "startMs": 530310,
+  "endMs": 530640,
+  "timestampMs": 530440,
+  "confidence": 0.999134
+ },
+ {
+  "text": " you",
+  "startMs": 530640,
+  "endMs": 530830,
+  "timestampMs": 530580,
+  "confidence": 0.998365
+ },
+ {
+  "text": " say",
+  "startMs": 530830,
+  "endMs": 531020,
+  "timestampMs": 530800,
+  "confidence": 0.997957
+ },
+ {
+  "text": " that",
+  "startMs": 531020,
+  "endMs": 531280,
+  "timestampMs": 531020,
+  "confidence": 0.995216
+ },
+ {
+  "text": " winning",
+  "startMs": 531280,
+  "endMs": 531780,
+  "timestampMs": 531320,
+  "confidence": 0.988557
+ },
+ {
+  "text": " is",
+  "startMs": 531780,
+  "endMs": 531920,
+  "timestampMs": 532000,
+  "confidence": 0.972856
+ },
+ {
+  "text": " addictive",
+  "startMs": 531920,
+  "endMs": 532560,
+  "timestampMs": 532420,
+  "confidence": 0.982178
+ },
+ {
+  "text": " to",
+  "startMs": 532560,
+  "endMs": 532700,
+  "timestampMs": 532760,
+  "confidence": 0.997904
+ },
+ {
+  "text": " you.",
+  "startMs": 532700,
+  "endMs": 533140,
+  "timestampMs": 533000,
+  "confidence": 0.999889
+ },
+ {
+  "text": " -",
+  "startMs": 533140,
+  "endMs": 533280,
+  "timestampMs": 533200,
+  "confidence": 0.629307
+ },
+ {
+  "text": " It",
+  "startMs": 533280,
+  "endMs": 533360,
+  "timestampMs": 533340,
+  "confidence": 0.788877
+ },
+ {
+  "text": " is.",
+  "startMs": 533360,
+  "endMs": 533730,
+  "timestampMs": 533580,
+  "confidence": 0.99976
+ },
+ {
+  "text": " -",
+  "startMs": 533730,
+  "endMs": 533820,
+  "timestampMs": 533600,
+  "confidence": 0.998411
+ },
+ {
+  "text": " What",
+  "startMs": 533820,
+  "endMs": 534100,
+  "timestampMs": 533760,
+  "confidence": 0.998879
+ },
+ {
+  "text": " do",
+  "startMs": 534100,
+  "endMs": 534270,
+  "timestampMs": 533840,
+  "confidence": 0.99926
+ },
+ {
+  "text": " you",
+  "startMs": 534270,
+  "endMs": 534480,
+  "timestampMs": 533960,
+  "confidence": 0.999844
+ },
+ {
+  "text": " mean?",
+  "startMs": 534480,
+  "endMs": 535060,
+  "timestampMs": 534260,
+  "confidence": 0.999466
+ },
+ {
+  "text": " I",
+  "startMs": 535060,
+  "endMs": 535200,
+  "timestampMs": 535680,
+  "confidence": 0.898938
+ },
+ {
+  "text": " feel",
+  "startMs": 535200,
+  "endMs": 535550,
+  "timestampMs": 535880,
+  "confidence": 0.999089
+ },
+ {
+  "text": " like",
+  "startMs": 535550,
+  "endMs": 535890,
+  "timestampMs": 536040,
+  "confidence": 0.998936
+ },
+ {
+  "text": " winning",
+  "startMs": 535890,
+  "endMs": 536650,
+  "timestampMs": 536360,
+  "confidence": 0.988565
+ },
+ {
+  "text": " for",
+  "startMs": 536650,
+  "endMs": 536820,
+  "timestampMs": 536660,
+  "confidence": 0.742936
+ },
+ {
+  "text": " me",
+  "startMs": 536820,
+  "endMs": 537000,
+  "timestampMs": 536960,
+  "confidence": 0.99992
+ },
+ {
+  "text": " is",
+  "startMs": 537000,
+  "endMs": 537410,
+  "timestampMs": 537460,
+  "confidence": 0.974736
+ },
+ {
+  "text": " super",
+  "startMs": 537410,
+  "endMs": 537520,
+  "timestampMs": 538020,
+  "confidence": 0.998963
+ },
+ {
+  "text": " addictive.",
+  "startMs": 537520,
+  "endMs": 538400,
+  "timestampMs": 538380,
+  "confidence": 0.963159
+ },
+ {
+  "text": " I",
+  "startMs": 538400,
+  "endMs": 538540,
+  "timestampMs": 538600,
+  "confidence": 0.999493
+ },
+ {
+  "text": " feel",
+  "startMs": 538540,
+  "endMs": 538890,
+  "timestampMs": 538880,
+  "confidence": 0.999569
+ },
+ {
+  "text": " like",
+  "startMs": 538890,
+  "endMs": 539250,
+  "timestampMs": 539200,
+  "confidence": 0.998761
+ },
+ {
+  "text": " once",
+  "startMs": 539250,
+  "endMs": 539630,
+  "timestampMs": 539580,
+  "confidence": 0.84433
+ },
+ {
+  "text": " you",
+  "startMs": 539630,
+  "endMs": 539990,
+  "timestampMs": 539760,
+  "confidence": 0.999836
+ },
+ {
+  "text": " experience",
+  "startMs": 539990,
+  "endMs": 540870,
+  "timestampMs": 540380,
+  "confidence": 0.998186
+ },
+ {
+  "text": " it,",
+  "startMs": 540870,
+  "endMs": 541100,
+  "timestampMs": 540780,
+  "confidence": 0.999607
+ },
+ {
+  "text": " you",
+  "startMs": 541100,
+  "endMs": 541280,
+  "timestampMs": 541380,
+  "confidence": 0.999771
+ },
+ {
+  "text": " always",
+  "startMs": 541280,
+  "endMs": 541650,
+  "timestampMs": 541800,
+  "confidence": 0.999253
+ },
+ {
+  "text": " want",
+  "startMs": 541650,
+  "endMs": 541890,
+  "timestampMs": 541960,
+  "confidence": 0.987822
+ },
+ {
+  "text": " to",
+  "startMs": 541890,
+  "endMs": 542010,
+  "timestampMs": 542040,
+  "confidence": 0.999798
+ },
+ {
+  "text": " get",
+  "startMs": 542010,
+  "endMs": 542230,
+  "timestampMs": 542160,
+  "confidence": 0.999733
+ },
+ {
+  "text": " that",
+  "startMs": 542230,
+  "endMs": 542420,
+  "timestampMs": 542440,
+  "confidence": 0.999729
+ },
+ {
+  "text": " feeling",
+  "startMs": 542420,
+  "endMs": 542860,
+  "timestampMs": 542720,
+  "confidence": 0.999478
+ },
+ {
+  "text": " again.",
+  "startMs": 542860,
+  "endMs": 543400,
+  "timestampMs": 543340,
+  "confidence": 0.999428
+ },
+ {
+  "text": " And",
+  "startMs": 543400,
+  "endMs": 543570,
+  "timestampMs": 543800,
+  "confidence": 0.939148
+ },
+ {
+  "text": " when",
+  "startMs": 543570,
+  "endMs": 543850,
+  "timestampMs": 544200,
+  "confidence": 0.99459
+ },
+ {
+  "text": " I",
+  "startMs": 543850,
+  "endMs": 543850,
+  "timestampMs": 544320,
+  "confidence": 0.999809
+ },
+ {
+  "text": " won",
+  "startMs": 543850,
+  "endMs": 544080,
+  "timestampMs": 544420,
+  "confidence": 0.999142
+ },
+ {
+  "text": " my",
+  "startMs": 544080,
+  "endMs": 544130,
+  "timestampMs": 544620,
+  "confidence": 0.999283
+ },
+ {
+  "text": " first",
+  "startMs": 544130,
+  "endMs": 544420,
+  "timestampMs": 544860,
+  "confidence": 0.998776
+ },
+ {
+  "text": " championship,",
+  "startMs": 544420,
+  "endMs": 545260,
+  "timestampMs": 545300,
+  "confidence": 0.993312
+ },
+ {
+  "text": " I",
+  "startMs": 545260,
+  "endMs": 545330,
+  "timestampMs": 545460,
+  "confidence": 0.609345
+ },
+ {
+  "text": " was",
+  "startMs": 545330,
+  "endMs": 545750,
+  "timestampMs": 545580,
+  "confidence": 0.999825
+ },
+ {
+  "text": " only",
+  "startMs": 545750,
+  "endMs": 545840,
+  "timestampMs": 545800,
+  "confidence": 0.999763
+ },
+ {
+  "text": " 17",
+  "startMs": 545840,
+  "endMs": 546310,
+  "timestampMs": 546340,
+  "confidence": 0.993309
+ },
+ {
+  "text": " years",
+  "startMs": 546310,
+  "endMs": 546740,
+  "timestampMs": 546600,
+  "confidence": 0.986459
+ },
+ {
+  "text": " old,",
+  "startMs": 546740,
+  "endMs": 546940,
+  "timestampMs": 546900,
+  "confidence": 0.999264
+ },
+ {
+  "text": " but",
+  "startMs": 546940,
+  "endMs": 547130,
+  "timestampMs": 547180,
+  "confidence": 0.999066
+ },
+ {
+  "text": " I",
+  "startMs": 547130,
+  "endMs": 547190,
+  "timestampMs": 547600,
+  "confidence": 0.999592
+ },
+ {
+  "text": " never",
+  "startMs": 547190,
+  "endMs": 547510,
+  "timestampMs": 547780,
+  "confidence": 0.998818
+ },
+ {
+  "text": " forgot",
+  "startMs": 547510,
+  "endMs": 547900,
+  "timestampMs": 548080,
+  "confidence": 0.995205
+ },
+ {
+  "text": " that",
+  "startMs": 547900,
+  "endMs": 548160,
+  "timestampMs": 548320,
+  "confidence": 0.998209
+ },
+ {
+  "text": " feeling.",
+  "startMs": 548160,
+  "endMs": 548640,
+  "timestampMs": 548660,
+  "confidence": 0.999485
+ },
+ {
+  "text": " And",
+  "startMs": 548640,
+  "endMs": 548910,
+  "timestampMs": 548840,
+  "confidence": 0.995254
+ },
+ {
+  "text": " I",
+  "startMs": 548910,
+  "endMs": 549000,
+  "timestampMs": 549000,
+  "confidence": 0.99968
+ },
+ {
+  "text": " feel",
+  "startMs": 549000,
+  "endMs": 549360,
+  "timestampMs": 549280,
+  "confidence": 0.999409
+ },
+ {
+  "text": " like",
+  "startMs": 549360,
+  "endMs": 549720,
+  "timestampMs": 549520,
+  "confidence": 0.998826
+ },
+ {
+  "text": " every",
+  "startMs": 549720,
+  "endMs": 550230,
+  "timestampMs": 549840,
+  "confidence": 0.986737
+ },
+ {
+  "text": " time",
+  "startMs": 550230,
+  "endMs": 550540,
+  "timestampMs": 550140,
+  "confidence": 0.999645
+ },
+ {
+  "text": " I",
+  "startMs": 550540,
+  "endMs": 550700,
+  "timestampMs": 550340,
+  "confidence": 0.999291
+ },
+ {
+  "text": " win",
+  "startMs": 550700,
+  "endMs": 551000,
+  "timestampMs": 550580,
+  "confidence": 0.998917
+ },
+ {
+  "text": " one,",
+  "startMs": 551000,
+  "endMs": 551220,
+  "timestampMs": 550980,
+  "confidence": 0.999481
+ },
+ {
+  "text": " I",
+  "startMs": 551220,
+  "endMs": 551270,
+  "timestampMs": 551420,
+  "confidence": 0.999786
+ },
+ {
+  "text": " want",
+  "startMs": 551270,
+  "endMs": 551480,
+  "timestampMs": 551580,
+  "confidence": 0.99538
+ },
+ {
+  "text": " to",
+  "startMs": 551480,
+  "endMs": 551580,
+  "timestampMs": 551720,
+  "confidence": 0.999725
+ },
+ {
+  "text": " reach",
+  "startMs": 551580,
+  "endMs": 551900,
+  "timestampMs": 551900,
+  "confidence": 0.999657
+ },
+ {
+  "text": " that",
+  "startMs": 551900,
+  "endMs": 552050,
+  "timestampMs": 552140,
+  "confidence": 0.98772
+ },
+ {
+  "text": " feeling",
+  "startMs": 552050,
+  "endMs": 552420,
+  "timestampMs": 552400,
+  "confidence": 0.998414
+ },
+ {
+  "text": " of",
+  "startMs": 552420,
+  "endMs": 552520,
+  "timestampMs": 552600,
+  "confidence": 0.997976
+ },
+ {
+  "text": " your",
+  "startMs": 552520,
+  "endMs": 552810,
+  "timestampMs": 552820,
+  "confidence": 0.996523
+ },
+ {
+  "text": " first",
+  "startMs": 552810,
+  "endMs": 552990,
+  "timestampMs": 553280,
+  "confidence": 0.995801
+ },
+ {
+  "text": " championship.",
+  "startMs": 552990,
+  "endMs": 553860,
+  "timestampMs": 553880,
+  "confidence": 0.999241
+ },
+ {
+  "text": " There's",
+  "startMs": 553860,
+  "endMs": 554190,
+  "timestampMs": 554040,
+  "confidence": 0.770541
+ },
+ {
+  "text": " really",
+  "startMs": 554190,
+  "endMs": 554540,
+  "timestampMs": 554400,
+  "confidence": 0.999012
+ },
+ {
+  "text": " no",
+  "startMs": 554540,
+  "endMs": 554570,
+  "timestampMs": 554600,
+  "confidence": 0.998772
+ },
+ {
+  "text": " feeling",
+  "startMs": 554570,
+  "endMs": 554910,
+  "timestampMs": 554900,
+  "confidence": 0.995114
+ },
+ {
+  "text": " in",
+  "startMs": 554910,
+  "endMs": 555000,
+  "timestampMs": 555100,
+  "confidence": 0.996934
+ },
+ {
+  "text": " the",
+  "startMs": 555000,
+  "endMs": 555140,
+  "timestampMs": 555240,
+  "confidence": 0.999336
+ },
+ {
+  "text": " world",
+  "startMs": 555140,
+  "endMs": 555450,
+  "timestampMs": 555440,
+  "confidence": 0.999348
+ },
+ {
+  "text": " like",
+  "startMs": 555450,
+  "endMs": 555800,
+  "timestampMs": 555760,
+  "confidence": 0.958252
+ },
+ {
+  "text": " that.",
+  "startMs": 555800,
+  "endMs": 556440,
+  "timestampMs": 556060,
+  "confidence": 0.955868
+ },
+ {
+  "text": " Yeah,",
+  "startMs": 556460,
+  "endMs": 556900,
+  "timestampMs": 556780,
+  "confidence": 0.96216
+ },
+ {
+  "text": " and",
+  "startMs": 556900,
+  "endMs": 557140,
+  "timestampMs": 557040,
+  "confidence": 0.98043
+ },
+ {
+  "text": " it's",
+  "startMs": 557140,
+  "endMs": 557350,
+  "timestampMs": 557160,
+  "confidence": 0.899004
+ },
+ {
+  "text": " like",
+  "startMs": 557350,
+  "endMs": 557630,
+  "timestampMs": 557380,
+  "confidence": 0.939438
+ },
+ {
+  "text": " all",
+  "startMs": 557630,
+  "endMs": 558050,
+  "timestampMs": 557960,
+  "confidence": 0.464733
+ },
+ {
+  "text": " these",
+  "startMs": 558050,
+  "endMs": 558180,
+  "timestampMs": 558200,
+  "confidence": 0.990369
+ },
+ {
+  "text": " years",
+  "startMs": 558180,
+  "endMs": 558560,
+  "timestampMs": 558560,
+  "confidence": 0.999352
+ },
+ {
+  "text": " of",
+  "startMs": 558560,
+  "endMs": 558810,
+  "timestampMs": 558780,
+  "confidence": 0.926197
+ },
+ {
+  "text": " training",
+  "startMs": 558810,
+  "endMs": 559400,
+  "timestampMs": 559400,
+  "confidence": 0.974262
+ },
+ {
+  "text": " and",
+  "startMs": 559400,
+  "endMs": 559670,
+  "timestampMs": 559640,
+  "confidence": 0.999306
+ },
+ {
+  "text": " being",
+  "startMs": 559670,
+  "endMs": 560110,
+  "timestampMs": 559800,
+  "confidence": 0.998982
+ },
+ {
+  "text": " a",
+  "startMs": 560110,
+  "endMs": 560200,
+  "timestampMs": 559960,
+  "confidence": 0.997858
+ },
+ {
+  "text": " little",
+  "startMs": 560200,
+  "endMs": 560730,
+  "timestampMs": 560160,
+  "confidence": 0.998849
+ },
+ {
+  "text": " kid",
+  "startMs": 560730,
+  "endMs": 561020,
+  "timestampMs": 560500,
+  "confidence": 0.99963
+ },
+ {
+  "text": " and",
+  "startMs": 561020,
+  "endMs": 561150,
+  "timestampMs": 560760,
+  "confidence": 0.891524
+ },
+ {
+  "text": " playing",
+  "startMs": 561150,
+  "endMs": 561480,
+  "timestampMs": 561480,
+  "confidence": 0.999234
+ },
+ {
+  "text": " and",
+  "startMs": 561480,
+  "endMs": 561720,
+  "timestampMs": 561740,
+  "confidence": 0.996915
+ },
+ {
+  "text": " then",
+  "startMs": 561720,
+  "endMs": 562040,
+  "timestampMs": 562140,
+  "confidence": 0.993347
+ },
+ {
+  "text": " winning",
+  "startMs": 562040,
+  "endMs": 562610,
+  "timestampMs": 563120,
+  "confidence": 0.957384
+ },
+ {
+  "text": " is",
+  "startMs": 562610,
+  "endMs": 562760,
+  "timestampMs": 563700,
+  "confidence": 0.948889
+ },
+ {
+  "text": " just",
+  "startMs": 562760,
+  "endMs": 563080,
+  "timestampMs": 563900,
+  "confidence": 0.728597
+ },
+ {
+  "text": " a",
+  "startMs": 563080,
+  "endMs": 563160,
+  "timestampMs": 564060,
+  "confidence": 0.996729
+ },
+ {
+  "text": " wonderful",
+  "startMs": 563160,
+  "endMs": 563880,
+  "timestampMs": 564400,
+  "confidence": 0.999802
+ },
+ {
+  "text": " experience.",
+  "startMs": 563880,
+  "endMs": 564940,
+  "timestampMs": 564920,
+  "confidence": 0.999828
+ },
+ {
+  "text": " So",
+  "startMs": 564940,
+  "endMs": 565280,
+  "timestampMs": 565220,
+  "confidence": 0.996786
+ },
+ {
+  "text": " for",
+  "startMs": 565280,
+  "endMs": 565790,
+  "timestampMs": 565440,
+  "confidence": 0.93185
+ },
+ {
+  "text": " me,",
+  "startMs": 565790,
+  "endMs": 566520,
+  "timestampMs": 565760,
+  "confidence": 0.999916
+ },
+ {
+  "text": " I've",
+  "startMs": 566520,
+  "endMs": 566860,
+  "timestampMs": 566720,
+  "confidence": 0.880177
+ },
+ {
+  "text": " always",
+  "startMs": 566860,
+  "endMs": 567440,
+  "timestampMs": 566980,
+  "confidence": 0.999607
+ },
+ {
+  "text": " felt",
+  "startMs": 567440,
+  "endMs": 567850,
+  "timestampMs": 567280,
+  "confidence": 0.999706
+ },
+ {
+  "text": " like",
+  "startMs": 567850,
+  "endMs": 568270,
+  "timestampMs": 567720,
+  "confidence": 0.996694
+ },
+ {
+  "text": " I",
+  "startMs": 568270,
+  "endMs": 568310,
+  "timestampMs": 568500,
+  "confidence": 0.874361
+ },
+ {
+  "text": " love",
+  "startMs": 568310,
+  "endMs": 568610,
+  "timestampMs": 568800,
+  "confidence": 0.687882
+ },
+ {
+  "text": " that",
+  "startMs": 568610,
+  "endMs": 568910,
+  "timestampMs": 569040,
+  "confidence": 0.999641
+ },
+ {
+  "text": " feeling.",
+  "startMs": 568910,
+  "endMs": 569440,
+  "timestampMs": 569460,
+  "confidence": 0.997976
+ },
+ {
+  "text": " And",
+  "startMs": 569440,
+  "endMs": 569600,
+  "timestampMs": 569760,
+  "confidence": 0.975282
+ },
+ {
+  "text": " obviously,",
+  "startMs": 569600,
+  "endMs": 570180,
+  "timestampMs": 570700,
+  "confidence": 0.911577
+ }
+]
