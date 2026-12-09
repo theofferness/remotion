@@ -131,14 +131,15 @@ export const CHAPTERS: Chapter[] = [
     sensitive: false,
     hook: "That voice saying you're not enough",
     commentary: "The voice that judges you is loud. It is not always right.",
-    keyword: "enough",
-    // Source: official TED download, 720p excerpt starting at 3:42.117 of the talk
-    // (ted.com/talks/brene_brown_the_power_of_vulnerability). Times below are in the excerpt.
-    clipStart: 65.25,
-    clipEnd: 84.25,
-    focus: 0.4,
-    // The talk shows a slide here: a still of the speaker (mouth closed) instead.
-    stills: [{ at: 0, duration: 6.49, from: 33.56, x: 0.31 }],
+    keyword: "worthy",
+    clipStart: 1082.55,
+    clipEnd: 1091.95,
+    // Full talk from TED (npm run fetch-ted -- b03-brene-full
+    // https://www.ted.com/talks/brene_brown_the_power_of_vulnerability).
+    // She is on camera for the whole quote: no slides, no stills.
+    source: "b03-brene-full",
+    focus: 0.48,
+    zooms: [{ at: 0, duration: 1.6, scale: 1, x: 0.35, y: 0.5 }],
     sample: "[sample captions] Shame and the fear of not being enough.",
   },
   {
