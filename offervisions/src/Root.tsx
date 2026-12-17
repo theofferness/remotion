@@ -28,6 +28,7 @@ import {EPISODES, NewEpisode} from './carousel27/newEpisode';
 import {IntroBookSlide} from './carousel27/introBookSlide';
 import {IntroBookPhotoSlide} from './carousel27/introBookPhotoSlide';
 import {IntroDoorSlide} from './carousel27/introDoorSlide';
+import {IntroPenSlide} from './carousel27/introPenSlide';
 import {CoverChapter1, CoverChapter2, CoverChapter3, CoverDarkroom, CoverIntro} from './reels2027/CoverArt';
 import {defaultProps, offervisionsSchema} from './schema';
 import {getTotalFrames} from './timing';
@@ -61,6 +62,7 @@ export const RemotionRoot: React.FC = () => {
 				<Still id="IntroCarousel-02-Book" component={IntroBookSlide} width={1080} height={1350} />
 				<Still id="IntroCarousel-02-BookPhoto" component={IntroBookPhotoSlide} width={1080} height={1350} />
 				<Still id="IntroCarousel-03-Door" component={IntroDoorSlide} width={1080} height={1350} />
+				<Still id="IntroCarousel-11-Pen" component={IntroPenSlide} width={1080} height={1350} />
 				{EPISODES.map((ep) => <Still key={`ne-${ep.key}`} id={`NewEpisode-${ep.key}`} component={() => <NewEpisode ep={ep} />} width={1080} height={1350} />)}
 				{Object.entries(CAROUSELS).flatMap(([deck, slides]) => slides.map((sl) => <Still key={`${deck}-${sl.id}`} id={`Carousel-${deck}-${sl.id}`} component={sl.C} width={1080} height={1350} />))}
 				<Still id="Cover-Intro-9x16" component={CoverIntro} width={1080} height={1920} defaultProps={{h: 1920}} />
