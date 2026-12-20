@@ -66,7 +66,7 @@ export const RemotionRoot: React.FC = () => {
 				<Still id="IntroCarousel-03-Door" component={IntroDoorSlide} width={1080} height={1350} />
 				<Still id="IntroCarousel-04-OnAir" component={IntroOnAirFix} width={1080} height={1350} />
 				<Still id="IntroCarousel-12-Last" component={IntroLastFix} width={1080} height={1350} />
-				<Still id="IntroCarousel-11-Pen" component={IntroPenSlide} width={1080} height={1350} />
+				<Still id="IntroCarousel-11-Pen" component={IntroPenSlide as unknown as React.FC<Record<string, unknown>>} width={1080} height={1350} defaultProps={{pen: 'fountain'}} />
 				<Still id="FontPreview" component={FontPreview as unknown as React.FC<Record<string, unknown>>} width={1080} height={1350} defaultProps={{theme: 'typewriter', deck: 'Intro', id: '02'}} />
 				{EPISODES.map((ep) => <Still key={`ne-${ep.key}`} id={`NewEpisode-${ep.key}`} component={() => <NewEpisode ep={ep} />} width={1080} height={1350} />)}
 				{Object.entries(CAROUSELS).flatMap(([deck, slides]) => slides.map((sl) => <Still key={`${deck}-${sl.id}`} id={`Carousel-${deck}-${sl.id}`} component={sl.C} width={1080} height={1350} />))}
