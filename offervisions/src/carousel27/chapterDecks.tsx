@@ -142,7 +142,7 @@ const render = (deck: ChapterDeck, s: S, i: number): React.FC => {
 						</Hand>
 						{s.items.map((it) => (
 							<Type key={it} size={size} color={d.ink} lh={1} style={{marginTop: 92 - size, height: size, display: 'flex', alignItems: 'flex-end', gap: 18}}>
-								<span style={{color: d.pencil, fontFamily: '"Caveat", cursive', fontWeight: 700}}>—</span>
+								<span style={{color: d.pencil}}>—</span>
 								{it}
 							</Type>
 						))}

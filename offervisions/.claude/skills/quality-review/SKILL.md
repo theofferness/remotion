@@ -30,14 +30,14 @@ Look at the sheet. Include frames from the first second, every scene midpoint, m
 
 ## Offervisions additions
 - **Brief:** every numbered item delivered. Undefined items stated as assumptions. Brief/skill conflicts named (see `brand` › Precedence).
-- **Facts:** Big Bang Radio · Mondays 11 AM · Lucia a fellow learner. Chapter, part, date and challenge match the brief.
+- **Facts:** Big Bang Radio · Mondays 1 PM · Lucia a fellow learner. Chapter, part, date and challenge match the brief.
 - **Script:** five beats on time (`scriptwriter`). Pace 140–175 wpm. Exactly one `[My story here]` in Main Reels. Key phrases ≤ 6 words. Cover ≤ 5 words.
 - **Visual:** season background + single ink colour. Horizon line present in every frame. Book signature at open and close. Learner present. One focal object per scene. Fresh metaphor not used in earlier Reels.
 - **Safe zones:** nothing important at y < 250 or y > 1520. Captions in their fixed band.
 - **Motion:** transitions 8–12 frames. No bounce, spin or excessive zoom (`motion-director`).
 - **Sound:** ≤ 2 impacts per 30 s. Music (if any) ducked 6–10 dB. No copyrighted songs.
 - **Ethics:** no invented stats, testimonials, urgency or authority (`marketing-psychology`).
-- **Caption copy:** < 80 words, ends `New chapter Monday 11 AM on Big Bang Radio.` + hashtags.
+- **Caption copy:** < 80 words, ends `New chapter Monday 1 PM on Big Bang Radio.` + hashtags.
 - **Code:** `npx tsc --noEmit` and `npx eslint src` pass. Copy and durations live in `chapter.ts`.
 - **Handoff:** committed and pushed. MP4(s), cover PNG and package `.md` sent.
 

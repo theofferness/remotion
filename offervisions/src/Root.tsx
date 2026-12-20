@@ -24,11 +24,13 @@ import {ChapterBook, chapterFrames} from './reels2027/book/ChapterBook';
 import {ChapterCover} from './reels2027/book/CoverBook';
 import {CHAPTERS} from './reels2027/book/chapters';
 import {CAROUSELS} from './carousel27/decks';
+import {FontPreview} from './carousel27/fontPreview';
 import {EPISODES, NewEpisode} from './carousel27/newEpisode';
 import {IntroBookSlide} from './carousel27/introBookSlide';
 import {IntroBookPhotoSlide} from './carousel27/introBookPhotoSlide';
 import {IntroDoorSlide} from './carousel27/introDoorSlide';
 import {IntroPenSlide} from './carousel27/introPenSlide';
+import {IntroLastFix, IntroOnAirFix} from './carousel27/introTimeFix';
 import {CoverChapter1, CoverChapter2, CoverChapter3, CoverDarkroom, CoverIntro} from './reels2027/CoverArt';
 import {defaultProps, offervisionsSchema} from './schema';
 import {getTotalFrames} from './timing';
@@ -62,7 +64,10 @@ export const RemotionRoot: React.FC = () => {
 				<Still id="IntroCarousel-02-Book" component={IntroBookSlide} width={1080} height={1350} />
 				<Still id="IntroCarousel-02-BookPhoto" component={IntroBookPhotoSlide} width={1080} height={1350} />
 				<Still id="IntroCarousel-03-Door" component={IntroDoorSlide} width={1080} height={1350} />
+				<Still id="IntroCarousel-04-OnAir" component={IntroOnAirFix} width={1080} height={1350} />
+				<Still id="IntroCarousel-12-Last" component={IntroLastFix} width={1080} height={1350} />
 				<Still id="IntroCarousel-11-Pen" component={IntroPenSlide} width={1080} height={1350} />
+				<Still id="FontPreview" component={FontPreview as unknown as React.FC<Record<string, unknown>>} width={1080} height={1350} defaultProps={{theme: 'typewriter', deck: 'Intro', id: '02'}} />
 				{EPISODES.map((ep) => <Still key={`ne-${ep.key}`} id={`NewEpisode-${ep.key}`} component={() => <NewEpisode ep={ep} />} width={1080} height={1350} />)}
 				{Object.entries(CAROUSELS).flatMap(([deck, slides]) => slides.map((sl) => <Still key={`${deck}-${sl.id}`} id={`Carousel-${deck}-${sl.id}`} component={sl.C} width={1080} height={1350} />))}
 				<Still id="Cover-Intro-9x16" component={CoverIntro} width={1080} height={1920} defaultProps={{h: 1920}} />

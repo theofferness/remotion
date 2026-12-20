@@ -27,7 +27,7 @@ npx remotion still  src/index.ts ChNN-VideoN-Cover out/chNN/chNN-vN-cover.png --
 | | Instagram Reels | YouTube Shorts | TikTok |
 |---|---|---|---|
 | Title | (none; first caption line is the hook) | ≤ 60 chars, hook-led | (none) |
-| Caption | < 80 words, ends `New chapter Monday 11 AM on Big Bang Radio.` | 1–2 lines + "Listen Mondays 11 AM on Big Bang Radio" | ≤ 150 chars |
+| Caption | < 80 words, ends `New chapter Monday 1 PM on Big Bang Radio.` | 1–2 lines + "Listen Mondays 1 PM on Big Bang Radio" | ≤ 150 chars |
 | Hashtags | the brief's set (5) | 3 (incl. `#Shorts`, `#Offervisions`) | 3–5 from the brief's set |
 | Cover | `chNN-vN-cover.png` (≤ 5 words, centre 3:4 safe) | first frame / custom thumbnail | cover frame chosen in-app |
 

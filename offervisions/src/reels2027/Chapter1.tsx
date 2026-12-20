@@ -11,7 +11,7 @@ import {ChapterPage, CH, CoverFront, CoverInside, CW, CX, CY, Gutter, Leaf, type
 const CTA_LINE: readonly Line[] = [{text: 'Listen to the podcast', center: true, x: PW / 2, y: 892, size: 40, italic: true, weight: 300}];
 
 /*
- * VIDEO 3 – CHAPTER 1 · LETTING GO OF RESOLUTIONS (episode announcement, airs Monday, January 18, 11 AM).
+ * VIDEO 3 – CHAPTER 1 · LETTING GO OF RESOLUTIONS (episode announcement, airs Monday, January 18, 1 PM).
  * The same book as Video 2: it opens on the Chapter 1 page where Video 2 ended, and every page is written by hand.
  * Letting go is shown, not told: the page with the old resolution is torn out, "failure" is corrected to
  * "information", a resolution cracks, an intention bends and comes back. The pages flip back to the opening page,

@@ -1,6 +1,6 @@
 # Offervisions 2027 · Video 3: Chapter 1 · Letting Go of Resolutions (episode announcement)
 
-**Episode:** airs Monday, January 18, 2027, 11 AM, on Big Bang Radio. Posting date: your choice (for example, that Monday morning).
+**Episode:** airs Monday, January 18, 2027, 1 PM, on Big Bang Radio. Posting date: your choice (for example, that Monday morning).
 **Master:** `out/2027/ov27-v3-chapter1.mp4` · 1080×1920 · 30 fps · 59.7 s · loops (the first and last frames match).
 **Source:** `src/reels2027/Chapter1.tsx`. All copy is in `CH1_COPY` and all timing is in `T3`. The composition is `OV27-V3-Chapter1` (also set as `Master`).
 
@@ -8,7 +8,7 @@ Opens with the same intro as Video 2 (the hand offers the O, "Be visionary.", th
 
 | # | Moment | What happens | Copy |
 |---|---|---|---|
-| 1 | Chapter 1 page | The page from Video 2's ending turns. | Chapter 1 · Letting Go of Resolutions · Monday, January 18 · 11 AM · Big Bang Radio |
+| 1 | Chapter 1 page | The page from Video 2's ending turns. | Chapter 1 · Letting Go of Resolutions · Monday, January 18 · 1 PM · Big Bang Radio |
 | 2 | Hook | Written by hand. | The third week of January / When a lot of us quietly let our resolutions go. |
 | 3 | The story | The resolution is written and crossed out, then the story we pick up is written. | “I'll go to the gym every day.” / “I'm not disciplined. I always give up.” |
 | 4 | Letting go | That page is **torn out** and falls away. | — |

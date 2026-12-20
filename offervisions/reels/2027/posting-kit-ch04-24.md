@@ -1,12 +1,12 @@
 # Offervisions 2027 · Posting kit (Chapters 4–24)
 
-Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podcast · LINK IN BIO”. Cover art: `out/2027/cover-art/ov27-cover-art-ChapterN-{9x16,4x5}.png`. Broadcast: Mondays 11 AM on Big Bang Radio; posting days are suggestions.
+Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podcast · LINK IN BIO”. Cover art: `out/2027/cover-art/ov27-cover-art-ChapterN-{9x16,4x5}.png`. Broadcast: Mondays 1 PM on Big Bang Radio; posting days are suggestions.
 
 ---
 
 ## Chapter 4 · Becoming Your Own Best Friend
 **File:** `out/2027/ov27-v6-chapter4.mp4` (57.9 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter4-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter4-4x5.png` (carousel / feed)
-**Airs:** Monday, February 22, 11 AM · **Suggested post:** Sunday, February 21, or the morning of February 22.
+**Airs:** Monday, February 22, 1 PM · **Suggested post:** Sunday, February 21, or the morning of February 22.
 
 **Caption**
 
@@ -16,7 +16,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: write yourself the note you’d write a friend.
 >
-> Chapter 4 · Becoming Your Own Best Friend. Monday, February 22, 11 AM on Big Bang Radio.
+> Chapter 4 · Becoming Your Own Best Friend. Monday, February 22, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #SelfCompassion #BeKindToYourself #SelfGrowth #Winter
@@ -28,7 +28,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 5 · Why We Stay Quiet
 **File:** `out/2027/ov27-v7-chapter5.mp4` (51.1 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter5-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter5-4x5.png` (carousel / feed)
-**Airs:** Monday, March 8, 11 AM · **Suggested post:** Sunday, March 7, or the morning of March 8.
+**Airs:** Monday, March 8, 1 PM · **Suggested post:** Sunday, March 7, or the morning of March 8.
 
 **Caption**
 
@@ -38,7 +38,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: notice three moments you hold back, and write down what you didn’t say.
 >
-> Chapter 5 · Why We Stay Quiet. Monday, March 8, 11 AM on Big Bang Radio.
+> Chapter 5 · Why We Stay Quiet. Monday, March 8, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -52,7 +52,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 6 · Speaking Your Truth
 **File:** `out/2027/ov27-v8-chapter6.mp4` (52.3 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter6-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter6-4x5.png` (carousel / feed)
-**Airs:** Monday, March 22, 11 AM · **Suggested post:** Sunday, March 21, or the morning of March 22.
+**Airs:** Monday, March 22, 1 PM · **Suggested post:** Sunday, March 21, or the morning of March 22.
 
 **Caption**
 
@@ -62,7 +62,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: say one true thing out loud to another person. Start small, and safe.
 >
-> Chapter 6 · Speaking Your Truth. Monday, March 22, 11 AM on Big Bang Radio.
+> Chapter 6 · Speaking Your Truth. Monday, March 22, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #SpeakYourTruth #Courage #Communication #SelfGrowth
@@ -74,7 +74,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 7 · Running on Empty
 **File:** `out/2027/ov27-v9-chapter7.mp4` (52.0 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter7-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter7-4x5.png` (carousel / feed)
-**Airs:** Monday, April 12, 11 AM · **Suggested post:** Sunday, April 11, or the morning of April 12.
+**Airs:** Monday, April 12, 1 PM · **Suggested post:** Sunday, April 11, or the morning of April 12.
 
 **Caption**
 
@@ -84,7 +84,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: check your battery once a day. Write the percentage, and one thing that drained or charged it.
 >
-> Chapter 7 · Running on Empty. Monday, April 12, 11 AM on Big Bang Radio.
+> Chapter 7 · Running on Empty. Monday, April 12, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -98,7 +98,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 8 · The Art of Rest
 **File:** `out/2027/ov27-v10-chapter8.mp4` (50.2 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter8-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter8-4x5.png` (carousel / feed)
-**Airs:** Monday, April 26, 11 AM · **Suggested post:** Sunday, April 25, or the morning of April 26.
+**Airs:** Monday, April 26, 1 PM · **Suggested post:** Sunday, April 25, or the morning of April 26.
 
 **Caption**
 
@@ -108,7 +108,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: one phone-free hour outside. Notice what you see, hear and smell.
 >
-> Chapter 8 · The Art of Rest. Monday, April 26, 11 AM on Big Bang Radio.
+> Chapter 8 · The Art of Rest. Monday, April 26, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #TheArtOfRest #DigitalDetox #Nature #SelfGrowth
@@ -120,7 +120,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 9 · Behind “I’m Fine”
 **File:** `out/2027/ov27-v11-chapter9.mp4` (55.4 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter9-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter9-4x5.png` (carousel / feed)
-**Airs:** Monday, May 10, 11 AM · **Suggested post:** Sunday, May 9, or the morning of May 10.
+**Airs:** Monday, May 10, 1 PM · **Suggested post:** Sunday, May 9, or the morning of May 10.
 
 **Caption**
 
@@ -130,7 +130,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: once a day, replace “fine” with a real word.
 >
-> Chapter 9 · Behind “I’m Fine”. Monday, May 10, 11 AM on Big Bang Radio.
+> Chapter 9 · Behind “I’m Fine”. Monday, May 10, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -144,7 +144,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 10 · Brave Enough to Ask
 **File:** `out/2027/ov27-v12-chapter10.mp4` (54.1 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter10-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter10-4x5.png` (carousel / feed)
-**Airs:** Monday, May 24, 11 AM · **Suggested post:** Sunday, May 23, or the morning of May 24.
+**Airs:** Monday, May 24, 1 PM · **Suggested post:** Sunday, May 23, or the morning of May 24.
 
 **Caption**
 
@@ -154,7 +154,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: tell one person how you’re really doing.
 >
-> Chapter 10 · Brave Enough to Ask. Monday, May 24, 11 AM on Big Bang Radio.
+> Chapter 10 · Brave Enough to Ask. Monday, May 24, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -168,7 +168,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 11 · When Chapters Close
 **File:** `out/2027/ov27-v13-chapter11.mp4` (52.8 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter11-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter11-4x5.png` (carousel / feed)
-**Airs:** Monday, June 14, 11 AM · **Suggested post:** Sunday, June 13, or the morning of June 14.
+**Airs:** Monday, June 14, 1 PM · **Suggested post:** Sunday, June 13, or the morning of June 14.
 
 **Caption**
 
@@ -178,7 +178,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: give one ending a moment of respect. Say to yourself, “That mattered.”
 >
-> Chapter 11 · When Chapters Close. Monday, June 14, 11 AM on Big Bang Radio.
+> Chapter 11 · When Chapters Close. Monday, June 14, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -192,7 +192,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 12 · Beginning Again
 **File:** `out/2027/ov27-v14-chapter12.mp4` (51.0 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter12-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter12-4x5.png` (carousel / feed)
-**Airs:** Monday, June 28, 11 AM · **Suggested post:** Sunday, June 27, or the morning of June 28.
+**Airs:** Monday, June 28, 1 PM · **Suggested post:** Sunday, June 27, or the morning of June 28.
 
 **Caption**
 
@@ -202,7 +202,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: write a goodbye letter, and keep it just for you.
 >
-> Chapter 12 · Beginning Again. Monday, June 28, 11 AM on Big Bang Radio.
+> Chapter 12 · Beginning Again. Monday, June 28, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #NewBeginnings #FreshStart #Journaling #SelfGrowth
@@ -214,7 +214,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 13 · The Comparison Trap
 **File:** `out/2027/ov27-v15-chapter13.mp4` (46.5 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter13-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter13-4x5.png` (carousel / feed)
-**Airs:** Monday, July 12, 11 AM · **Suggested post:** Sunday, July 11, or the morning of July 12.
+**Airs:** Monday, July 12, 1 PM · **Suggested post:** Sunday, July 11, or the morning of July 12.
 
 **Caption**
 
@@ -224,7 +224,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: catch yourself comparing, and ask, “What do I actually want here?”
 >
-> Chapter 13 · The Comparison Trap. Monday, July 12, 11 AM on Big Bang Radio.
+> Chapter 13 · The Comparison Trap. Monday, July 12, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #ComparisonTrap #SocialMedia #SelfWorth #SelfGrowth
@@ -236,7 +236,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 14 · Living Unfiltered
 **File:** `out/2027/ov27-v16-chapter14.mp4` (49.4 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter14-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter14-4x5.png` (carousel / feed)
-**Airs:** Monday, July 26, 11 AM · **Suggested post:** Sunday, July 25, or the morning of July 26.
+**Airs:** Monday, July 26, 1 PM · **Suggested post:** Sunday, July 25, or the morning of July 26.
 
 **Caption**
 
@@ -246,7 +246,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month, choose: a 7-day social media break, or one honest post. Share only what feels safe.
 >
-> Chapter 14 · Living Unfiltered. Monday, July 26, 11 AM on Big Bang Radio.
+> Chapter 14 · Living Unfiltered. Monday, July 26, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #LivingUnfiltered #Authenticity #VisionBoard #SelfGrowth
@@ -258,7 +258,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 15 · Lost in Overthinking
 **File:** `out/2027/ov27-v17-chapter15.mp4` (53.9 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter15-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter15-4x5.png` (carousel / feed)
-**Airs:** Monday, August 9, 11 AM · **Suggested post:** Sunday, August 8, or the morning of August 9.
+**Airs:** Monday, August 9, 1 PM · **Suggested post:** Sunday, August 8, or the morning of August 9.
 
 **Caption**
 
@@ -268,7 +268,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: when you catch a loop, write it down and sort it. Action, or rest.
 >
-> Chapter 15 · Lost in Overthinking. Monday, August 9, 11 AM on Big Bang Radio.
+> Chapter 15 · Lost in Overthinking. Monday, August 9, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -282,7 +282,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 16 · Listening Within
 **File:** `out/2027/ov27-v18-chapter16.mp4` (52.3 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter16-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter16-4x5.png` (carousel / feed)
-**Airs:** Monday, August 23, 11 AM · **Suggested post:** Sunday, August 22, or the morning of August 23.
+**Airs:** Monday, August 23, 1 PM · **Suggested post:** Sunday, August 22, or the morning of August 23.
 
 **Caption**
 
@@ -292,7 +292,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: notice one gut feeling a day, and write it down in a few words.
 >
-> Chapter 16 · Listening Within. Monday, August 23, 11 AM on Big Bang Radio.
+> Chapter 16 · Listening Within. Monday, August 23, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #Intuition #GutFeeling #InnerVoice #SelfGrowth
@@ -304,7 +304,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 17 · Lonely in a Crowd
 **File:** `out/2027/ov27-v19-chapter17.mp4` (48.7 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter17-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter17-4x5.png` (carousel / feed)
-**Airs:** Monday, September 13, 11 AM · **Suggested post:** Sunday, September 12, or the morning of September 13.
+**Airs:** Monday, September 13, 1 PM · **Suggested post:** Sunday, September 12, or the morning of September 13.
 
 **Caption**
 
@@ -314,7 +314,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: reach out to one person you’ve lost touch with. “I was thinking of you.”
 >
-> Chapter 17 · Lonely in a Crowd. Monday, September 13, 11 AM on Big Bang Radio.
+> Chapter 17 · Lonely in a Crowd. Monday, September 13, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -328,7 +328,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 18 · Building Your Circle
 **File:** `out/2027/ov27-v20-chapter18.mp4` (44.0 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter18-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter18-4x5.png` (carousel / feed)
-**Airs:** Monday, September 27, 11 AM · **Suggested post:** Sunday, September 26, or the morning of September 27.
+**Airs:** Monday, September 27, 1 PM · **Suggested post:** Sunday, September 26, or the morning of September 27.
 
 **Caption**
 
@@ -338,7 +338,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: say yes to one invitation, or be the one who invites.
 >
-> Chapter 18 · Building Your Circle. Monday, September 27, 11 AM on Big Bang Radio.
+> Chapter 18 · Building Your Circle. Monday, September 27, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #Friendship #FindYourPeople #Community #SelfGrowth
@@ -350,7 +350,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 19 · What Fear Is Telling You
 **File:** `out/2027/ov27-v21-chapter19.mp4` (53.0 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter19-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter19-4x5.png` (carousel / feed)
-**Airs:** Monday, October 11, 11 AM · **Suggested post:** Sunday, October 10, or the morning of October 11.
+**Airs:** Monday, October 11, 1 PM · **Suggested post:** Sunday, October 10, or the morning of October 11.
 
 **Caption**
 
@@ -360,7 +360,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: build a fear ladder, from easiest to hardest. You don’t have to climb it yet.
 >
-> Chapter 19 · What Fear Is Telling You. Monday, October 11, 11 AM on Big Bang Radio.
+> Chapter 19 · What Fear Is Telling You. Monday, October 11, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -374,7 +374,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 20 · One Brave Step
 **File:** `out/2027/ov27-v22-chapter20.mp4` (47.0 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter20-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter20-4x5.png` (carousel / feed)
-**Airs:** Monday, October 25, 11 AM · **Suggested post:** Sunday, October 24, or the morning of October 25.
+**Airs:** Monday, October 25, 1 PM · **Suggested post:** Sunday, October 24, or the morning of October 25.
 
 **Caption**
 
@@ -384,7 +384,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: do one small brave thing, the first step on your ladder. Brave never means unsafe.
 >
-> Chapter 20 · One Brave Step. Monday, October 25, 11 AM on Big Bang Radio.
+> Chapter 20 · One Brave Step. Monday, October 25, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #OneBraveStep #Courage #Diwali #SelfGrowth
@@ -396,7 +396,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 21 · Running Low in a Season of Giving
 **File:** `out/2027/ov27-v23-chapter21.mp4` (46.8 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter21-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter21-4x5.png` (carousel / feed)
-**Airs:** Monday, November 8, 11 AM · **Suggested post:** Sunday, November 7, or the morning of November 8.
+**Airs:** Monday, November 8, 1 PM · **Suggested post:** Sunday, November 7, or the morning of November 8.
 
 **Caption**
 
@@ -406,7 +406,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: set one small, kind boundary, and refill your own cup.
 >
-> Chapter 21 · Running Low in a Season of Giving. Monday, November 8, 11 AM on Big Bang Radio.
+> Chapter 21 · Running Low in a Season of Giving. Monday, November 8, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -420,7 +420,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 22 · The Gift of Gratitude
 **File:** `out/2027/ov27-v24-chapter22.mp4` (48.7 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter22-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter22-4x5.png` (carousel / feed)
-**Airs:** Monday, November 22, 11 AM · **Suggested post:** Sunday, November 21, or the morning of November 22.
+**Airs:** Monday, November 22, 1 PM · **Suggested post:** Sunday, November 21, or the morning of November 22.
 
 **Caption**
 
@@ -430,7 +430,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: three good things a day, and one kind act.
 >
-> Chapter 22 · The Gift of Gratitude. Monday, November 22, 11 AM on Big Bang Radio.
+> Chapter 22 · The Gift of Gratitude. Monday, November 22, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #Gratitude #Thanksgiving #Kindness #SelfGrowth
@@ -442,7 +442,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 23 · The Holiday Overload
 **File:** `out/2027/ov27-v25-chapter23.mp4` (45.6 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter23-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter23-4x5.png` (carousel / feed)
-**Airs:** Monday, December 13, 11 AM · **Suggested post:** Sunday, December 12, or the morning of December 13.
+**Airs:** Monday, December 13, 1 PM · **Suggested post:** Sunday, December 12, or the morning of December 13.
 
 **Caption**
 
@@ -452,7 +452,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > These two weeks: protect one quiet moment a day. Ten minutes, just yours.
 >
-> Chapter 23 · The Holiday Overload. Monday, December 13, 11 AM on Big Bang Radio.
+> Chapter 23 · The Holiday Overload. Monday, December 13, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -466,7 +466,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 
 ## Chapter 24 · Make Room for 2028
 **File:** `out/2027/ov27-v26-chapter24.mp4` (52.2 s) · **Cover art:** `cover-art/ov27-cover-art-Chapter24-9x16.png` (Reel) · `cover-art/ov27-cover-art-Chapter24-4x5.png` (carousel / feed)
-**Airs:** Monday, December 27, 11 AM · **Suggested post:** Sunday, December 26, or the morning of December 27.
+**Airs:** Monday, December 27, 1 PM · **Suggested post:** Sunday, December 26, or the morning of December 27.
 
 **Caption**
 
@@ -476,7 +476,7 @@ Every Reel is 1080×1920, under 60 s, loops, and ends with “Listen to the podc
 >
 > This month: declutter one space, and let go of one habit. Thank you for walking through this year with me.
 >
-> Chapter 24 · Make Room for 2028. Monday, December 27, 11 AM on Big Bang Radio.
+> Chapter 24 · Make Room for 2028. Monday, December 27, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #MakeRoom #Declutter #NewYear #SelfGrowth

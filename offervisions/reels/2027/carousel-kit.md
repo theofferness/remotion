@@ -2,7 +2,7 @@
 
 Each carousel is a set of 4:5 slides (1080×1350) in `out/2027/carousels/<name>/`, numbered in posting order. The slides are paper notes laid over free-to-use Unsplash nature photos. The photographers are credited in `public/carousel/SOURCES.txt`; crediting them in a post is optional.
 
-The last slide is always the logo with “Listen to the podcast · LINK IN BIO” and “Mondays 11 AM · Big Bang Radio”.
+The last slide is always the logo with “Listen to the podcast · LINK IN BIO” and “Mondays 1 PM · Big Bang Radio”.
 
 The captions are the same as the chapter Reels', so the Reel and the carousel tell one story. A suggestion: post the carousel a few days after the episode airs, for example the Thursday after, as a reminder that the chapter is out.
 
@@ -19,7 +19,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > I'm Lucia: not an expert, a fellow learner. This is a show about opening up to yourself, to others, and to everything life has to offer.
 >
-> The first page opens Monday, January 11, at 11 AM on Big Bang Radio.
+> The first page opens Monday, January 11, at 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #SelfGrowth #NewBeginnings #PersonalGrowth #Podcast
@@ -48,7 +48,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This week: let go of one "should." Keep one intention.
 >
-> Chapter 1 · Letting Go of Resolutions. Monday, January 18, 11 AM on Big Bang Radio.
+> Chapter 1 · Letting Go of Resolutions. Monday, January 18, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #LettingGo #Intentions #SelfCompassion #SelfGrowth
@@ -80,7 +80,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: make your 2027 vision board and put your word in the center. A reminder, not a rulebook.
 >
-> Chapter 2 · Your Vision for 2027. Monday, January 25, 11 AM on Big Bang Radio.
+> Chapter 2 · Your Vision for 2027. Monday, January 25, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #VisionBoard #WordOfTheYear #Intentions #SelfGrowth
@@ -110,7 +110,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: name your critic, and catch it three times. Each time, acknowledge it, then let it go.
 >
-> Chapter 3 · The Voice That Judges You. Monday, February 8, 11 AM on Big Bang Radio.
+> Chapter 3 · The Voice That Judges You. Monday, February 8, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If that voice ever becomes very dark, please don't carry it alone: talk to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -130,7 +130,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 4 · Becoming Your Own Best Friend
-**Folder:** `out/2027/carousels/chapter4/` (7 slides) · **Episode airs:** Monday, February 22, 11 AM
+**Folder:** `out/2027/carousels/chapter4/` (7 slides) · **Episode airs:** Monday, February 22, 1 PM
 
 **Caption**
 
@@ -140,7 +140,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: write yourself the note you’d write a friend.
 >
-> Chapter 4 · Becoming Your Own Best Friend. Monday, February 22, 11 AM on Big Bang Radio.
+> Chapter 4 · Becoming Your Own Best Friend. Monday, February 22, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #SelfCompassion #BeKindToYourself #SelfGrowth #Winter
@@ -158,7 +158,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 5 · Why We Stay Quiet
-**Folder:** `out/2027/carousels/chapter5/` (7 slides) · **Episode airs:** Monday, March 8, 11 AM
+**Folder:** `out/2027/carousels/chapter5/` (7 slides) · **Episode airs:** Monday, March 8, 1 PM
 
 **Caption**
 
@@ -168,7 +168,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: notice three moments you hold back, and write down what you didn’t say.
 >
-> Chapter 5 · Why We Stay Quiet. Monday, March 8, 11 AM on Big Bang Radio.
+> Chapter 5 · Why We Stay Quiet. Monday, March 8, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -188,7 +188,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 6 · Speaking Your Truth
-**Folder:** `out/2027/carousels/chapter6/` (7 slides) · **Episode airs:** Monday, March 22, 11 AM
+**Folder:** `out/2027/carousels/chapter6/` (7 slides) · **Episode airs:** Monday, March 22, 1 PM
 
 **Caption**
 
@@ -198,7 +198,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: say one true thing out loud to another person. Start small, and safe.
 >
-> Chapter 6 · Speaking Your Truth. Monday, March 22, 11 AM on Big Bang Radio.
+> Chapter 6 · Speaking Your Truth. Monday, March 22, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #SpeakYourTruth #Courage #Communication #SelfGrowth
@@ -216,7 +216,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 7 · Running on Empty
-**Folder:** `out/2027/carousels/chapter7/` (7 slides) · **Episode airs:** Monday, April 12, 11 AM
+**Folder:** `out/2027/carousels/chapter7/` (7 slides) · **Episode airs:** Monday, April 12, 1 PM
 
 **Caption**
 
@@ -226,7 +226,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: check your battery once a day. Write the percentage, and one thing that drained or charged it.
 >
-> Chapter 7 · Running on Empty. Monday, April 12, 11 AM on Big Bang Radio.
+> Chapter 7 · Running on Empty. Monday, April 12, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -246,7 +246,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 8 · The Art of Rest
-**Folder:** `out/2027/carousels/chapter8/` (6 slides) · **Episode airs:** Monday, April 26, 11 AM
+**Folder:** `out/2027/carousels/chapter8/` (6 slides) · **Episode airs:** Monday, April 26, 1 PM
 
 **Caption**
 
@@ -256,7 +256,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: one phone-free hour outside. Notice what you see, hear and smell.
 >
-> Chapter 8 · The Art of Rest. Monday, April 26, 11 AM on Big Bang Radio.
+> Chapter 8 · The Art of Rest. Monday, April 26, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #TheArtOfRest #DigitalDetox #Nature #SelfGrowth
@@ -273,7 +273,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 9 · Behind “I’m Fine”
-**Folder:** `out/2027/carousels/chapter9/` (7 slides) · **Episode airs:** Monday, May 10, 11 AM
+**Folder:** `out/2027/carousels/chapter9/` (7 slides) · **Episode airs:** Monday, May 10, 1 PM
 
 **Caption**
 
@@ -283,7 +283,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: once a day, replace “fine” with a real word.
 >
-> Chapter 9 · Behind “I’m Fine”. Monday, May 10, 11 AM on Big Bang Radio.
+> Chapter 9 · Behind “I’m Fine”. Monday, May 10, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -303,7 +303,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 10 · Brave Enough to Ask
-**Folder:** `out/2027/carousels/chapter10/` (6 slides) · **Episode airs:** Monday, May 24, 11 AM
+**Folder:** `out/2027/carousels/chapter10/` (6 slides) · **Episode airs:** Monday, May 24, 1 PM
 
 **Caption**
 
@@ -313,7 +313,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: tell one person how you’re really doing.
 >
-> Chapter 10 · Brave Enough to Ask. Monday, May 24, 11 AM on Big Bang Radio.
+> Chapter 10 · Brave Enough to Ask. Monday, May 24, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -332,7 +332,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 11 · When Chapters Close
-**Folder:** `out/2027/carousels/chapter11/` (7 slides) · **Episode airs:** Monday, June 14, 11 AM
+**Folder:** `out/2027/carousels/chapter11/` (7 slides) · **Episode airs:** Monday, June 14, 1 PM
 
 **Caption**
 
@@ -342,7 +342,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: give one ending a moment of respect. Say to yourself, “That mattered.”
 >
-> Chapter 11 · When Chapters Close. Monday, June 14, 11 AM on Big Bang Radio.
+> Chapter 11 · When Chapters Close. Monday, June 14, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -362,7 +362,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 12 · Beginning Again
-**Folder:** `out/2027/carousels/chapter12/` (6 slides) · **Episode airs:** Monday, June 28, 11 AM
+**Folder:** `out/2027/carousels/chapter12/` (6 slides) · **Episode airs:** Monday, June 28, 1 PM
 
 **Caption**
 
@@ -372,7 +372,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: write a goodbye letter, and keep it just for you.
 >
-> Chapter 12 · Beginning Again. Monday, June 28, 11 AM on Big Bang Radio.
+> Chapter 12 · Beginning Again. Monday, June 28, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #NewBeginnings #FreshStart #Journaling #SelfGrowth
@@ -389,7 +389,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 13 · The Comparison Trap
-**Folder:** `out/2027/carousels/chapter13/` (7 slides) · **Episode airs:** Monday, July 12, 11 AM
+**Folder:** `out/2027/carousels/chapter13/` (7 slides) · **Episode airs:** Monday, July 12, 1 PM
 
 **Caption**
 
@@ -399,7 +399,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: catch yourself comparing, and ask, “What do I actually want here?”
 >
-> Chapter 13 · The Comparison Trap. Monday, July 12, 11 AM on Big Bang Radio.
+> Chapter 13 · The Comparison Trap. Monday, July 12, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #ComparisonTrap #SocialMedia #SelfWorth #SelfGrowth
@@ -417,7 +417,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 14 · Living Unfiltered
-**Folder:** `out/2027/carousels/chapter14/` (7 slides) · **Episode airs:** Monday, July 26, 11 AM
+**Folder:** `out/2027/carousels/chapter14/` (7 slides) · **Episode airs:** Monday, July 26, 1 PM
 
 **Caption**
 
@@ -427,7 +427,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month, choose: a 7-day social media break, or one honest post. Share only what feels safe.
 >
-> Chapter 14 · Living Unfiltered. Monday, July 26, 11 AM on Big Bang Radio.
+> Chapter 14 · Living Unfiltered. Monday, July 26, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #LivingUnfiltered #Authenticity #VisionBoard #SelfGrowth
@@ -445,7 +445,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 15 · Lost in Overthinking
-**Folder:** `out/2027/carousels/chapter15/` (6 slides) · **Episode airs:** Monday, August 9, 11 AM
+**Folder:** `out/2027/carousels/chapter15/` (6 slides) · **Episode airs:** Monday, August 9, 1 PM
 
 **Caption**
 
@@ -455,7 +455,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: when you catch a loop, write it down and sort it. Action, or rest.
 >
-> Chapter 15 · Lost in Overthinking. Monday, August 9, 11 AM on Big Bang Radio.
+> Chapter 15 · Lost in Overthinking. Monday, August 9, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -474,7 +474,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 16 · Listening Within
-**Folder:** `out/2027/carousels/chapter16/` (7 slides) · **Episode airs:** Monday, August 23, 11 AM
+**Folder:** `out/2027/carousels/chapter16/` (7 slides) · **Episode airs:** Monday, August 23, 1 PM
 
 **Caption**
 
@@ -484,7 +484,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: notice one gut feeling a day, and write it down in a few words.
 >
-> Chapter 16 · Listening Within. Monday, August 23, 11 AM on Big Bang Radio.
+> Chapter 16 · Listening Within. Monday, August 23, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #Intuition #GutFeeling #InnerVoice #SelfGrowth
@@ -502,7 +502,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 17 · Lonely in a Crowd
-**Folder:** `out/2027/carousels/chapter17/` (6 slides) · **Episode airs:** Monday, September 13, 11 AM
+**Folder:** `out/2027/carousels/chapter17/` (6 slides) · **Episode airs:** Monday, September 13, 1 PM
 
 **Caption**
 
@@ -512,7 +512,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: reach out to one person you’ve lost touch with. “I was thinking of you.”
 >
-> Chapter 17 · Lonely in a Crowd. Monday, September 13, 11 AM on Big Bang Radio.
+> Chapter 17 · Lonely in a Crowd. Monday, September 13, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -531,7 +531,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 18 · Building Your Circle
-**Folder:** `out/2027/carousels/chapter18/` (7 slides) · **Episode airs:** Monday, September 27, 11 AM
+**Folder:** `out/2027/carousels/chapter18/` (7 slides) · **Episode airs:** Monday, September 27, 1 PM
 
 **Caption**
 
@@ -541,7 +541,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: say yes to one invitation, or be the one who invites.
 >
-> Chapter 18 · Building Your Circle. Monday, September 27, 11 AM on Big Bang Radio.
+> Chapter 18 · Building Your Circle. Monday, September 27, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #Friendship #FindYourPeople #Community #SelfGrowth
@@ -559,7 +559,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 19 · What Fear Is Telling You
-**Folder:** `out/2027/carousels/chapter19/` (6 slides) · **Episode airs:** Monday, October 11, 11 AM
+**Folder:** `out/2027/carousels/chapter19/` (6 slides) · **Episode airs:** Monday, October 11, 1 PM
 
 **Caption**
 
@@ -569,7 +569,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: build a fear ladder, from easiest to hardest. You don’t have to climb it yet.
 >
-> Chapter 19 · What Fear Is Telling You. Monday, October 11, 11 AM on Big Bang Radio.
+> Chapter 19 · What Fear Is Telling You. Monday, October 11, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -588,7 +588,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 20 · One Brave Step
-**Folder:** `out/2027/carousels/chapter20/` (6 slides) · **Episode airs:** Monday, October 25, 11 AM
+**Folder:** `out/2027/carousels/chapter20/` (6 slides) · **Episode airs:** Monday, October 25, 1 PM
 
 **Caption**
 
@@ -598,7 +598,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: do one small brave thing, the first step on your ladder. Brave never means unsafe.
 >
-> Chapter 20 · One Brave Step. Monday, October 25, 11 AM on Big Bang Radio.
+> Chapter 20 · One Brave Step. Monday, October 25, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #OneBraveStep #Courage #Diwali #SelfGrowth
@@ -615,7 +615,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 21 · Running Low in a Season of Giving
-**Folder:** `out/2027/carousels/chapter21/` (6 slides) · **Episode airs:** Monday, November 8, 11 AM
+**Folder:** `out/2027/carousels/chapter21/` (6 slides) · **Episode airs:** Monday, November 8, 1 PM
 
 **Caption**
 
@@ -625,7 +625,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: set one small, kind boundary, and refill your own cup.
 >
-> Chapter 21 · Running Low in a Season of Giving. Monday, November 8, 11 AM on Big Bang Radio.
+> Chapter 21 · Running Low in a Season of Giving. Monday, November 8, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -644,7 +644,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 22 · The Gift of Gratitude
-**Folder:** `out/2027/carousels/chapter22/` (6 slides) · **Episode airs:** Monday, November 22, 11 AM
+**Folder:** `out/2027/carousels/chapter22/` (6 slides) · **Episode airs:** Monday, November 22, 1 PM
 
 **Caption**
 
@@ -654,7 +654,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: three good things a day, and one kind act.
 >
-> Chapter 22 · The Gift of Gratitude. Monday, November 22, 11 AM on Big Bang Radio.
+> Chapter 22 · The Gift of Gratitude. Monday, November 22, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #Gratitude #Thanksgiving #Kindness #SelfGrowth
@@ -671,7 +671,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 23 · The Holiday Overload
-**Folder:** `out/2027/carousels/chapter23/` (6 slides) · **Episode airs:** Monday, December 13, 11 AM
+**Folder:** `out/2027/carousels/chapter23/` (6 slides) · **Episode airs:** Monday, December 13, 1 PM
 
 **Caption**
 
@@ -681,7 +681,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > These two weeks: protect one quiet moment a day. Ten minutes, just yours.
 >
-> Chapter 23 · The Holiday Overload. Monday, December 13, 11 AM on Big Bang Radio.
+> Chapter 23 · The Holiday Overload. Monday, December 13, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If things feel heavy, please reach out to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.
@@ -700,7 +700,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 ---
 
 ## Chapter 24 · Make Room for 2028
-**Folder:** `out/2027/carousels/chapter24/` (5 slides) · **Episode airs:** Monday, December 27, 11 AM
+**Folder:** `out/2027/carousels/chapter24/` (5 slides) · **Episode airs:** Monday, December 27, 1 PM
 
 **Caption**
 
@@ -710,7 +710,7 @@ The captions are the same as the chapter Reels', so the Reel and the carousel te
 >
 > This month: declutter one space, and let go of one habit. Thank you for walking through this year with me.
 >
-> Chapter 24 · Make Room for 2028. Monday, December 27, 11 AM on Big Bang Radio.
+> Chapter 24 · Make Room for 2028. Monday, December 27, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #MakeRoom #Declutter #NewYear #SelfGrowth

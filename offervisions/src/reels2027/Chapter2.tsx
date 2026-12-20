@@ -10,7 +10,7 @@ import {Grain, INK_ON_PAPER, NAVY, Room} from './darkroom/Darkroom';
 import {ChapterPage, CH, CoverFront, CoverInside, CW, CX, CY, Leaf, type Line, LoopFrame, OB, PH, PW, PX, PY, Stage, Written} from './darkroom/Opening';
 
 /*
- * VIDEO 4 – CHAPTER 2 · YOUR VISION FOR 2027 (episode announcement, airs Monday, January 25, 11 AM).
+ * VIDEO 4 – CHAPTER 2 · YOUR VISION FOR 2027 (episode announcement, airs Monday, January 25, 1 PM).
  * Same book as Videos 2–3: the intro opens the navy cover onto the Chapter 2 page; every page is written by hand.
  * The idea is shown, not told: a page becomes the vision board – paper cards are pinned into its three areas –
  * and a pencil circles the empty centre where the viewer's word for 2027 belongs. All copy is from the Chapter 2 script.

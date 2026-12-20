@@ -1,7 +1,7 @@
 # Offervisions 2027 · Posting kit (Videos 1–5)
 
 All five Reels are 1080×1920, H.264, under 60 s, and loop. Cover art is in `out/2027/cover-art/`: each Reel has a 9:16 cover and a 4:5 version for a carousel or feed post.
-Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggestions, kept separate from the broadcast dates.
+Broadcast: Mondays 1 PM on Big Bang Radio. The posting dates below are suggestions, kept separate from the broadcast dates.
 
 ---
 
@@ -16,12 +16,12 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 >
 > I'm Lucia: not an expert, a fellow learner. This is a show about opening up to yourself, to others, and to everything life has to offer.
 >
-> The first page opens Monday, January 11, at 11 AM on Big Bang Radio.
+> The first page opens Monday, January 11, at 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #SelfGrowth #NewBeginnings #PersonalGrowth #Podcast
 
-**Alt text:** A black book with the Offervisions logo opens. Its pages turn through the year: the host Lucia, Mondays 11 AM on Big Bang Radio, four seasons and 24 chapters.
+**Alt text:** A black book with the Offervisions logo opens. Its pages turn through the year: the host Lucia, Mondays 1 PM on Big Bang Radio, four seasons and 24 chapters.
 
 ---
 
@@ -37,7 +37,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 >
 > Write the first answer that comes. Keep it somewhere you'll see it, like your notes app, a sticky note or your mirror. We'll come back to it at the end of the year.
 >
-> Part One · Winter · Visualisation opens Monday, January 18, with Chapter 1: Letting Go of Resolutions. 11 AM, Big Bang Radio.
+> Part One · Winter · Visualisation opens Monday, January 18, with Chapter 1: Letting Go of Resolutions. 1 PM, Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #Visualisation #Intentions #SelfGrowth #NewYear
@@ -58,7 +58,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 >
 > This week: let go of one "should." Keep one intention.
 >
-> Chapter 1 · Letting Go of Resolutions. Monday, January 18, 11 AM on Big Bang Radio.
+> Chapter 1 · Letting Go of Resolutions. Monday, January 18, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #LettingGo #Intentions #SelfCompassion #SelfGrowth
@@ -81,7 +81,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 >
 > This month: make your 2027 vision board and put your word in the center. A reminder, not a rulebook.
 >
-> Chapter 2 · Your Vision for 2027. Monday, January 25, 11 AM on Big Bang Radio.
+> Chapter 2 · Your Vision for 2027. Monday, January 25, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > #Offervisions #VisionBoard #WordOfTheYear #Intentions #SelfGrowth
@@ -102,7 +102,7 @@ Broadcast: Mondays 11 AM on Big Bang Radio. The posting dates below are suggesti
 >
 > These two weeks: name your critic, and catch it three times. Each time, acknowledge it, then let it go.
 >
-> Chapter 3 · The Voice That Judges You. Monday, February 8, 11 AM on Big Bang Radio.
+> Chapter 3 · The Voice That Judges You. Monday, February 8, 1 PM on Big Bang Radio.
 > 🎧 Listen: link in bio
 >
 > If that voice ever becomes very dark, please don't carry it alone: talk to someone you trust or a counselor. In the US, you can call or text 988 any time. This show is for reflection, not professional advice.

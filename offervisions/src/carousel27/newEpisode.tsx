@@ -56,7 +56,7 @@ export const NewEpisode: React.FC<{ep: Ep}> = ({ep}) => {
 				</div>
 				<div style={{fontFamily: SANS, fontSize: titleSize, fontWeight: 600, color: d.ink, marginTop: 18, textWrap: 'balance'}}>{ep.title}</div>
 				<div style={{width: 68, height: 1.6, background: d.ink, opacity: 0.45, margin: '34px auto 26px'}} />
-				<div style={{fontFamily: SANS, fontSize: 19, fontWeight: 500, letterSpacing: '0.28em', color: d.ink, textTransform: 'uppercase'}}>{ep.date} · 11 AM</div>
+				<div style={{fontFamily: SANS, fontSize: 19, fontWeight: 500, letterSpacing: '0.28em', color: d.ink, textTransform: 'uppercase'}}>{ep.date} · 1 PM</div>
 				<div style={{fontFamily: SANS, fontSize: 17, fontWeight: 500, letterSpacing: '0.28em', color: d.ink, opacity: 0.7, marginTop: 12}}>BIG BANG RADIO</div>
 			</Scrap>
 			<Tape x={190} y={222} w={700} rot={-tilt - 1}>

@@ -15,6 +15,6 @@ Match the CTA to what the episode actually delivers.
 - **Benefit:** what a listener actually gets: a 15-minute episode, one idea, one small challenge. Promise reflection or a doable step, not results ("you'll transform your life").
 - **Authority:** Lucia is a fellow learner. Don't use "experts say", "science proves" or credentials. When an idea comes from a book or study, name the source in Lucia's words ("I read that…") and only if she supplies it.
 - **Numbers:** use them only when true and checkable (e.g. 1.01³⁶⁵ ≈ 37.8 as maths, labelled as an illustration, not a promise). Never invent percentages or listener counts.
-- **Urgency:** a real date or time is fine ("Monday 11 AM"). Countdown, scarcity or FOMO language is not.
+- **Urgency:** a real date or time is fine ("Monday 1 PM"). Countdown, scarcity or FOMO language is not.
 - **Social proof:** none unless Lucia provides real, consented quotes.
-- **CTA ladder** (pick the one that matches the video): listen Monday 11 AM on Big Bang Radio · try this week's small challenge · save this for later · follow for the next chapter. Big Bang Radio is non-commercial, so there are no sales CTAs.
+- **CTA ladder** (pick the one that matches the video): listen Monday 1 PM on Big Bang Radio · try this week's small challenge · save this for later · follow for the next chapter. Big Bang Radio is non-commercial, so there are no sales CTAs.

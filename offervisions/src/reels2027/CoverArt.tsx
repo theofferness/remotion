@@ -40,7 +40,7 @@ export const Frame: React.FC<{readonly h: number; readonly episode: string; read
 			</div>
 			<div style={{position: 'absolute', top: bottom, left: 0, right: 0, textAlign: 'center', color}}>
 				<div style={{fontFamily: SANS, fontWeight: 600, fontSize: 31, letterSpacing: '0.16em', paddingLeft: '0.16em'}}>{episode}</div>
-				<div style={{marginTop: 16, fontFamily: SANS, fontWeight: 500, fontSize: 24, letterSpacing: '0.24em', paddingLeft: '0.24em', opacity: 0.75}}>MONDAYS 11 AM · BIG BANG RADIO</div>
+				<div style={{marginTop: 16, fontFamily: SANS, fontWeight: 500, fontSize: 24, letterSpacing: '0.24em', paddingLeft: '0.24em', opacity: 0.75}}>MONDAYS 1 PM · BIG BANG RADIO</div>
 			</div>
 		</>
 	);

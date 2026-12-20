@@ -11,7 +11,15 @@ import {BrandLogo} from '../editorial/Logo';
  */
 if (typeof document !== 'undefined') {
 	const h = delayRender('Loading Caveat');
-	loadFont({family: 'Caveat', url: staticFile('fonts/Caveat.woff2'), weight: '400 700'})
+	Promise.all([
+		loadFont({family: 'Caveat', url: staticFile('fonts/Caveat.woff2'), weight: '400 700'}),
+		loadFont({family: 'Courier Prime', url: staticFile('fonts/CourierPrime-Regular.ttf'), weight: '400'}),
+		loadFont({family: 'Reenie Beanie', url: staticFile('fonts/ReenieBeanie.ttf'), weight: '400'}),
+		loadFont({family: 'Nothing You Could Do', url: staticFile('fonts/NothingYouCouldDo.ttf'), weight: '400'}),
+		loadFont({family: 'Nanum Pen Script', url: staticFile('fonts/NanumPenScript-Regular.ttf'), weight: '400'}),
+		loadFont({family: 'EB Garamond', url: staticFile('fonts/EBGaramond-var.ttf'), weight: '400 800', style: 'normal'}),
+		loadFont({family: 'EB Garamond', url: staticFile('fonts/EBGaramond-Italic-var.ttf'), weight: '400 800', style: 'italic'}),
+	])
 		.then(() => continueRender(h))
 		.catch((e) => cancelRender(e));
 }
@@ -19,6 +27,16 @@ if (typeof document !== 'undefined') {
 export const W = 1080;
 export const H = 1350;
 export const HAND = '"Caveat", cursive';
+
+/** Font pairing for the notes carousels: typed text and handwriting, each with a size factor so options compare fairly. */
+export type FontTheme = {type: string; typeScale: number; typeItalic: boolean; hand: string; handScale: number; handWeight: number};
+export const FONT_THEMES: Record<string, FontTheme> = {
+	original: {type: SERIF, typeScale: 1, typeItalic: true, hand: HAND, handScale: 1, handWeight: 600},
+	typewriter: {type: '"Courier Prime", "Courier New", monospace', typeScale: 0.86, typeItalic: false, hand: '"Reenie Beanie", cursive', handScale: 1.3, handWeight: 400},
+	book: {type: '"EB Garamond", Georgia, serif', typeScale: 1.1, typeItalic: true, hand: '"Nothing You Could Do", cursive', handScale: 0.98, handWeight: 400},
+	notebook: {type: '"Courier Prime", "Courier New", monospace', typeScale: 0.86, typeItalic: false, hand: '"Nanum Pen Script", cursive', handScale: 1.25, handWeight: 400},
+};
+export const FontCtx = React.createContext<FontTheme>(FONT_THEMES.original);
 export {SANS, SERIF};
 
 export type Deck = {readonly ink: string; readonly pencil: string; readonly paper: string; readonly sticky: string};
@@ -181,12 +199,18 @@ export const Type: React.FC<{readonly size?: number; readonly color: string; rea
 	lh = 1.38,
 	style,
 	children,
-}) => <div style={{fontFamily: SERIF, fontSize: size, fontWeight: 400, fontStyle: italic ? 'italic' : 'normal', lineHeight: lh, color, letterSpacing: '0.005em', textWrap: 'balance', ...style}}>{children}</div>;
+}) => {
+	const f = React.useContext(FontCtx);
+	return <div style={{fontFamily: f.type, fontSize: size * f.typeScale, fontWeight: 400, fontStyle: italic && f.typeItalic ? 'italic' : 'normal', lineHeight: lh, color, letterSpacing: '0.005em', textWrap: 'balance', ...style}}>{children}</div>;
+};
 
 /** Handwriting in pencil or pen. */
-export const Hand: React.FC<{readonly size?: number; readonly color: string; readonly rot?: number; readonly style?: React.CSSProperties; readonly children: React.ReactNode}> = ({size = 52, color, rot = 0, style, children}) => (
-	<div style={{fontFamily: HAND, fontSize: size, fontWeight: 600, lineHeight: 1.12, color, textWrap: 'balance', textShadow: '0 1px 12px rgba(0,0,0,0.18)', transform: `rotate(${rot}deg)`, ...style}}>{children}</div>
+export const Hand: React.FC<{readonly size?: number; readonly color: string; readonly rot?: number; readonly style?: React.CSSProperties; readonly children: React.ReactNode}> = ({size = 52, color, rot = 0, style, children}) => {
+	const f = React.useContext(FontCtx);
+	return (
+	<div style={{fontFamily: f.hand, fontSize: size * f.handScale, fontWeight: f.handWeight, lineHeight: 1.12, color, textWrap: 'balance', textShadow: '0 1px 12px rgba(0,0,0,0.18)', transform: `rotate(${rot}deg)`, ...style}}>{children}</div>
 );
+};
 
 /** A hand-drawn strike-through over a line of text (place inside a relatively positioned span). */
 export const Strike: React.FC<{readonly color: string; readonly children: React.ReactNode}> = ({color, children}) => (
@@ -222,7 +246,7 @@ export const SignOff: React.FC<{readonly deck: Deck; readonly line: string; read
 			<div style={{fontFamily: SANS, fontSize: 19, fontWeight: 600, letterSpacing: '0.3em', marginTop: 14, color: deck.ink}}>LINK IN BIO</div>
 		</Scrap>
 		<Tape x={295} y={1010} w={490} rot={2}>
-			Mondays 11 AM · Big Bang Radio
+			Mondays 1 PM · Big Bang Radio
 		</Tape>
 	</AbsoluteFill>
 );
