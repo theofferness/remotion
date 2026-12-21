@@ -10,7 +10,7 @@ import {Grain, INK_ON_PAPER, Room} from './darkroom/Darkroom';
 import {ChapterPage, CH, CoverFront, CoverInside, CW, CX, CY, Leaf, type Line, LoopFrame, OB, PH, PW, PX, PY, Stage, useGlyphX, Written} from './darkroom/Opening';
 
 /*
- * VIDEO 5 – CHAPTER 3 · THE VOICE THAT JUDGES YOU (episode announcement, airs Monday, February 8, 11 AM).
+ * VIDEO 5 – CHAPTER 3 · THE VOICE THAT JUDGES YOU (episode announcement, airs Monday, February 8, 1 PM).
  * The same book. The critic writes in a fainter, greyer pencil; Lucia answers in ink.
  * The key idea is shown on the page: "I'm not good enough." gets quotation marks drawn around it and is signed
  * "— Professor Doubt" – a statement becomes a quote, a voice, not a fact. All copy is from the Chapter 3 script.

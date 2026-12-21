@@ -37,7 +37,7 @@ export const COPY = {
 	places: ['NOTES APP', 'STICKY NOTE', 'MIRROR'],
 	back: ['We’ll come back to it', 'at the end of the year.'],
 	cta: ['Listen to the podcast', 'LINK IN BIO'],
-	end: {part: 'PART ONE · WINTER', theme: 'Visualisation', chapter: 'Chapter 1', title: 'Letting Go of Resolutions', date: 'Monday, January 18', slot: 'MONDAYS 11 AM  ·  BIG BANG RADIO'},
+	end: {part: 'PART ONE · WINTER', theme: 'Visualisation', chapter: 'Chapter 1', title: 'Letting Go of Resolutions', date: 'Monday, January 18', slot: 'MONDAYS 1 PM  ·  BIG BANG RADIO'},
 };
 
 /** Scene lengths in frames (30 fps). Each sentence holds ≈0.3 s per word after it has developed. */

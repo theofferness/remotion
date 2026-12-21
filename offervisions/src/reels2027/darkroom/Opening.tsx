@@ -270,7 +270,7 @@ export const ChapterPage: React.FC<{readonly footer?: 'season' | 'broadcast'; re
 								{date}
 							</text>
 							<text x={PW / 2} y={808} fontFamily={SANS} fontSize={21} fontWeight={500} letterSpacing={5}>
-								11 AM  ·  BIG BANG RADIO
+								1 PM  ·  BIG BANG RADIO
 							</text>
 						</>
 					)}
