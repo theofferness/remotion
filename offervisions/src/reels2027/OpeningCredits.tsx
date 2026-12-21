@@ -45,7 +45,7 @@ export const OPENING_COPY = {
 	tagline: ['Opening up to yourself, to others,', 'and to everything life has to offer.'],
 	hostedBy: 'Hosted by',
 	hostLine: 'A fellow learner, not an expert.',
-	slot: ['Mondays,', '1 PM'],
+	slot: ['Mondays,', '11 AM'],
 	year: ['Four seasons.', 'One epilogue.'],
 	yearSub: 'Four parts · one epilogue · 24 chapters',
 	chapters: '24 chapters.',

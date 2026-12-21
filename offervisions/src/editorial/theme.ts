@@ -78,7 +78,7 @@ export const BRAND = {
 	/** The show is OFFERVISIONS (confirmed by Lucia). "The Offerness" in the script doc is a typo – always say/write Offervisions. */
 	wordmark: 'OFFERVISIONS',
 	station: 'BIG BANG RADIO',
-	slot: 'MONDAYS 1 PM',
+	slot: 'MONDAYS 11 AM',
 	host: 'Lucia',
 };
 
